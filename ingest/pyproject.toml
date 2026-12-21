@@ -1,0 +1,43 @@
+[project]
+name = "datamaps-ingest"
+version = "0.1.0"
+description = "Ingesta y esquema de Histopos: datos ligados a una ubicación y a un tiempo"
+requires-python = ">=3.12"
+dependencies = [
+    "psycopg[binary]>=3.2",
+    "geopandas>=1.0",
+    "shapely>=2.0",
+    "pyproj>=3.6",
+    "requests>=2.32",
+    "pandas>=2.2",
+    "tqdm>=4.66",
+    "click>=8.1",
+    "topojson>=1.9",
+    # Lee .xls LEGACY (BIFF). Solo lo usan los dos recursos semestrales de 2013 del
+    # SEPE, que son los que tapan el hueco de mayo-diciembre de 2013 en su CSV.
+    # openpyxl NO sirve: xlrd 2.x dejo de leer xlsx y es el que conserva BIFF.
+    "xlrd>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.17,<0.18",
+]
+
+[project.scripts]
+datamaps-ingest = "datamaps_ingest.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["datamaps_ingest*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "SIM"]

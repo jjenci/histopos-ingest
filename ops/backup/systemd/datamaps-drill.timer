@@ -1,0 +1,9 @@
+[Unit]
+Description=DataMaps · drill de restauración el primer domingo de mes a las 04:30
+
+[Timer]
+OnCalendar=Sun *-*-01..07 04:30
+Persistent=true
+
+[Install]
+WantedBy=timers.target

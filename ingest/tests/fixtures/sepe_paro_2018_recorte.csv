@@ -1,0 +1,8 @@
+;;;;PARO REGISTRADO POR MUNICIPIOS DESGLOSADO POR SEXO, TRAMOS DE EDAD Y SECTOR DE LA ACTIVIDAD ECONÓMICA;;;;;;;;;;;;;;;
+Código mes ;mes;Código de CA;Comunidad Autónoma;Codigo Provincia;Provincia;Codigo Municipio; Municipio;total Paro Registrado;Paro hombre edad < 25;Paro hombre edad 25 -45 ;Paro hombre edad >=45;Paro mujer edad < 25;Paro mujer edad 25 -45 ;Paro mujer edad >=45;Paro Agricultura;Paro Industria;Paro Construcción;Paro Servicios;Paro Sin empleo Anterior
+201801;Enero de 2018;1;Andalucía;4;Almería;4003;Adra;2001;87;342;419;83;585;485;371;76;229;1119;206
+201801;Enero de 2018;13;Madrid, Comunidad de;28;Madrid;28079;Madrid;179757;6424;32389;42507;6092;42385;49960;1309;8998;14939;143241;11270
+201801;Enero de 2018;16;País Vasco;1;Araba/Álava;1059;Vitoria-Gasteiz;16454;552;2970;3259;516;4690;4467;510;1894;1200;10786;2064
+201802;Febrero de 2018;1;Andalucía;4;Almería;4003;Adra;2077;96;354;426;92;610;499;394;79;227;1163;214
+201802;Febrero de 2018;13;Madrid, Comunidad de;28;Madrid;28079;Madrid;181056;6787;32493;42557;6527;42510;50182;1348;8894;14801;144355;11658
+201802;Febrero de 2018;16;País Vasco;1;Araba/Álava;1059;Vitoria-Gasteiz;16082;548;2869;3195;486;4605;4379;510;1831;1175;10503;2063

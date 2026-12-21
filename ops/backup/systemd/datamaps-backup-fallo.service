@@ -1,0 +1,10 @@
+# Se dispara por OnFailure= de datamaps-backup.service y datamaps-drill.service: manda a
+# healthchecks el final del journal. healthchecks además avisa solo si NO llega el ping
+# diario (timer parado, linger perdido…), que backup.sh no puede avisar por sí mismo.
+[Unit]
+Description=DataMaps · aviso de copia fallida
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/datamaps-backup.env
+ExecStart=/bin/sh -c 'test -n "$HC_URL" && journalctl --user -u datamaps-backup -u datamaps-drill -n 40 --no-pager | curl -fsS -m 10 --retry 3 --data-binary @- "$HC_URL/fail" || true'

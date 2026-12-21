@@ -1,0 +1,13 @@
+jur,name,n_elections,years,system,category,url,domain,cited_by,link_years,label
+ES-GEN,Spain,,,,Results & vote data,https://infoelectoral.interior.gob.es/opencms/es/elecciones-celebradas/,infoelectoral.interior.gob.es,,,Ministerio del Interior
+DE-FED,Germany,,,,Results & vote data,https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata.html,www.bundeswahlleiterin.de,,,Die Bundeswahlleiterin
+DE-FED,Germany,,,,Boundaries / shapefiles,https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/downloads.html,www.bundeswahlleiterin.de,,,Die Bundeswahlleiterin
+FR-GEN,France,,,,Results & vote data,https://www.data.gouv.fr/,www.data.gouv.fr,,,data.gouv.fr
+FR-GEN,France,,,,Boundaries / shapefiles,https://www.data.gouv.fr/datasets/contours-geographiques-des-circonscriptions-legislatives/,www.data.gouv.fr,,,data.gouv.fr
+IT-GEN,Italy,,,,Results & vote data,https://elezionistorico.interno.gov.it/eligendo/opendata.php,elezionistorico.interno.gov.it,,,Eligendo
+IT-GEN,Italy,,,,Constituency / district,https://www.istat.it/,www.istat.it,,,ISTAT
+PT-GEN,Portugal,,,,Results & vote data,https://github.com/centraldedados/eleicoes-legislativas,github.com,,,Central de Dados
+PT-GEN,Portugal,,,,Results & vote data,https://www.eleicoes.mai.gov.pt/,www.eleicoes.mai.gov.pt,,,SGMAI
+CZ-GEN,Czechia,,,,Results & vote data,https://www.volby.cz/opendata/opendata.htm,www.volby.cz,,,volby.cz
+XX-GEN,Ejemplo,2,2001–2005,LISTA,Cross-checks & misc,https://example.org/elecciones/contraste,example.org,1,2005,example.org
+XX-GEN,Ejemplo,2,2001–2005,LISTA,Results & vote data,https://example.org/elecciones/resultados,example.org,2,2001–2005,example.org

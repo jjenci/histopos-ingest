@@ -1,0 +1,115 @@
+[
+{
+"o": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q42908"
+},
+"d": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1862-01-01T00:00:00Z"
+},
+"dp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"i": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1358-01-01T00:00:00Z"
+},
+"ip": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"en": {
+"xml:lang": "en",
+"type": "literal",
+"value": "Hanseatic League"
+},
+"es": {
+"xml:lang": "es",
+"type": "literal",
+"value": "Liga Hanse\u00e1tica"
+},
+"alianza": {
+"datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+"type": "literal",
+"value": "false"
+}
+},
+{
+"o": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q153867"
+},
+"d": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1915-01-01T00:00:00Z"
+},
+"dp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"i": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1882-01-01T00:00:00Z"
+},
+"ip": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"en": {
+"xml:lang": "en",
+"type": "literal",
+"value": "Triple Alliance"
+},
+"es": {
+"xml:lang": "es",
+"type": "literal",
+"value": "Triple Alianza"
+},
+"alianza": {
+"datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+"type": "literal",
+"value": "true"
+}
+},
+{
+"o": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q7184"
+},
+"i": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1949-04-04T00:00:00Z"
+},
+"ip": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+},
+"en": {
+"xml:lang": "en",
+"type": "literal",
+"value": "NATO"
+},
+"es": {
+"xml:lang": "es",
+"type": "literal",
+"value": "OTAN"
+},
+"alianza": {
+"datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+"type": "literal",
+"value": "true"
+}
+}
+]

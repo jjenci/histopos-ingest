@@ -1,0 +1,31 @@
+id: alfa
+wikidata: Q900900001
+names:
+  - text: Alfa corta
+    lang: en
+    start: "1935"
+    end: "1940"
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 900002
+  - text: Alfa
+    lang: en
+    start: 1900-01-01
+    end: 1935-01-01
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relations 900001, 900002
+  - text: Alfa-no
+    lang: no
+    start: 1900-01-01
+    end: 1935-01-01
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 900001
+  - text: Alfa propia
+    lang: es
+    start: 1900-01-01
+    end: 1935-01-01
+    sources:
+      - source: libro-uno
+        locator: document 1

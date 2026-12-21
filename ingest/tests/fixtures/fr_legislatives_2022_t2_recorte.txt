@@ -1,0 +1,6 @@
+Code du département;Libellé du département;Code de la circonscription;Libellé de la circonscription;Etat saisie;Inscrits;Abstentions;% Abs/Ins;Votants;% Vot/Ins;Blancs;% Blancs/Ins;% Blancs/Vot;Nuls;% Nuls/Ins;% Nuls/Vot;Exprimés;% Exp/Ins;% Exp/Vot;N°Panneau;Sexe;Nom;Prénom;Nuance;Voix;% Voix/Ins;% Voix/Exp;Sièges
+13;Bouches-du-Rhône;04;4ème circonscription;Complet;64943;40532;62,41;24411;37,59;882;1,36;3,61;371;0,57;1,52;23158;35,66;94,87;7;M;NOM001;Prenom;NUP;17118;26,36;73,92;Elu;14;F;NOM002;Prenom;ENS;6040;9,30;26,08;
+2A;Corse-du-Sud;01;1ère circonscription;Complet;52261;27506;52,63;24755;47,37;983;1,88;3,97;564;1,08;2,28;23208;44,41;93,75;9;M;NOM003;Prenom;REG;11195;21,42;48,24;;7;M;NOM004;Prenom;ENS;12013;22,99;51,76;Elu
+38;Isère;03;3ème circonscription;Complet;60402;32384;53,61;28018;46,39;986;1,63;3,52;368;0,61;1,31;26664;44,14;95,17;2;F;NOM005;Prenom;NUP;15326;25,37;57,48;Elu;8;F;NOM006;Prenom;ENS;11338;18,77;42,52;
+ZA;Guadeloupe;01;1ère circonscription;Complet;75973;52948;69,69;23025;30,31;799;1,05;3,47;1124;1,48;4,88;21102;27,78;91,65;2;M;NOM007;Prenom;DVG;15624;20,57;74,04;Elu;7;M;NOM008;Prenom;DVG;5478;7,21;25,96;
+ZZ;Français établis hors de France;01;1ère circonscription;Complet;240992;184549;76,58;56443;23,42;1961;0,81;3,47;69;0,03;0,12;54413;22,58;96,40;8;F;NOM009;Prenom;NUP;24145;10,02;44,37;;9;M;NOM010;Prenom;ENS;30268;12,56;55,63;Elu

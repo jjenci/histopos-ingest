@@ -1,0 +1,10 @@
+source_id,metodo,intervalo_dias,periodo_dias,gracia_horas,nota
+ine_datos_abiertos,api_fecha,7,,48,"Último dato de cada tabla/serie (DATOS_TABLA o DATOS_SERIE con nult=1). Cada tabla publica a su ritmo (mensual, trimestral, anual): sin periodo."
+eurostat_dissemination,api_fecha,7,,48,"`updated` y último periodo de cada dataset filtrado (lastTimePeriod=1). Cada dataset tiene su calendario: sin periodo."
+ggdc_mpd_2023,release,90,,168,"Metadatos Dataverse del DOI (sin bajar el xlsx). Una edición nueva del MPD es otro DOI y otra fuente: aquí solo se vigila que no se retoque la 2023."
+sepe_paro_municipios,head,7,31,72,"HEAD de los dos CSV anuales más recientes y sonda del año siguiente. Publica cada mes."
+imf_weo_2026_10,api_fecha,30,,72,"last-modified de cada indicador en /indicators. Límite: un vintage nuevo del WEO es otra fuente (otro source_id), y aquí sale como cambio estructural."
+cliopatria,release,90,,168,"Último release del repositorio en la API de GitHub. Una versión nueva nunca se ingiere sola: marca la fuente para revisión."
+historical_basemaps,release,30,,168,"Último commit de la rama por defecto en la API de GitHub. El repo cambia a menudo: nunca se ingiere solo, marca la fuente para revisión."
+cshapes_2_0,head,180,,168,"ETag y Last-Modified del geojson. La URL no lleva versión: un cambio nunca se ingiere solo, marca la fuente para revisión."
+chronoatlas,release,90,,168,"Último commit de la rama por defecto en la API de GitHub. Nunca se ingiere solo: marca la fuente para revisión."

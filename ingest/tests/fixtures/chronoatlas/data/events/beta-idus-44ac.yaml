@@ -1,0 +1,9 @@
+id: beta-idus-44ac
+title: A date before Christ
+date: -0043-03-15
+summary: Year -43 is 44 BC.
+polities: [alfa]
+importance: 3
+sources:
+  - source: libro-uno
+    locator: document 2

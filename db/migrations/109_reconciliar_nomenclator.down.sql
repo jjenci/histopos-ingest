@@ -1,0 +1,52 @@
+-- Deshace la 109... sin destruir nada.
+--
+-- La 109 es una RECONCILIACION: declara objetos que en la BD de desarrollo ya
+-- existian antes de ella (se crearon el 2026-09-13, sin migracion)
+-- y que tienen datos: 153.950 entidades de poblacion, la poblacion y la capital de
+-- 8.132 municipios y, colgando de ellas, 145.818 asentamientos del modelo unico
+-- (geo.entidad y sus codigos, jerarquia y fronteras) que cargo la 081.
+--
+-- Un `down` que borrase «lo que creo el up» no puede distinguir una BD donde la
+-- 109 creo los objetos de una donde ya estaban, asi que borraria datos que esta
+-- migracion no cargo y que solo se recuperan volviendo a descargar el ZIP del
+-- CNIG (hoy tras un reCAPTCHA: no es automatizable). Y la 081 —anterior a esta—
+-- LEE `geo.entidad_poblacion`: quitar la tabla dejaria el historial en un estado
+-- que la propia 081 no admite.
+--
+-- Por eso el down solo retira lo que es puro catalogo y se vuelve a sembrar sin
+-- perdida: la fila del comando, y solo si nunca se ha ejecutado. Con jobs en la
+-- bitacora (`ops.job.comando` tiene FK contra `ops.comando`) la fila se queda:
+-- borrar el historial de ejecuciones para poder retirarla seria otra perdida.
+
+DELETE FROM ops.comando c
+ WHERE c.clave = 'ingest-nomenclator'
+   AND NOT EXISTS (SELECT 1 FROM ops.job j WHERE j.comando = c.clave);
+
+-- Lo destructivo queda escrito y COMENTADO: ejecutalo a mano solo si de verdad
+-- quieres desmontar el Nomenclator, y en este orden (las FK lo exigen).
+--
+-- -- 1. El modelo unico: los asentamientos y todo lo que cuelga de ellos
+-- --    (codigos, jerarquia y fronteras caen por ON DELETE CASCADE) y sus nodos
+-- --    del grafo. Fallara si alguna observacion apunta a un asentamiento.
+-- CREATE TEMP TABLE tmp_asentamiento AS
+-- SELECT id, entity_id FROM geo.entidad WHERE origen_modelo = 'geo.entidad_poblacion';
+-- DELETE FROM geo.entidad e USING tmp_asentamiento t WHERE e.id = t.id;
+-- DELETE FROM public.entities x USING tmp_asentamiento t
+--  WHERE x.id = t.entity_id
+--    AND NOT EXISTS (SELECT 1 FROM public.relationships r
+--                     WHERE r.from_entity_id = x.id OR r.to_entity_id = x.id);
+-- DROP TABLE tmp_asentamiento;
+--
+-- -- 2. El nivel del catalogo.
+-- DELETE FROM geo.nivel WHERE key = 'entidad';
+--
+-- -- 3. La capital y la poblacion de los municipios (dato de esta fuente: dejarlo
+-- --    puesto sin la tabla seria dato huerfano).
+-- ALTER TABLE geo.municipio DROP COLUMN IF EXISTS entidad_capital_id;
+-- UPDATE geo.municipio SET poblacion = NULL;
+--
+-- -- 4. La tabla.
+-- DROP TABLE IF EXISTS geo.entidad_poblacion;
+--
+-- La fila de raw.raw_sources no se toca: su dueño es el CSV de fuentes
+-- (`catalog-load`), y de ella cuelgan los documentos y snapshots del raw lake.

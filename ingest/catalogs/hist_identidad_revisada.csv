@@ -1,0 +1,12 @@
+# Decisiones humanas de identidad entre una unidad de una fuente y una polity de OHM (160). Es lo
+# que hace firme una duda de staging.hist_identidad_propuesta: hist.equivalencia apunta por uuid y
+# una reingesta los cambia; esto apunta por referencias estables y se reaplica en cada carga, como
+# metodo 'revision_humana'. Una fila que se quita de aqui se retira de la BD en la carga siguiente.
+# fuente: source_id (cliopatria, historical_basemaps, cshapes_2_0, chronoatlas).
+# unidad: Unidad.clave de esa fuente (su codigo primario).
+# destino: wikidata:Q<n> u ohm_relation:<n>. Nunca un uuid.
+# relacion: misma | parte_de | contiene | dependencia_de | solapa.
+# desde, hasta: tramo en que vale, texto de Postgres (YYYY-MM-DD o YYYY-MM-DD BC), hasta EXCLUSIVO.
+# Vacios: sin limite. La fila manda: no se recorta con las vigencias de la unidad y del destino.
+# nota: por que; revisor: quien; fecha: cuando (YYYY-MM-DD). Las tres son obligatorias.
+fuente,unidad,destino,relacion,desde,hasta,nota,revisor,fecha

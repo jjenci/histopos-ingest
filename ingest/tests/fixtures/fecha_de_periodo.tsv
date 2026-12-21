@@ -1,0 +1,85 @@
+# Casos de indicadores.fecha_de_periodo (migración 176 de la ingesta) y de
+# intervaloDePeriodo(etiqueta, frecuencia).inicio de la app (web/lib/core/tiempo.ts).
+# fecha: el primer día del periodo, con el año con signo y cuatro cifras (-0044-03-15 es el
+# 15 de marzo del 44 a. C.); vacía = la etiqueta no es un periodo de esa frecuencia (la BD da
+# NULL; la app, null). Las líneas que empiezan por # no son casos.
+etiqueta	frecuencia	fecha
+2024	anual	2024-01-01
+1975	anual	1975-01-01
+2100	anual	2100-01-01
+1000	anual	1000-01-01
+1	anual	0001-01-01
+730	anual	0730-01-01
+0730	anual	0730-01-01
+9999	anual	9999-01-01
+-1	anual	-0001-01-01
+-44	anual	-0044-01-01
+-0044	anual	-0044-01-01
+-4501	anual	-4501-01-01
+-4713	anual	-4713-01-01
+0	anual	
+-0	anual	
+0000	anual	
+10000	anual	
+abc	anual	
+2024 	anual	
+ 2024	anual	
++2024	anual	
+2024-S1	semestral	2024-01-01
+2024-S2	semestral	2024-07-01
+1999-S1	semestral	1999-01-01
+730-S2	semestral	0730-07-01
+-44-S2	semestral	-0044-07-01
+2024-S0	semestral	
+2024-S3	semestral	
+2024-S01	semestral	
+0-S1	semestral	
+2024-T1	trimestral	2024-01-01
+2024-T2	trimestral	2024-04-01
+2024-T3	trimestral	2024-07-01
+2024-T4	trimestral	2024-10-01
+1953-T1	trimestral	1953-01-01
+2026-T3	trimestral	2026-07-01
+1-T4	trimestral	0001-10-01
+-4501-T4	trimestral	-4501-10-01
+2024-T0	trimestral	
+2024-T5	trimestral	
+2024-T01	trimestral	
+2024-Q1	trimestral	
+2024-M01	mensual	2024-01-01
+2024-M02	mensual	2024-02-01
+2024-M12	mensual	2024-12-01
+1945-M01	mensual	1945-01-01
+2026-M09	mensual	2026-09-01
+1-M06	mensual	0001-06-01
+-44-M03	mensual	-0044-03-01
+2024-M00	mensual	
+2024-M13	mensual	
+2024-M1	mensual	
+2024-M001	mensual	
+2024-06-03	diaria	2024-06-03
+1979-01-02	diaria	1979-01-02
+2026-09-10	diaria	2026-09-10
+2024-12-31	diaria	2024-12-31
+2024-02-29	diaria	2024-02-29
+2000-02-29	diaria	2000-02-29
+0730-06-01	diaria	0730-06-01
+-0044-03-15	diaria	-0044-03-15
+-0001-02-29	diaria	-0001-02-29
+-0005-02-29	diaria	-0005-02-29
+2023-02-29	diaria	
+1900-02-29	diaria	
+-0002-02-29	diaria	
+2024-04-31	diaria	
+2024-13-01	diaria	
+2024-00-10	diaria	
+2024-06-00	diaria	
+2024-6-3	diaria	
+730-06-01	diaria	
+0000-01-01	diaria	
+2005-01-03	semanal	2005-01-03
+2026-10-05	semanal	2026-10-05
+2024-12-30	semanal	2024-12-30
+2025-12-29	semanal	2025-12-29
+2020-12-28	semanal	2020-12-28
+2024-02-30	semanal	

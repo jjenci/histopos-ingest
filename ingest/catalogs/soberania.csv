@@ -1,0 +1,255 @@
+tipo,esquema,codigo,alpha3,nota
+soberania,iso_3166_1_alpha3,GRL,DNK,territorio dependiente
+soberania,iso_3166_1_alpha3,FRO,DNK,territorio dependiente
+soberania,iso_3166_1_alpha3,ALA,FIN,territorio dependiente
+soberania,iso_3166_1_alpha3,ABW,NLD,territorio dependiente
+soberania,iso_3166_1_alpha3,CUW,NLD,territorio dependiente
+soberania,iso_3166_1_alpha3,SXM,NLD,territorio dependiente
+soberania,iso_3166_1_alpha3,BES,NLD,territorio dependiente
+soberania,iso_3166_1_alpha3,ANT,NLD,territorio dependiente
+soberania,iso_3166_1_alpha3,AIA,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,BMU,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,CYM,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,FLK,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,GIB,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,IOT,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,MSR,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,PCN,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,SGS,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,SHN,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,TCA,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,VGB,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,GGY,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,JEY,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,IMN,GBR,territorio dependiente
+soberania,iso_3166_1_alpha3,ASM,USA,territorio dependiente
+soberania,iso_3166_1_alpha3,GUM,USA,territorio dependiente
+soberania,iso_3166_1_alpha3,MNP,USA,territorio dependiente
+soberania,iso_3166_1_alpha3,PRI,USA,territorio dependiente
+soberania,iso_3166_1_alpha3,VIR,USA,territorio dependiente
+soberania,iso_3166_1_alpha3,UMI,USA,territorio dependiente
+soberania,iso_3166_1_alpha3,ATF,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,BLM,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,MAF,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,NCL,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,PYF,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,SPM,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,WLF,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,GLP,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,GUF,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,REU,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,MTQ,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,MYT,FRA,territorio dependiente
+soberania,iso_3166_1_alpha3,HKG,CHN,territorio dependiente
+soberania,iso_3166_1_alpha3,MAC,CHN,territorio dependiente
+soberania,iso_3166_1_alpha3,COK,NZL,territorio dependiente
+soberania,iso_3166_1_alpha3,NIU,NZL,territorio dependiente
+soberania,iso_3166_1_alpha3,TKL,NZL,territorio dependiente
+soberania,iso_3166_1_alpha3,NFK,AUS,territorio dependiente
+soberania,iso_3166_1_alpha3,HMD,AUS,territorio dependiente
+soberania,iso_3166_1_alpha3,CXR,AUS,territorio dependiente
+soberania,iso_3166_1_alpha3,CCK,AUS,territorio dependiente
+soberania,iso_3166_1_alpha3,SJM,NOR,territorio dependiente
+soberania,iso_3166_1_alpha3,BVT,NOR,territorio dependiente
+pais_actual,iso_3166_1_alpha3,SUN,RUS,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,CSK,CZE,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,DDR,DEU,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,YUG,SRB,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,SCG,SRB,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,DHY,BEN,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,GEL,KIR,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,NHB,VUT,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,XKS,XKX,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,YMD,YEM,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,ZAR,COD,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,BUR,MMR,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,TMP,TLS,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,VDR,VNM,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,RHO,ZWE,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,iso_3166_1_alpha3,HVO,BFA,código retirado (ISO 3166-3) o propio de una fuente
+pais_actual,wikidata,Q34266,RUS,"Imperio ruso, zarato de Rusia, gran principado de Moscú"
+pais_actual,wikidata,Q186096,RUS,"Imperio ruso, zarato de Rusia, gran principado de Moscú"
+pais_actual,wikidata,Q170770,RUS,"Imperio ruso, zarato de Rusia, gran principado de Moscú"
+pais_actual,wikidata,Q12560,TUR,Imperio otomano
+pais_actual,wikidata,Q8733,CHN,"Qing, Ming"
+pais_actual,wikidata,Q9903,CHN,"Qing, Ming"
+pais_actual,wikidata,Q70802,FRA,"III y II República, I República, reino de 1815"
+pais_actual,wikidata,Q71092,FRA,"III y II República, I República, reino de 1815"
+pais_actual,wikidata,Q58296,FRA,"III y II República, I República, reino de 1815"
+pais_actual,wikidata,Q207162,FRA,"III y II República, I República, reino de 1815"
+pais_actual,wikidata,Q174193,GBR,"Reino Unido de GB e Irlanda, reino de Gran Bretaña, Inglaterra, Escocia"
+pais_actual,wikidata,Q161885,GBR,"Reino Unido de GB e Irlanda, reino de Gran Bretaña, Inglaterra, Escocia"
+pais_actual,wikidata,Q179876,GBR,"Reino Unido de GB e Irlanda, reino de Gran Bretaña, Inglaterra, Escocia"
+pais_actual,wikidata,Q230791,GBR,"Reino Unido de GB e Irlanda, reino de Gran Bretaña, Inglaterra, Escocia"
+pais_actual,wikidata,Q215530,IRL,reino de Irlanda
+pais_actual,wikidata,Q43287,DEU,"Imperio alemán, Reich de 1938, RFA, Prusia, Brandeburgo-Prusia, Sacro Imperio"
+pais_actual,wikidata,Q1206012,DEU,"Imperio alemán, Reich de 1938, RFA, Prusia, Brandeburgo-Prusia, Sacro Imperio"
+pais_actual,wikidata,Q713750,DEU,"Imperio alemán, Reich de 1938, RFA, Prusia, Brandeburgo-Prusia, Sacro Imperio"
+pais_actual,wikidata,Q27306,DEU,"Imperio alemán, Reich de 1938, RFA, Prusia, Brandeburgo-Prusia, Sacro Imperio"
+pais_actual,wikidata,Q157367,DEU,"Imperio alemán, Reich de 1938, RFA, Prusia, Brandeburgo-Prusia, Sacro Imperio"
+pais_actual,wikidata,Q12548,DEU,"Imperio alemán, Reich de 1938, RFA, Prusia, Brandeburgo-Prusia, Sacro Imperio"
+pais_actual,wikidata,Q131964,AUT,"Imperio austriaco, Austria-Hungría"
+pais_actual,wikidata,Q28513,AUT,"Imperio austriaco, Austria-Hungría"
+pais_actual,wikidata,Q172579,ITA,reino de Italia
+pais_actual,wikidata,Q48742118,ITA,reino de Italia
+pais_actual,wikidata,Q170174,VAT,Estados Pontificios
+pais_actual,wikidata,Q45670,PRT,reino de Portugal
+pais_actual,wikidata,Q15864,NLD,"reino de 1815, Provincias Unidas, República Bátava"
+pais_actual,wikidata,Q170072,NLD,"reino de 1815, Provincias Unidas, República Bátava"
+pais_actual,wikidata,Q188553,NLD,"reino de 1815, Provincias Unidas, República Bátava"
+pais_actual,wikidata,Q7886026,CHE,"Confederación de 1815, República Helvética, antigua Confederación"
+pais_actual,wikidata,Q206696,CHE,"Confederación de 1815, República Helvética, antigua Confederación"
+pais_actual,wikidata,Q435583,CHE,"Confederación de 1815, República Helvética, antigua Confederación"
+pais_actual,wikidata,Q172107,POL,"República de las Dos Naciones, Polonia de 1938 y 1950, Polonia del Congreso"
+pais_actual,wikidata,Q207272,POL,"República de las Dos Naciones, Polonia de 1938 y 1950, Polonia del Congreso"
+pais_actual,wikidata,Q211274,POL,"República de las Dos Naciones, Polonia de 1938 y 1950, Polonia del Congreso"
+pais_actual,wikidata,Q221457,POL,"República de las Dos Naciones, Polonia de 1938 y 1950, Polonia del Congreso"
+pais_actual,wikidata,Q215443,SWE,reino de Suecia
+pais_actual,wikidata,Q2460755,SWE,reino de Suecia
+pais_actual,wikidata,Q62651,DNK,"Dinamarca-Noruega, Dinamarca, Unión de Kalmar"
+pais_actual,wikidata,Q878461,DNK,"Dinamarca-Noruega, Dinamarca, Unión de Kalmar"
+pais_actual,wikidata,Q62623,DNK,"Dinamarca-Noruega, Dinamarca, Unión de Kalmar"
+pais_actual,wikidata,Q62567,ISL,reino de Islandia
+pais_actual,wikidata,Q600018,HUN,reino y república popular de Hungría
+pais_actual,wikidata,Q16410,HUN,reino y república popular de Hungría
+pais_actual,wikidata,Q203493,ROU,"reino de Rumanía, repúblicas popular y socialista, Principados Unidos"
+pais_actual,wikidata,Q2685298,ROU,"reino de Rumanía, repúblicas popular y socialista, Principados Unidos"
+pais_actual,wikidata,Q842794,ROU,"reino de Rumanía, repúblicas popular y socialista, Principados Unidos"
+pais_actual,wikidata,Q958291,ROU,"reino de Rumanía, repúblicas popular y socialista, Principados Unidos"
+pais_actual,wikidata,Q147909,BGR,zarato y república popular de Bulgaria
+pais_actual,wikidata,Q121932,BGR,zarato y república popular de Bulgaria
+pais_actual,wikidata,Q241748,SRB,"reino y principado de Serbia, Yugoslavia"
+pais_actual,wikidata,Q684030,SRB,"reino y principado de Serbia, Yugoslavia"
+pais_actual,wikidata,Q191077,SRB,"reino y principado de Serbia, Yugoslavia"
+pais_actual,wikidata,Q1290149,SRB,"reino y principado de Serbia, Yugoslavia"
+pais_actual,wikidata,Q140359,CZE,Checoslovaquia
+pais_actual,wikidata,Q853348,CZE,Checoslovaquia
+pais_actual,wikidata,Q1998866,CZE,Checoslovaquia
+pais_actual,wikidata,Q467864,ALB,"Albania (principado, reino, república popular)"
+pais_actual,wikidata,Q187035,ALB,"Albania (principado, reino, república popular)"
+pais_actual,wikidata,Q1048340,ALB,"Albania (principado, reino, república popular)"
+pais_actual,wikidata,Q209065,GRC,reino de Grecia
+pais_actual,wikidata,Q8272919,LTU,Lituania de 1938
+pais_actual,wikidata,Q63158027,IRN,Persia
+pais_actual,wikidata,Q129286,IND,"Raj británico, gobierno de la Compañía, Imperio mogol"
+pais_actual,wikidata,Q2001966,IND,"Raj británico, gobierno de la Compañía, Imperio mogol"
+pais_actual,wikidata,Q33296,IND,"Raj británico, gobierno de la Compañía, Imperio mogol"
+pais_actual,wikidata,Q205662,JPN,shogunato Tokugawa
+pais_actual,wikidata,Q28179,KOR,"Joseon, Imperio coreano"
+pais_actual,wikidata,Q28233,KOR,"Joseon, Imperio coreano"
+pais_actual,wikidata,Q1155700,THA,reino de Rattanakosin
+pais_actual,wikidata,Q1034173,VNM,"Tây Sơn, Vietnam del Sur"
+pais_actual,wikidata,Q180573,VNM,"Tây Sơn, Vietnam del Sur"
+pais_actual,wikidata,Q2376315,MMR,"Birmania británica, Unión de Birmania"
+pais_actual,wikidata,Q7233551,MMR,"Birmania británica, Unión de Birmania"
+pais_actual,wikidata,Q918153,LKA,"Ceilán británico, dominio de Ceilán"
+pais_actual,wikidata,Q2670092,LKA,"Ceilán británico, dominio de Ceilán"
+pais_actual,wikidata,Q7443295,MEX,"Estados Unidos Mexicanos (1850-1914), Nueva España"
+pais_actual,wikidata,Q5788450,MEX,"Estados Unidos Mexicanos (1850-1914), Nueva España"
+pais_actual,wikidata,Q170603,MEX,"Estados Unidos Mexicanos (1850-1914), Nueva España"
+pais_actual,wikidata,Q217230,BRA,"Imperio de Brasil, Estado y gobierno general del Brasil"
+pais_actual,wikidata,Q11876909,BRA,"Imperio de Brasil, Estado y gobierno general del Brasil"
+pais_actual,wikidata,Q26838155,BRA,"Imperio de Brasil, Estado y gobierno general del Brasil"
+pais_actual,wikidata,Q832554,ARG,"Confederación, Provincias Unidas, virreinato del Río de la Plata"
+pais_actual,wikidata,Q738144,ARG,"Confederación, Provincias Unidas, virreinato del Río de la Plata"
+pais_actual,wikidata,Q210551,ARG,"Confederación, Provincias Unidas, virreinato del Río de la Plata"
+pais_actual,wikidata,Q763808,CHL,capitanía general de Chile
+pais_actual,wikidata,Q1620773,CHL,capitanía general de Chile
+pais_actual,wikidata,Q211435,PER,"virreinato del Perú, Perú (1850-1914), Tahuantinsuyo"
+pais_actual,wikidata,Q5900156,PER,"virreinato del Perú, Perú (1850-1914), Tahuantinsuyo"
+pais_actual,wikidata,Q6102778,PER,"virreinato del Perú, Perú (1850-1914), Tahuantinsuyo"
+pais_actual,wikidata,Q28573,PER,"virreinato del Perú, Perú (1850-1914), Tahuantinsuyo"
+pais_actual,wikidata,Q8965,COL,"virreinato y Nuevo Reino de Granada, Nueva Granada, Colombia de 1880"
+pais_actual,wikidata,Q2077264,COL,"virreinato y Nuevo Reino de Granada, Nueva Granada, Colombia de 1880"
+pais_actual,wikidata,Q630882,COL,"virreinato y Nuevo Reino de Granada, Nueva Granada, Colombia de 1880"
+pais_actual,wikidata,Q1061488,COL,"virreinato y Nuevo Reino de Granada, Nueva Granada, Colombia de 1880"
+pais_actual,wikidata,Q10463,VEN,"capitanía general, Estado y Estados Unidos de Venezuela, provincia de Caracas"
+pais_actual,wikidata,Q39501433,VEN,"capitanía general, Estado y Estados Unidos de Venezuela, provincia de Caracas"
+pais_actual,wikidata,Q5848651,VEN,"capitanía general, Estado y Estados Unidos de Venezuela, provincia de Caracas"
+pais_actual,wikidata,Q21296156,VEN,"capitanía general, Estado y Estados Unidos de Venezuela, provincia de Caracas"
+pais_actual,wikidata,Q3408341,VEN,"capitanía general, Estado y Estados Unidos de Venezuela, provincia de Caracas"
+pais_actual,wikidata,Q2039931,CUB,"capitanía general de Cuba, Cuba de 1900-1914"
+pais_actual,wikidata,Q14905932,CUB,"capitanía general de Cuba, Cuba de 1900-1914"
+pais_actual,wikidata,Q7891201,CUB,"capitanía general de Cuba, Cuba de 1900-1914"
+pais_actual,wikidata,Q51545918,DOM,"República Dominicana (1850-1950), capitanía general de Santo Domingo"
+pais_actual,wikidata,Q6123742,DOM,"República Dominicana (1850-1950), capitanía general de Santo Domingo"
+pais_actual,wikidata,Q51547013,DOM,"República Dominicana (1850-1950), capitanía general de Santo Domingo"
+pais_actual,wikidata,Q31389,DOM,"República Dominicana (1850-1950), capitanía general de Santo Domingo"
+pais_actual,wikidata,Q2919465,DOM,"República Dominicana (1850-1950), capitanía general de Santo Domingo"
+pais_actual,wikidata,Q861551,HTI,"Saint-Domingue, reino, imperio y república de Haití"
+pais_actual,wikidata,Q1472105,HTI,"Saint-Domingue, reino, imperio y república de Haití"
+pais_actual,wikidata,Q2979717,HTI,"Saint-Domingue, reino, imperio y república de Haití"
+pais_actual,wikidata,Q5864743,HTI,"Saint-Domingue, reino, imperio y república de Haití"
+pais_actual,wikidata,Q97704156,HTI,"Saint-Domingue, reino, imperio y república de Haití"
+pais_actual,wikidata,Q1121436,CAN,Provincia Unida de Canadá
+pais_actual,wikidata,Q18348382,AUS,"colonias de Nueva Gales del Sur, Australia Occidental y Meridional, Queensland, Victoria, Tasmania"
+pais_actual,wikidata,Q57676556,AUS,"colonias de Nueva Gales del Sur, Australia Occidental y Meridional, Queensland, Victoria, Tasmania"
+pais_actual,wikidata,Q35715,AUS,"colonias de Nueva Gales del Sur, Australia Occidental y Meridional, Queensland, Victoria, Tasmania"
+pais_actual,wikidata,Q28401203,AUS,"colonias de Nueva Gales del Sur, Australia Occidental y Meridional, Queensland, Victoria, Tasmania"
+pais_actual,wikidata,Q56850459,AUS,"colonias de Nueva Gales del Sur, Australia Occidental y Meridional, Queensland, Victoria, Tasmania"
+pais_actual,wikidata,Q5148519,AUS,"colonias de Nueva Gales del Sur, Australia Occidental y Meridional, Queensland, Victoria, Tasmania"
+pais_actual,wikidata,Q2594990,NZL,dominio y colonia de Nueva Zelanda
+pais_actual,wikidata,Q5148518,NZL,dominio y colonia de Nueva Zelanda
+pais_actual,wikidata,Q193619,ZAF,"Unión Sudafricana, colonia del Cabo"
+pais_actual,wikidata,Q370736,ZAF,"Unión Sudafricana, colonia del Cabo"
+pais_actual,wikidata,Q124943,EGY,"reino de Egipto, República Árabe Unida"
+pais_actual,wikidata,Q170468,EGY,"reino de Egipto, República Árabe Unida"
+pais_actual,wikidata,Q541455,SDN,"Sudán angloegipcio, Sudán turco-egipcio"
+pais_actual,wikidata,Q2464621,SDN,"Sudán angloegipcio, Sudán turco-egipcio"
+pais_actual,wikidata,Q207521,ETH,Imperio etíope
+pais_actual,wikidata,Q131429368,MAR,"sultanato jerifiano, protectorado francés"
+pais_actual,wikidata,Q907234,MAR,"sultanato jerifiano, protectorado francés"
+pais_actual,wikidata,Q218272,DZA,"Argelia francesa, regencia de Argel"
+pais_actual,wikidata,Q3045696,DZA,"Argelia francesa, regencia de Argel"
+pais_actual,wikidata,Q2017684,TUN,protectorado francés de Túnez
+pais_actual,wikidata,Q3433694,LBY,Tripolitania y Cirenaica italianas
+pais_actual,wikidata,Q666893,LBY,Tripolitania y Cirenaica italianas
+pais_actual,wikidata,Q76048,COD,"Estado Libre del Congo, Congo belga, Zaire"
+pais_actual,wikidata,Q213510,COD,"Estado Libre del Congo, Congo belga, Zaire"
+pais_actual,wikidata,Q618399,COD,"Estado Libre del Congo, Congo belga, Zaire"
+pais_actual,wikidata,Q6500954,COD,"Estado Libre del Congo, Congo belga, Zaire"
+pais_actual,wikidata,Q188161,IDN,"Indias Orientales Neerlandesas, Estados Unidos de Indonesia"
+pais_actual,wikidata,Q523435,IDN,"Indias Orientales Neerlandesas, Estados Unidos de Indonesia"
+pais_actual,wikidata,Q5501842,MDG,"colonia de Madagascar, República Malgache, reino de Imerina"
+pais_actual,wikidata,Q6740997,MDG,"colonia de Madagascar, República Malgache, reino de Imerina"
+pais_actual,wikidata,Q1071439,MDG,"colonia de Madagascar, República Malgache, reino de Imerina"
+pais_actual,wikidata,Q2721139,PHL,"Filipinas españolas y estadounidenses, Commonwealth"
+pais_actual,wikidata,Q3199818,PHL,"Filipinas españolas y estadounidenses, Commonwealth"
+pais_actual,wikidata,Q31351948,PHL,"Filipinas españolas y estadounidenses, Commonwealth"
+pais_actual,wikidata,Q6042084,PHL,"Filipinas españolas y estadounidenses, Commonwealth"
+pais_actual,wikidata,Q146328,PHL,"Filipinas españolas y estadounidenses, Commonwealth"
+pais_actual,wikidata,Q2538511,KEN,"Kenia británica, África Oriental Británica"
+pais_actual,wikidata,Q876185,KEN,"Kenia británica, África Oriental Británica"
+pais_actual,wikidata,Q153963,TZA,"África Oriental Alemana, territorio de Tanganica"
+pais_actual,wikidata,Q158725,TZA,"África Oriental Alemana, territorio de Tanganica"
+pais_actual,wikidata,Q153665,NAM,África del Sudoeste Alemana
+pais_actual,wikidata,Q668294,CMR,"Kamerun, Camerún francés"
+pais_actual,wikidata,Q1028848,CMR,"Kamerun, Camerún francés"
+pais_actual,wikidata,Q161062,TGO,Togo alemán
+pais_actual,wikidata,Q5148517,NGA,"colonia y protectorado de Nigeria, I República"
+pais_actual,wikidata,Q3511905,NGA,"colonia y protectorado de Nigeria, I República"
+pais_actual,wikidata,Q503623,GHA,Costa de Oro
+pais_actual,wikidata,Q953903,ZMB,Barotselandia-Rodesia del Noroeste
+pais_actual,wikidata,Q750583,ZWE,"Rodesia del Sur, Rodesia"
+pais_actual,wikidata,Q217169,ZWE,"Rodesia del Sur, Rodesia"
+pais_actual,wikidata,Q1649306,MWI,"Nyasalandia, África Central Británica"
+pais_actual,wikidata,Q2642989,MWI,"Nyasalandia, África Central Británica"
+pais_actual,wikidata,Q1097943,UGA,protectorado de Uganda
+pais_actual,wikidata,Q747314,BWA,Bechuanalandia
+pais_actual,wikidata,Q7559152,SOM,"República Democrática Somalí, Somalilandia británica"
+pais_actual,wikidata,Q662653,SOM,"República Democrática Somalí, Somalilandia británica"
+pais_actual,wikidata,Q889394,MOZ,colonia de Mozambique
+pais_actual,wikidata,Q2826232,AGO,África Occidental Portuguesa
+pais_actual,wikidata,Q918126,GUY,Guayana británica
+pais_actual,wikidata,Q1643555,BLZ,Belice británico
+pais_actual,wikidata,Q1771373,AFG,protectorado de Afganistán
+pais_actual,wikidata,Q26234937,SYR,República siria (mandato)
+pais_actual,wikidata,Q130842,LBN,República libanesa (mandato)
+pais_actual,wikidata,Q1121819,JOR,emirato de Transjordania
+pais_actual,wikidata,Q157734,OMN,sultanato de Mascate y Omán
+pais_actual,wikidata,Q1433867,KAZ,kanato kazajo
+pais_actual,wikidata,Q577668,UZB,kanato y emirato de Bujará
+pais_actual,wikidata,Q746558,UZB,kanato y emirato de Bujará
+pais_actual,wikidata,Q1232988,ERI,"colonia de Eritrea, Eritrea británica"
+pais_actual,wikidata,Q136498582,ERI,"colonia de Eritrea, Eritrea británica"
+pais_actual,wikidata,Q468814,BEN,reino de Dahomey

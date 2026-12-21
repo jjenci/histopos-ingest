@@ -1,0 +1,73 @@
+alias,ref_esquema,ref_codigo,nota
+# Catalogo de IDENTIDAD, no de hechos historicos: dice que polities cargadas SON un principal
+# que Wikidata u OHM nombran con un objeto que la BD no tiene (un «imperio», o un Estado cuya
+# polity solo cubre su ultimo regimen). La relacion se parte despues por fragmento coetaneo
+# (`relaciones_hist.parte_por_fragmentos`). Las referencias son codigos estables
+# (wikidata / ohm_relation), nunca uuids. Cada fila es comprobable contra hist.entity_code.
+Q8680,wikidata,Q179876,Imperio britanico -> Reino de Inglaterra (colonias inglesas anteriores a 1707)
+Q8680,wikidata,Q161885,Imperio britanico -> Reino de Gran Bretana (1707-1800)
+Q8680,wikidata,Q174193,Imperio britanico -> Reino Unido de Gran Bretana e Irlanda (1801-1922)
+Q8680,wikidata,Q145,Imperio britanico -> Reino Unido (1922-)
+Q145,wikidata,Q161885,Reino Unido en P17 de colonias anteriores a 1801
+Q145,wikidata,Q174193,Reino Unido en P17 de colonias anteriores a 1922
+Q112660052,wikidata,Q129286,India britanica (P361 de los estados principescos) -> la polity del Raj
+Q80702,wikidata,Q29,Imperio espanol -> Espana (1479-)
+Q142,wikidata,Q237131,Francia en P17 -> Reino de Francia (987-1050)
+Q142,ohm_relation,2810170,Francia en P17 -> Reino de Francia (1050-1301; OHM sin QID)
+Q142,ohm_relation,2956030,Francia en P17 -> Reino de Francia (1301-1513; OHM sin QID)
+Q142,ohm_relation,2956034,Francia en P17 -> Reino de Francia (1513-1518; OHM sin QID)
+Q142,ohm_relation,2956033,Francia en P17 -> Reino de Francia (1518-1648; OHM sin QID)
+Q142,ohm_relation,2810169,Francia en P17 -> Reino de Francia (1648-1659; OHM sin QID)
+Q142,wikidata,Q70972,Francia en P17 -> Reino de Francia (1659-1792)
+Q142,wikidata,Q58296,Francia en P17 -> Primera Republica (1792-1804)
+Q142,wikidata,Q71084,Francia en P17 -> Primer Imperio (1804-1814)
+Q142,wikidata,Q207162,Francia en P17 -> Restauracion y Monarquia de Julio (1814-1848)
+Q142,wikidata,Q71092,Francia en P17 -> fragmento 1848-1870 (Segunda Republica / Segundo Imperio)
+Q142,wikidata,Q70802,Francia en P17 -> Tercera Republica (1870-1940)
+Q142,wikidata,Q69808,Francia en P17 -> Estado frances de Vichy (1940-1944)
+Q142,wikidata,Q69829,Francia en P17 -> Gobierno provisional / Cuarta Republica (1945-1947)
+Q179023,alias,Q142,Imperio colonial frances -> los mismos fragmentos de Francia
+Q179023,wikidata,Q142,Imperio colonial frances -> Francia (1947-)
+Q329618,wikidata,Q43287,Imperio colonial aleman -> Imperio aleman (1871-1918)
+Q329618,wikidata,Q1206012,Imperio colonial aleman -> Reich aleman (1918-1945; colonias perdidas en 1919)
+Q926295,wikidata,Q172579,Imperio italiano -> Reino de Italia (1861-1945)
+Q200464,wikidata,Q45670,Imperio portugues -> Reino de Portugal (1139-1910)
+Q200464,wikidata,Q45,Imperio portugues -> Portugal (1910-)
+Q815524,wikidata,Q31,Imperio belga -> Belgica (1830-)
+Q130654,wikidata,Q170072,Imperio neerlandes -> Republica de los Paises Bajos (1581-1795)
+Q130654,wikidata,Q15864,Imperio neerlandes -> Reino de los Paises Bajos (1815-1839)
+Q130654,wikidata,Q29999,Imperio neerlandes -> Reino de los Paises Bajos (1839-)
+Q302132,wikidata,Q35,Imperio colonial danes -> Dinamarca (1864-); antes de 1864 no hay polity cargada
+Q188712,ohm_relation,2889892,Imperio del Japon: OHM lo trae en 15 lindes sin QID (1868-1869)
+Q188712,ohm_relation,2889928,Imperio del Japon (1869)
+Q188712,ohm_relation,2889929,Imperio del Japon (1869-1879)
+Q188712,ohm_relation,2694481,Imperio del Japon (1879-1895)
+Q188712,ohm_relation,2694482,Imperio del Japon (1895-1898)
+Q188712,ohm_relation,2889890,Imperio del Japon (1898-1905)
+Q188712,ohm_relation,2694483,Imperio del Japon (1905-1910)
+Q188712,ohm_relation,2694484,Imperio del Japon (1910-1919)
+Q188712,ohm_relation,2889768,Imperio del Japon (1919-1920)
+Q188712,ohm_relation,2851273,Imperio del Japon (1920-1925)
+Q188712,ohm_relation,2889779,Imperio del Japon (1925-1931)
+Q188712,ohm_relation,2889894,Imperio del Japon (1931-1939)
+Q188712,ohm_relation,2948948,Imperio del Japon (1939-1945)
+Q188712,ohm_relation,2889870,Imperio del Japon (1945)
+Q188712,ohm_relation,2889895,Imperio del Japon (1945-1947)
+Q8733,ohm_relation,2918531,Qing antes de tomar Pekin (1636-1644): OHM lo trae sin QID
+# Valores de texto de las etiquetas colony_of / dependency_of de OpenHistoricalMap.
+ohm:British Empire,alias,Q8680,etiqueta OHM
+ohm:Britain,alias,Q8680,etiqueta OHM
+ohm:French Empire,alias,Q179023,etiqueta OHM
+ohm:France,alias,Q179023,etiqueta OHM
+ohm:Spanish Empire,alias,Q80702,etiqueta OHM
+ohm:Italy,alias,Q926295,etiqueta OHM
+ohm:Portugal,alias,Q200464,etiqueta OHM
+ohm:Portuguese Empire,alias,Q200464,etiqueta OHM
+ohm:Dutch Empire,alias,Q130654,etiqueta OHM
+ohm:German Empire,alias,Q329618,etiqueta OHM
+ohm:Germany,alias,Q329618,etiqueta OHM
+ohm:Belgium,alias,Q815524,etiqueta OHM
+ohm:United States of America,wikidata,Q30,etiqueta OHM
+ohm:New Zealand,wikidata,Q664,etiqueta OHM (dependencias de Nueva Zelanda: Tokelau, Niue...)
+Q228990,wikidata,Q71092,Primer/Segundo Imperio frances (part_of:empire de OHM) -> fragmento 1848-1870
+Q228990,alias,Q142,Imperio frances -> resto de fragmentos de Francia

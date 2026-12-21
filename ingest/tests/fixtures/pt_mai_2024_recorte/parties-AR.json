@@ -1,0 +1,104 @@
+[
+ {
+  "acronym": "ADN",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "ALTERNATIVA DEMOCRÁTICA NACIONAL"
+ },
+ {
+  "acronym": "B.E.",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Bloco de Esquerda"
+ },
+ {
+  "acronym": "CH",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "CHEGA"
+ },
+ {
+  "acronym": "E",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Ergue-te"
+ },
+ {
+  "acronym": "IL",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Iniciativa Liberal"
+ },
+ {
+  "acronym": "JPP",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Juntos pelo Povo"
+ },
+ {
+  "acronym": "L",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "LIVRE"
+ },
+ {
+  "acronym": "MPT.A",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "ALTERNATIVA 21"
+ },
+ {
+  "acronym": "NC",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Nós, Cidadãos!"
+ },
+ {
+  "acronym": "ND",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "NOVA DIREITA"
+ },
+ {
+  "acronym": "PAN",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "PESSOAS-ANIMAIS-NATUREZA"
+ },
+ {
+  "acronym": "PCP-PEV",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "CDU - Coligação Democrática Unitária"
+ },
+ {
+  "acronym": "PCTP/MRPP",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Partido Comunista dos Trabalhadores Portugueses"
+ },
+ {
+  "acronym": "PPD/PSD.CDS-PP.PPM",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "ALIANÇA DEMOCRÁTICA"
+ },
+ {
+  "acronym": "PS",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Partido Socialista"
+ },
+ {
+  "acronym": "R.I.R.",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Reagir Incluir Reciclar"
+ },
+ {
+  "acronym": "VP",
+  "coalition": false,
+  "groupOfCitizens": false,
+  "name": "Volt Portugal"
+ }
+]

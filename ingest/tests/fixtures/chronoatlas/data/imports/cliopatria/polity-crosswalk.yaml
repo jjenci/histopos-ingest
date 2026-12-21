@@ -1,0 +1,15 @@
+# Sintético: la misma forma que el de verdad, con unidades inventadas.
+
+- unit: cliopatria-alfa-sintetica
+  matches:
+    - polity: alfa
+      kind: same-state
+      why: The same Wikidata ID (Q900900001).
+
+- unit: cliopatria-beta-sintetica
+  matches:
+    - polity: beta
+      kind: same-state
+      why: >-
+        The same name ("Beta") in
+        overlapping years.

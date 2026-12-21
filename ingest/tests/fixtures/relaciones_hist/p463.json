@@ -1,0 +1,64 @@
+[
+{
+"st": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/statement/q142-d1c7e1a5-463c-6963-09cd-8b6298e430a6"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1945-10-24T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q142"
+},
+"o": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1065"
+}
+},
+{
+"st": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/statement/q142-D1DC259A-6781-466D-9B95-BC1A4B07B471"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1949-04-04T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q142"
+},
+"o": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q7184"
+}
+},
+{
+"st": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/statement/Q30623-DCCCAFC0-2323-4A10-A730-F3A567BD2DBE"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q30623"
+},
+"o": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q43056"
+}
+}
+]

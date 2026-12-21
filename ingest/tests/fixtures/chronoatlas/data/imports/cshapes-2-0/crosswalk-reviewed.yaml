@@ -1,0 +1,8 @@
+# Sintético.
+- area: { south: 34, west: -25, north: 72, east: 45 }
+  from: "1914"
+  until: "1945"
+  reviewed: 2026-09-29
+  map: cliopatria
+  notes: >-
+    Solo los enlaces a Cliopatria: los de OHM quedan sin revisar en este fichero.

@@ -1,0 +1,15 @@
+# Copia diaria de DataMaps (ops/backup/backup.sh). Unidad de usuario (systemd --user) del
+# usuario que ejecuta Docker rootless, con linger. Instalar con ops/backup/instalar-vps.sh.
+[Unit]
+Description=DataMaps · copia diaria de Postgres y raw lake
+OnFailure=datamaps-backup-fallo.service
+After=default.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/datamaps-ingest/ops/backup/backup.sh
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=3h
+Environment=DATAMAPS_BACKUP_ENV=%h/.config/datamaps-backup.env
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin

@@ -1,0 +1,7 @@
+;;;;PARO REGISTRADO POR MUNICIPIOS DESGLOSADO POR SEXO, TRAMOS DE EDAD Y SECTOR DE LA ACTIVIDAD ECONÓMICA;;;;;;;;;;;;;;;
+Código mes ;mes;Código de CA;Comunidad Autónoma;Codigo Provincia;Provincia;Codigo Municipio; Municipio;total Paro Registrado;Paro hombre edad < 25;Paro hombre edad 25 -45 ;Paro hombre edad >=45;Paro mujer edad < 25;Paro mujer edad 25 -45 ;Paro mujer edad >=45;Paro Agricultura;Paro Industria;Paro Construcción;Paro Servicios;Paro Sin empleo Anterior
+202301;Enero de 2023;1;Andalucía;4;Almería;04094;Turrillas;<5;0;<5;<5;0;<5;<5;0;0;<5;<5;0
+202301;Enero de 2023;10;Comunitat Valenciana;46;Valencia/Valéncia;46117;Emperador;30;<5;<5;6;<5;6;10;0;<5;<5;25;<5
+202301;Enero de 2023;10;Comunitat Valenciana;46;Valencia/Valéncia;46152;Llocnou de la Corona;10;0;<5;<5;0;0;<5;0;<5;<5;6;0
+202301;Enero de 2023;10;Comunitat Valenciana;46;Valencia/Valéncia;46250;Valencia;49410;1289;7145;11620;1162;10703;17491;719;4182;3217;38451;2841
+202301;Enero de 2023;13;Madrid, Comunidad de;28;Madrid;28079;Madrid;145707;4694;22187;35578;4231;30826;48191;949;6273;10349;118073;10063

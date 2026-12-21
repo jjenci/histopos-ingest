@@ -1,0 +1,29 @@
+{
+  "api": {"version": "1"},
+  "indicators": {
+    "NGDPD": {
+      "label": "GDP, current prices",
+      "description": "Total value at current prices.",
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "Billions of U.S. dollars",
+      "dataset": "WEO",
+      "last-modified": "2026-10-13 16:07:35"
+    },
+    "NGDPDPC": {
+      "label": "GDP per capita, current prices",
+      "description": "Gross domestic product per capita.",
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "U.S. dollars",
+      "dataset": "WEO",
+      "last-modified": "2026-10-13 16:07:35"
+    },
+    "GGXWDG_NGDP": {
+      "label": "General government gross debt",
+      "description": "Percent of GDP.",
+      "source": "Fiscal Monitor (October 2026)",
+      "unit": "Percent of GDP",
+      "dataset": "FM",
+      "last-modified": "2026-10-20 10:00:00"
+    }
+  }
+}

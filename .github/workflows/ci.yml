@@ -1,0 +1,162 @@
+# CI de la ingesta: linter y suite de tests, lo mismo que se ejecutaba a mano dentro
+# del contenedor `ingest`.
+#
+# El job `ingest` no necesita base de datos: ningún test se conecta a Postgres (la
+# BD se dobla a mano en test_pipeline.py). El job `bd-desde-cero` sí levanta una,
+# vacía, y la lleva hasta la última migración con db/bootstrap.sh.
+#
+# OJO con `test_worker.py`: comprueba que la semilla de `ops.comando` y la lista
+# blanca del worker no se separen, y para eso busca `db/migrations`. Lo resuelve
+# solo desde el checkout (`ingest/tests/..` → raíz del repo), pero por eso el job
+# NO puede ejecutarse sobre `ingest/` en aislamiento.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ingest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'   # lo que exige requires-python en pyproject.toml
+          cache: pip
+          cache-dependency-path: ingest/pyproject.toml
+
+      # Instalación editable con los extras `dev` (pytest + ruff), que ya están
+      # declarados en pyproject.toml: la CI no inventa versiones propias.
+      - run: pip install -e ".[dev]"
+
+      - name: Linter
+        run: ruff check .
+
+      - name: Tests
+        run: pytest -q
+
+  # ── La BD desde cero ────────────────────────────────────────────────────────
+  # Levanta un Postgres vacío y lo lleva hasta la última migración y un estado
+  # mínimo con db/bootstrap.sh --ci (baseline → migrate force → migrate up →
+  # catalog-load → ingest-geo con la copia local de es-atlas). Sin red externa
+  # salvo PyPI y la release de migrate. Es lo que impone la regla del baseline:
+  # una migración nueva que lea datos de la ingesta falla aquí (db/baseline/README.md).
+  bd-desde-cero:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgis/postgis:16-3.5
+        env:
+          POSTGRES_USER: datamaps
+          POSTGRES_PASSWORD: datamaps
+          POSTGRES_DB: datamaps
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -h 127.0.0.1 -U datamaps"
+          --health-interval 5s --health-timeout 5s --health-retries 30
+    env:
+      DATABASE_URL: postgres://datamaps:datamaps@localhost:5432/datamaps?sslmode=disable
+      PGPASSWORD: datamaps
+      MIGRATE_VERSION: v4.17.1
+      MIGRATE_SHA256: ddb3fe2c5f7a3a87b0fbcd451f56b5630208dc0a897ea3c73b2084431f166112
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: ingest/pyproject.toml
+
+      - run: pip install -e "ingest[dev]"
+
+      - name: psql y migrate
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client
+          curl -fsSL -o migrate.tgz "https://github.com/golang-migrate/migrate/releases/download/${MIGRATE_VERSION}/migrate.linux-amd64.tar.gz"
+          echo "${MIGRATE_SHA256}  migrate.tgz" | sha256sum -c -
+          tar -xzf migrate.tgz migrate && sudo mv migrate /usr/local/bin/migrate && rm migrate.tgz
+          migrate -version
+
+      - name: bootstrap desde cero
+        env:
+          PSQL: psql -h localhost -U datamaps -d datamaps
+          MIGRATE: migrate -path db/migrations -database ${{ env.DATABASE_URL }}
+          INGEST: python -m datamaps_ingest.cli
+        run: bash db/bootstrap.sh --ci
+
+      # Las pruebas con BD de orden_fuentes (175), de la frecuencia y la fecha (176:
+      # fecha_de_periodo contra fixtures/fecha_de_periodo.tsv, triggers, fechas-completar,
+      # entidades por lotes del pipeline; en esta BD, ya en la 177, vuelven antes a la 176 con el
+      # down de la 177), de asentamientos-publicar (fase 4, I5: de punta a punta por run_ingest,
+      # dos pasadas, variaciones del origen, corte y fusión) y de la fecha obligatoria y el
+      # catálogo con periodos tipados (177: up y down, paridad de catalogo_cobertura con la de la
+      # 106, refrescar_catalogo, app_web, contención del cambio final) sobre la BD que acaba de
+      # levantar el job: cada una en una transacción que se revierte (las de `confirmado` de la
+      # 176 y las de contención de la 177 confirman filas u objetos propios y los deshacen al
+      # acabar, o al empezar la pasada siguiente si una se corta). Segundos. Las demás pruebas con
+      # BD no van aquí: varias aplican el down de su migración dentro de la transacción y chocan
+      # con migraciones posteriores (la vista de la 173). Las de la 178 (el Congreso y la
+      # participación en las tablas genéricas: sincronización, paridad de las vistas con la rama
+      # de la 158, down, y el volcado de la participación por el cargador común) siembran una
+      # jurisdicción, provincias y una elección sintéticas y se revierten. Las de la 179 (resultado y
+      # participación por entidad: reparto por nivel, la genérica por delante, sección = suma de sus
+      # mesas, partido canónico, niveles de cada elección, permisos y down) siembran datos
+      # sintéticos en todos los niveles y se revierten; las de la 178 y la 179 deshacen antes, en su
+      # transacción, las migraciones posteriores que dependan de lo suyo. Las de la 180 (las medidas
+      # electorales en el catálogo: catálogo creado, eje abierto, voto limitado no agregable al
+      # insertar una regla de reparto, idempotencia de la sincronización y down) siembran
+      # jurisdicciones sintéticas y se revierten. Las de la 182 (resultado_de y participacion_de leen
+      # la tabla del nivel: las mismas filas que las vistas de la 179 con listas pequeñas, grandes y
+      # mezcladas, argumentos nulos, permisos y down a la 179) usan el mundo sintético de la 179. Las
+      # de la 183 (familias de siglas y valores por defecto de las plantillas: paridad con
+      # normalizeSigla de la app sobre la fixture, regla propia de una jurisdicción, v_partido, CHECK,
+      # app_web y down) siembran jurisdicciones y partidos sintéticos y se revierten. Las de la 185
+      # (campo público: una columna nueva pasa por meta-sync y nace privada, backfill, app_web y
+      # down) añaden una columna a raw.raw_sources en su transacción y se revierten.
+      - name: pruebas con BD de la 175, la 176, asentamientos-publicar, la 177, la 178, la 179, la 180, la 181, la 182, la 183 y la 185
+        working-directory: ingest
+        env:
+          DATAMAPS_TEST_DSN: ${{ env.DATABASE_URL }}
+        run: >-
+          python -m pytest -q -p no:cacheprovider tests/test_orden_fuentes.py
+          tests/test_frecuencia_fecha.py tests/test_asentamientos_publicar.py
+          tests/test_fecha_obligatoria_catalogo.py tests/test_congreso_generico.py
+          tests/test_participacion_generica.py tests/test_resultado_por_entidad.py
+          tests/test_medidas_electorales_catalogo.py tests/test_elecciones_periodos.py
+          tests/test_resultado_de_por_nivel.py tests/test_familias_sigla.py
+          tests/test_campo_publico.py
+
+      - name: drift entre baseline y migraciones (aviso)
+        run: bash db/baseline/comprobar_drift.sh
+
+      # restauracion_pg_test.sh levanta su propio Postgres efímero (docker, imagen postgis
+      # alpine) para restore-editorial.sh y el intercambio de restore.sh: unos minutos más.
+      - name: tests de ops/backup (rotación, configuración, guardas, restauración en un Postgres efímero)
+        run: |
+          sudo apt-get install -y -qq rclone
+          for t in ops/backup/tests/*_test.sh; do echo "── $t"; bash "$t"; done
+
+      # vacuum-visibilidad.sh (fase 7) contra su propio Postgres efímero: lista, --aplicar,
+      # nombres rechazados, no arranca con esperas de lock y se cancela si bloquea a otro.
+      - name: tests de ops/mantenimiento
+        run: |
+          for t in ops/mantenimiento/tests/*_test.sh; do echo "── $t"; bash "$t"; done
+
+      - name: la última migración tiene down
+        run: |
+          migrate -path db/migrations -database "$DATABASE_URL" down 1
+          migrate -path db/migrations -database "$DATABASE_URL" up
+          ultima=$(ls db/migrations/*.up.sql | sed -E 's#.*/0*([0-9]+)_.*#\1#' | sort -n | tail -1)
+          test "$(migrate -path db/migrations -database "$DATABASE_URL" version 2>&1)" = "$ultima"

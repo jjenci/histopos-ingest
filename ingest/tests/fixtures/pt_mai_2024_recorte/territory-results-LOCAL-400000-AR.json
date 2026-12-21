@@ -1,0 +1,106 @@
+{
+ "territoryKey": "LOCAL-400000",
+ "territoryName": "Açores",
+ "currentResults": {
+  "availableMandates": 0,
+  "blankVotes": 2621,
+  "nullVotes": 1070,
+  "numberVoters": 106273,
+  "percentageVoters": 46.19,
+  "totalMandates": 5,
+  "resultsParty": [
+   {
+    "acronym": "PPD/PSD.CDS-PP.PPM",
+    "votes": 42343,
+    "mandates": 2,
+    "percentage": 39.84,
+    "validVotesPercentage": 41.28
+   },
+   {
+    "acronym": "PS",
+    "votes": 31015,
+    "mandates": 2,
+    "percentage": 29.18,
+    "validVotesPercentage": 30.23
+   },
+   {
+    "acronym": "CH",
+    "votes": 16744,
+    "mandates": 1,
+    "percentage": 15.76,
+    "validVotesPercentage": 16.32
+   },
+   {
+    "acronym": "B.E.",
+    "votes": 3622,
+    "mandates": 0,
+    "percentage": 3.41,
+    "validVotesPercentage": 3.53
+   },
+   {
+    "acronym": "IL",
+    "votes": 2882,
+    "mandates": 0,
+    "percentage": 2.71,
+    "validVotesPercentage": 2.81
+   },
+   {
+    "acronym": "L",
+    "votes": 1816,
+    "mandates": 0,
+    "percentage": 1.71,
+    "validVotesPercentage": 1.77
+   },
+   {
+    "acronym": "PAN",
+    "votes": 1654,
+    "mandates": 0,
+    "percentage": 1.56,
+    "validVotesPercentage": 1.61
+   },
+   {
+    "acronym": "PCP-PEV",
+    "votes": 1160,
+    "mandates": 0,
+    "percentage": 1.09,
+    "validVotesPercentage": 1.13
+   },
+   {
+    "acronym": "ADN",
+    "votes": 829,
+    "mandates": 0,
+    "percentage": 0.78,
+    "validVotesPercentage": 0.81
+   },
+   {
+    "acronym": "JPP",
+    "votes": 213,
+    "mandates": 0,
+    "percentage": 0.2,
+    "validVotesPercentage": 0.21
+   },
+   {
+    "acronym": "R.I.R.",
+    "votes": 125,
+    "mandates": 0,
+    "percentage": 0.12,
+    "validVotesPercentage": 0.12
+   },
+   {
+    "acronym": "VP",
+    "votes": 115,
+    "mandates": 0,
+    "percentage": 0.11,
+    "validVotesPercentage": 0.11
+   },
+   {
+    "acronym": "E",
+    "votes": 64,
+    "mandates": 0,
+    "percentage": 0.06,
+    "validVotesPercentage": 0.06
+   }
+  ]
+ },
+ "previousResults": null
+}

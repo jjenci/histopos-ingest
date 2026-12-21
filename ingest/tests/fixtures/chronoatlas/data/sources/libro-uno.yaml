@@ -1,0 +1,14 @@
+id: libro-uno
+kind: book
+title: The Fictional Papers, Volume I
+authors:
+  - A. Editor (editor)
+  - B. Editor (editor)
+publisher: Imaginary Printing Office
+year: "1948"
+url: https://example.org/libro-uno
+license: >-
+  Public domain (a work of an
+  imaginary government).
+notes: >-
+  Cite a document by its number.

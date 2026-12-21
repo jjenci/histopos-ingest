@@ -1,0 +1,9 @@
+id: beta
+names:
+  - text: Beta
+    lang: en
+    start: "1920"
+    end: ongoing
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 900003

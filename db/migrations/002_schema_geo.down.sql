@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS geo.municipio CASCADE;
+DROP TABLE IF EXISTS geo.provincia CASCADE;
+DROP TABLE IF EXISTS geo.comunidad_autonoma CASCADE;

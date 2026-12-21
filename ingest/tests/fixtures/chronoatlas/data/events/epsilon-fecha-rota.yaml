@@ -1,0 +1,8 @@
+id: epsilon-fecha-rota
+title: A date nobody can read
+date: around 1900
+summary: x
+polities: [gamma]
+sources:
+  - source: libro-uno
+    locator: document 5

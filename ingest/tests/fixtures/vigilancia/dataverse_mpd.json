@@ -1,0 +1,16 @@
+{
+  "status": "OK",
+  "data": {
+    "latestVersion": {
+      "versionNumber": 1,
+      "versionMinorNumber": 0,
+      "releaseTime": "2024-04-26T08:43:37Z",
+      "files": [
+        {"dataFile": {"id": 421302, "filename": "mpd2023_web.xlsx", "filesize": 8123456,
+                      "checksum": {"type": "SHA-1", "value": "0123456789abcdef0123456789abcdef01234567"}}},
+        {"dataFile": {"id": 421303, "filename": "maddison2023_web.dta", "filesize": 9100000,
+                      "checksum": {"type": "SHA-1", "value": "89abcdef0123456789abcdef0123456789abcdef"}}}
+      ]
+    }
+  }
+}

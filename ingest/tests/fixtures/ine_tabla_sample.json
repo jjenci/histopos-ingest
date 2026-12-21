@@ -1,0 +1,51 @@
+[
+  {
+    "COD": "DPOP1",
+    "Nombre": "Total Nacional. Total. Total habitantes. Personas.",
+    "T3_Unidad": "Personas",
+    "MetaData": [
+      {"Id": 1, "T3_Variable": "Comunidades y Ciudades Autónomas", "Nombre": "Total", "Codigo": "00"},
+      {"Id": 2, "T3_Variable": "Sexo", "Nombre": "Total", "Codigo": "0"}
+    ],
+    "Data": [
+      {"Fecha": "2021-01-01T00:00:00.000+01:00", "T3_TipoDato": "Definitivo", "T3_Periodo": "A", "Anyo": 2021, "Valor": 47385107.0},
+      {"Fecha": "2022-01-01T00:00:00.000+01:00", "T3_TipoDato": "Definitivo", "T3_Periodo": "A", "Anyo": 2022, "Valor": 47475420.0}
+    ]
+  },
+  {
+    "COD": "DPOP12",
+    "Nombre": "Andalucía. Total. Total habitantes. Personas.",
+    "T3_Unidad": "Personas",
+    "MetaData": [
+      {"Id": 3, "T3_Variable": "Comunidades y Ciudades Autónomas", "Nombre": "Andalucía", "Codigo": "01"},
+      {"Id": 4, "T3_Variable": "Sexo", "Nombre": "Total", "Codigo": "0"}
+    ],
+    "Data": [
+      {"Fecha": "2021-01-01T00:00:00.000+01:00", "T3_TipoDato": "Definitivo", "T3_Periodo": "A", "Anyo": 2021, "Valor": 8472407.0},
+      {"Fecha": "2022-01-01T00:00:00.000+01:00", "T3_TipoDato": "Provisional", "T3_Periodo": "A", "Anyo": 2022, "Valor": null}
+    ]
+  },
+  {
+    "COD": "IPC251852",
+    "Nombre": "Nacional. Índice general. Índice.",
+    "T3_Unidad": "Índice",
+    "MetaData": [
+      {"Id": 5, "T3_Variable": "Totales Territoriales", "Nombre": "Nacional", "Codigo": "00"},
+      {"Id": 6, "T3_Variable": "Grupos ECOICOP", "Nombre": "Índice general", "Codigo": "00"}
+    ],
+    "Data": [
+      {"Fecha": "2025-12-01T00:00:00.000+01:00", "T3_TipoDato": "Definitivo", "T3_Periodo": "M12", "Anyo": 2025, "Valor": 119.942}
+    ]
+  },
+  {
+    "COD": "NOLOC9",
+    "Nombre": "Serie sin dimensión territorial reconocible.",
+    "T3_Unidad": "Euros",
+    "MetaData": [
+      {"Id": 7, "T3_Variable": "Sector", "Nombre": "Industria", "Codigo": "B"}
+    ],
+    "Data": [
+      {"Fecha": "2023-01-01T00:00:00.000+01:00", "T3_TipoDato": "Definitivo", "T3_Periodo": "T3", "Anyo": 2023, "Valor": 12.5}
+    ]
+  }
+]

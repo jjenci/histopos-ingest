@@ -1,0 +1,762 @@
+[
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1947-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1858-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q129286"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q133156"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1960-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q142"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q20181813"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1946-06-18T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1861-03-17T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q172579"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3624078"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1707-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1162-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q204920"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3624078"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1707-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1319-12-22T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q204920"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1102202"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1319-12-22T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1162-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q204920"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q188800"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1715-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1230-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q217196"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3624078"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1897-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1392-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28179"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3624078"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1918-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1867-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28513"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q6256"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1918-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1867-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28513"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q48349"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1918-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1867-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28513"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1093720"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1918-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1867-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28513"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3624078"
+}
+},
+{
+"f": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1859-01-01T00:00:00Z"
+},
+"fp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+},
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q389004"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q2560551"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q129286"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1351282"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q129286"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q142"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q6256"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q142"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3624078"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q142"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q51576574"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q142"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q7270"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1946-10-27T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q172579"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1946-06-19T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "11"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q172579"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q20181813"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q2039931"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q5036886"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q2039931"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q133156"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q204920"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q5473816"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q204920"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q5156764"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q204920"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1714-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q217196"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q5473816"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q217196"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1715-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28179"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1897-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28179"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q164950"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28179"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q417175"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28179"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q1309121"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q28513"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1918-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q30623"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q208164"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q30623"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q389004"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+},
+"s": {
+"datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+"type": "literal",
+"value": "1859-01-01T00:00:00Z"
+},
+"sp": {
+"datatype": "http://www.w3.org/2001/XMLSchema#integer",
+"type": "literal",
+"value": "9"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q389004"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q208500"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q43287"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3624078"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q43287"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q43287"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q11514315"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q43287"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q48349"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q907234"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q6256"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q907234"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q3024240"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q907234"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q19953632"
+}
+},
+{
+"e": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q907234"
+},
+"c": {
+"type": "uri",
+"value": "http://www.wikidata.org/entity/Q164142"
+}
+}
+]

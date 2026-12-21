@@ -1,0 +1,17 @@
+# Sintético: la misma forma que el de verdad, con unidades inventadas.
+
+- unit: cshapes-1 # Una unidad que atraviesa dos regímenes
+  matches:
+    - polity: alfa
+      kind: same-state
+      until: 1949-12-08
+      why: Hasta aquí es Alfa.
+    - polity: beta
+      kind: same-state
+      from: 1949-12-08
+    - polity: cliopatria-otra
+      kind: dependency
+      why: Held 60% of it (1 July, 1942–1949). Reviewed.
+    - polity: ya-no-existe
+      kind: same-state
+      why: Una polity que no está en data/polities se queda como está.

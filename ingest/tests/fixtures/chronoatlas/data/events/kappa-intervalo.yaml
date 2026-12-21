@@ -1,0 +1,14 @@
+id: kappa-intervalo
+title: An interval
+date: 1936/1939-02
+summary: From some day of 1936 to some day of February 1939.
+polities: [alfa]
+location:
+  coordinates: [999, 999]
+  precision_km: 10
+  sources:
+    - source: libro-uno
+      locator: fuera de EPSG:4326 a proposito
+sources:
+  - source: doc-dos
+    locator: p. 9

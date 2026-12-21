@@ -1,0 +1,17 @@
+id: solo-ohm
+wikidata: Q900900004
+names:
+  - text: Solo OHM
+    lang: en
+    start: "1900"
+    end: "1960"
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 900005
+  - text: Solo OHM propia
+    lang: es
+    start: "1900"
+    end: "1960"
+    sources:
+      - source: libro-uno
+        locator: document 9

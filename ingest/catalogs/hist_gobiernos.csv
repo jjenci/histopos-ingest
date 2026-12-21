@@ -1,0 +1,16 @@
+# Catalogo editorial de gobiernos (hist.tenure, hist.affiliation, hist.party_position con afirmacion source_id NULL).
+# Lo carga hist-gobiernos-load. Prevalece sobre Wikidata (patron de la 108): una fila de fuente que dice lo mismo
+# queda oculta en hist.v_mandato / v_affiliation / v_party_position, no se borra.
+# tipo: mandato (sujeto = persona, objeto = unidad <esquema>:<codigo>, p. ej. wikidata:Q29 o ine_ccaa:09, rol),
+#       afiliacion (sujeto = persona, objeto = QID del partido) o posicion (sujeto = partido, objeto = clave de
+#       hist.posicion_politica). Nombres solo para crear la persona o el partido si aun no existen.
+# Regla: SOLO filas con nota y fuente verificable (decision del orquestador, 2026-10-25). Un hueco sin fuente citada
+# se documenta aqui y no se rellena.
+#
+# HUECOS CONOCIDOS (medidos el 2026-10-25, sin fila porque falta la fuente citada):
+#   - Region de Murcia (Q5199072): Wikidata trae 4 titulares de unos 7.
+#   - Canarias (Q967418): 6 de unos 9.
+#   - Cataluña 2017-10-28 .. 2018-05-17: sin presidente de la Generalitat (aplicacion del articulo 155); el hueco
+#     es real y hist.gobierno_en no devuelve filas en esas fechas.
+#   - Posicion del PP: Wikidata da «derecha» (Q76074), no «centroderecha». Cambiarla aqui es decision del usuario.
+tipo,sujeto,sujeto_nombre,objeto,objeto_nombre,rol,start_earliest,start_latest,end_earliest,end_latest,precision,confianza,nota

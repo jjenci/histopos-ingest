@@ -1,0 +1,9 @@
+Area,ISO 3 code,Date,Area type,Continent,Ember region,EU,OECD,G20,G7,ASEAN,Category,Subcategory,Variable,Unit,Value,YoY absolute change,YoY % change
+Spain,ESP,2026-04-01,Country or economy,Europe,Europe,1.0,1.0,0.0,0.0,0.0,Electricity generation,Fuel,Coal,TWh,0.12,,
+Spain,ESP,2026-05-01,Country or economy,Europe,Europe,1.0,1.0,0.0,0.0,0.0,Electricity generation,Fuel,Coal,TWh,0.10,,
+Spain,ESP,2026-05-01,Country or economy,Europe,Europe,1.0,1.0,0.0,0.0,0.0,Electricity generation,Fuel,Coal,%,0.5,,
+Spain,ESP,2026-05-01,Country or economy,Europe,Europe,1.0,1.0,0.0,0.0,0.0,Electricity generation,Fuel,Gas,TWh,3.1,,
+Spain,ESP,2026-05-01,Country or economy,Europe,Europe,1.0,1.0,0.0,0.0,0.0,Electricity generation,Total,Total Generation,TWh,20.5,,
+France,FRA,2026-05-01,Country or economy,Europe,Europe,1.0,1.0,1.0,1.0,0.0,Electricity generation,Fuel,Coal,TWh,0.05,,
+EU,EU,2026-05-01,Region,Europe,Europe,1.0,0.0,0.0,0.0,0.0,Electricity generation,Fuel,Coal,TWh,9.9,,
+Kosovo,XKX,2026-05-01,Country or economy,Europe,Europe,0.0,0.0,0.0,0.0,0.0,Electricity generation,Fuel,Coal,TWh,,,

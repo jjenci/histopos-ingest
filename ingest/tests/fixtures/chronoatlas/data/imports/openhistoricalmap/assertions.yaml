@@ -1,0 +1,46 @@
+# Generado a mano para las pruebas.
+- id: ohm-r900002
+  relation: administers
+  subject: alfa
+  shape: ohm-r900002
+  start: 1920-05-01
+  end: "1941"
+  sources:
+    - source: openhistoricalmap
+      locator: relation 900002, version 1
+- id: ohm-r900001
+  relation: administers
+  subject: alfa
+  shape: ohm-r900001
+  start: 1900-01-01
+  end: 1920-05-01
+  sources:
+    - source: openhistoricalmap
+      locator: relation 900001, version 1
+- id: ohm-r900003
+  relation: administers
+  subject: beta
+  shape: ohm-r900003
+  start: "1920"
+  end: ongoing
+  sources:
+    - source: openhistoricalmap
+      locator: relation 900003, version 1
+- id: ohm-r900004
+  relation: administers
+  subject: gamma
+  shape: ohm-r900004
+  start: "1900"
+  end: "1960"
+  sources:
+    - source: openhistoricalmap
+      locator: relation 900004, version 1
+- id: ohm-r900005
+  relation: administers
+  subject: solo-ohm
+  shape: ohm-r900005
+  start: "1900"
+  end: "1960"
+  sources:
+    - source: openhistoricalmap
+      locator: relation 900005, version 1

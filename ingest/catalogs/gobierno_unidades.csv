@@ -1,0 +1,87 @@
+# Unidades subnacionales con gobierno propio y el cargo que lo encabeza (scripts/load_wikidata_gobiernos.py).
+# unidad: referencia a geo.entidad, <nivel o esquema>:<codigo> (ine_ccaa:09, adm1:US-CA). qid: la unidad en
+# Wikidata (su P6 da el titular actual). cargos: QID del cargo (P1313 de la unidad; si no lo tiene, el cargo que la
+# nombra por P1001), varios con «|»; los titulares salen de P39 de las personas. desde: recorte; lo que acaba antes
+# se descarta y lo que empieza antes se recorta a esa fecha (attrs.recortada). Vacio = sin recorte.
+# Medido contra WDQS el 2026-10-25 con scripts/medir_gobiernos.py --catalogo.
+# CCAA: recorte comun 1977-01-01 (decision editorial): los cargos actuales nacen con las preautonomias (1977-1978)
+# y los estatutos (1979-1983); lo anterior que Wikidata cuelga del mismo cargo (presidentes de la Generalitat desde
+# 1359, lehendakaris en el exilio) no gobierna la comunidad autonoma. Cataluña, desde el restablecimiento provisional
+# de la Generalitat (Real Decreto-ley 41/1977, de 29 de septiembre).
+# EE. UU.: sin recorte. No se ha medido si algun cargo arrastra gobernadores coloniales o territoriales:
+# verify_gobiernos.sql informa de los solapes. US-UM (islas menores) no tiene cargo y no entra.
+unidad,qid,cargos,rol,desde,nota
+ine_ccaa:01,Q5783,Q2748453,head_of_government,1977-01-01,Andalucía: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:02,Q4040,Q3133842,head_of_government,1977-01-01,Aragón: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:03,Q3934,Q3320056,head_of_government,1977-01-01,Asturias: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:06,Q3946,Q47358,head_of_government,1977-01-01,Cantabria: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:18,Q5823,Q6745827,head_of_government,1977-01-01,Ceuta: la unidad no tiene P1313; cargo por P1001 del propio cargo.
+ine_ccaa:07,Q5739,Q4892213,head_of_government,1977-01-01,Castilla y León: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:08,Q5748,Q3272746,head_of_government,1977-01-01,Castilla-La Mancha: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:05,Q5813,Q967418,head_of_government,1977-01-01,Canarias: la unidad no tiene P1313; cargo por P1001 del propio cargo.
+ine_ccaa:09,Q5705,Q16933549,head_of_government,1977-09-29,"Cataluña: presidente de la Generalitat (P1313). Desde el Real Decreto-ley 41/1977, de 29 de septiembre."
+ine_ccaa:11,Q5777,Q3049413,head_of_government,1977-01-01,Extremadura: la unidad no tiene P1313; cargo por P1001 del propio cargo.
+ine_ccaa:12,Q3908,Q3409188,head_of_government,1977-01-01,Galicia: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:04,Q107356467,Q13710953,head_of_government,1977-01-01,Islas Baleares: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:14,Q5772,Q5199072,head_of_government,1977-01-01,Región de Murcia: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:13,Q5756,Q3133837,head_of_government,1977-01-01,Comunidad de Madrid: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:19,Q5831,Q30727487,head_of_government,1977-01-01,Melilla: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:15,Q4018,Q3753803,head_of_government,1977-01-01,Navarra: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:16,Q3995,Q1124265,head_of_government,1977-01-01,País Vasco: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:17,Q5727,Q3049394,head_of_government,1977-01-01,La Rioja: presidente de la comunidad o ciudad autonoma (P1313).
+ine_ccaa:10,Q5720,Q15971570,head_of_government,1977-01-01,Comunidad Valenciana: presidente de la comunidad o ciudad autonoma (P1313).
+adm1:US-AK,Q797,Q20801644,head_of_government,,Alaska: gobernador (P1313).
+adm1:US-AL,Q173,Q29514575,head_of_government,,Alabama: gobernador (P1313).
+adm1:US-AR,Q1612,Q1540336,head_of_government,,Arkansas: gobernador (P1313).
+adm1:US-AS,Q16641,Q20804530,head_of_government,,American Samoa: gobernador (P1313).
+adm1:US-AZ,Q816,Q29514606,head_of_government,,Arizona: gobernador (P1313).
+adm1:US-CA,Q99,Q887010,head_of_government,,California: gobernador (P1313).
+adm1:US-CO,Q1261,Q29514964,head_of_government,,Colorado: gobernador (P1313).
+adm1:US-CT,Q779,Q887090,head_of_government,,Connecticut: gobernador (P1313).
+adm1:US-DC,Q3551781,Q5190572,head_of_government,,District of Columbia: gobernador (P1313).
+adm1:US-DE,Q1393,Q20801656,head_of_government,,Delaware: gobernador (P1313).
+adm1:US-FL,Q812,Q20198851,head_of_government,,Florida: gobernador (P1313).
+adm1:US-GA,Q1428,Q880198,head_of_government,,Georgia: gobernador (P1313).
+adm1:US-GU,Q16635,Q20804488,head_of_government,,Guam: gobernador (P1313).
+adm1:US-HI,Q782,Q5589655,head_of_government,,Hawaii: gobernador (P1313).
+adm1:US-IA,Q1546,Q20801664,head_of_government,,Iowa: gobernador (P1313).
+adm1:US-ID,Q1221,Q29514674,head_of_government,,Idaho: gobernador (P1313).
+adm1:US-IL,Q1204,Q3112719,head_of_government,,Illinois: gobernador (P1313).
+adm1:US-IN,Q1415,Q16147601,head_of_government,,Indiana: gobernador (P1313).
+adm1:US-KS,Q1558,Q5589668,head_of_government,,Kansas: gobernador (P1313).
+adm1:US-KY,Q1603,Q4151335,head_of_government,,Kentucky: gobernador (P1313).
+adm1:US-LA,Q1588,Q20766109,head_of_government,,Louisiana: gobernador (P1313).
+adm1:US-MA,Q771,Q887117,head_of_government,,Massachusetts: gobernador (P1313).
+adm1:US-MD,Q1391,Q693032,head_of_government,,Maryland: gobernador (P1313).
+adm1:US-ME,Q724,Q3506352,head_of_government,,Maine: gobernador (P1313).
+adm1:US-MI,Q1166,Q5589680,head_of_government,,Michigan: gobernador (P1313).
+adm1:US-MN,Q1527,Q5589682,head_of_government,,Minnesota: gobernador (P1313).
+adm1:US-MO,Q1581,Q20801667,head_of_government,,Missouri: gobernador (P1313).
+adm1:US-MP,Q16644,Q20804538,head_of_government,,Northern Mariana Islands: gobernador (P1313).
+adm1:US-MS,Q1494,Q878632,head_of_government,,Mississippi: gobernador (P1313).
+adm1:US-MT,Q1212,Q20801646,head_of_government,,Montana: gobernador (P1313).
+adm1:US-NC,Q1454,Q16202700,head_of_government,,North Carolina: gobernador (P1313).
+adm1:US-ND,Q1207,Q3773741,head_of_government,,North Dakota: gobernador (P1313).
+adm1:US-NE,Q1553,Q5589688,head_of_government,,Nebraska: gobernador (P1313).
+adm1:US-NH,Q759,Q5589687,head_of_government,,New Hampshire: gobernador (P1313).
+adm1:US-NJ,Q1408,Q3112728,head_of_government,,New Jersey: gobernador (P1313).
+adm1:US-NM,Q1522,Q17089908,head_of_government,,New Mexico: gobernador (P1313).
+adm1:US-NV,Q1227,Q20801651,head_of_government,,Nevada: gobernador (P1313).
+adm1:US-NY,Q1384,Q2347975,head_of_government,,New York: gobernador (P1313).
+adm1:US-OH,Q1397,Q17989863,head_of_government,,Ohio: gobernador (P1313).
+adm1:US-OK,Q1649,Q2550683,head_of_government,,Oklahoma: gobernador (P1313).
+adm1:US-OR,Q824,Q16149111,head_of_government,,Oregon: gobernador (P1313).
+adm1:US-PA,Q1400,Q20801659,head_of_government,,Pennsylvania: gobernador (P1313).
+adm1:US-PR,Q1183,Q456951,head_of_government,,Puerto Rico: gobernador (P1313).
+adm1:US-RI,Q1387,Q20765611,head_of_government,,Rhode Island: gobernador (P1313).
+adm1:US-SC,Q1456,Q3773752,head_of_government,,South Carolina: gobernador (P1313).
+adm1:US-SD,Q1211,Q2626318,head_of_government,,South Dakota: gobernador (P1313).
+adm1:US-TN,Q1509,Q5589724,head_of_government,,Tennessee: gobernador (P1313).
+adm1:US-TX,Q1439,Q5589725,head_of_government,,Texas: gobernador (P1313).
+adm1:US-UT,Q829,Q887220,head_of_government,,Utah: gobernador (P1313).
+adm1:US-VA,Q1370,Q878942,head_of_government,,Virginia: gobernador (P1313).
+adm1:US-VT,Q16551,Q3773745,head_of_government,,Vermont: gobernador (P1313).
+adm1:US-WA,Q1223,Q19647220,head_of_government,,Washington: gobernador (P1313).
+adm1:US-WI,Q1537,Q3112727,head_of_government,,Wisconsin: gobernador (P1313).
+adm1:US-WV,Q1371,Q20801652,head_of_government,,West Virginia: gobernador (P1313).
+adm1:US-WY,Q1214,Q20801647,head_of_government,,Wyoming: gobernador (P1313).

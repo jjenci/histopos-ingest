@@ -1,0 +1,13 @@
+[Unit]
+Description=DataMaps · simulacro mensual de restauración (ops/backup/drill.sh)
+OnFailure=datamaps-backup-fallo.service
+After=default.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/datamaps-ingest/ops/backup/drill.sh
+Nice=15
+IOSchedulingClass=idle
+TimeoutStartSec=5h
+Environment=DATAMAPS_BACKUP_ENV=%h/.config/datamaps-backup.env
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin

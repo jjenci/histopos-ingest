@@ -1,0 +1,31 @@
+# Tablas de catálogo que viajan con el baseline (semillas.sql), en orden de carga.
+# Formato: esquema.tabla[:columna_a_anular,otra]  — las columnas anuladas salen NULL
+# en el COPY (claves foráneas hacia datos que no viajan, o ids que crea un trigger).
+# Las líneas que empiezan por # se ignoran. Ver README.md para el criterio.
+raw.raw_sources:licencia_evidencia_id
+raw.raw_license_evidence:document_id
+geo.nivel
+geo.nuts_region
+geo.nacion:entity_id
+ops.comando
+# dimensiones antes que indicador: el trigger validar_expresion_defecto (097) las consulta
+indicadores.dimension
+indicadores.dimension_valor
+indicadores.dimension_compat
+indicadores.indicador
+indicadores.indicador_alias
+indicadores.dataset
+indicadores.dataset_version
+indicadores.preferencia_dato
+indicadores.nivel_esquema
+hist.vocab
+hist.interpretation
+meta.objeto
+meta.campo
+meta.faceta
+meta.tipo_relacion
+world.subregion
+world.source
+elections.bloque
+elections.espectro
+elections.partido:entity_id

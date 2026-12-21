@@ -1,0 +1,10 @@
+id: gamma
+wikidata: Q900900003
+names:
+  - text: Gamma
+    lang: en
+    start: "1900"
+    end: "1960"
+    sources:
+      - source: openhistoricalmap
+        locator: name tags on relation 900004

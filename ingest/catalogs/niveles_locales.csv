@@ -1,0 +1,18 @@
+ambito,cartografia,profundidad,label_sing,label_plur,zoom_min,nivel_dato
+un_m49:001,un_m49,-2,Región,Regiones,,region
+un_m49:001,un_m49,-1,Subregión,Subregiones,,subregion
+un_m49:001,un_m49,0,País,Países,,pais
+un_m49:001,geoboundaries_cgaz,1,,,,adm1
+un_m49:001,geoboundaries_cgaz,2,,,,adm2
+un_m49:001,geoboundaries_cgaz,3,,,,adm3
+un_m49:001,geoboundaries_cgaz,4,,,,adm4
+un_m49:001,geoboundaries_cgaz,5,,,,adm5
+un_m49:001,natural_earth,1,,,,adm1
+iso_3166_1_alpha3:ESP,ign_es,1,Comunidad autónoma,Comunidades autónomas,,ccaa
+iso_3166_1_alpha3:ESP,ign_es,2,Provincia,Provincias,5.0,provincia
+iso_3166_1_alpha3:ESP,ign_es,3,Municipio,Municipios,7.2,municipio
+iso_3166_1_alpha3:ESP,ign_es,4,Sección censal,Secciones censales,10.0,seccion
+iso_3166_1_alpha3:FRA,geoboundaries_cgaz,1,Región,Regiones,,adm1
+iso_3166_1_alpha3:FRA,geoboundaries_cgaz,2,Departamento,Departamentos,,adm2
+iso_3166_1_alpha3:USA,geoboundaries_cgaz,1,Estado,Estados,,adm1
+iso_3166_1_alpha3:USA,geoboundaries_cgaz,2,Condado,Condados,,adm2

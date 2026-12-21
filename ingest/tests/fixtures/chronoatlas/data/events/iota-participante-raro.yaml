@@ -1,0 +1,10 @@
+id: iota-participante-raro
+title: Unknown participant, and a citation of a dataset
+date: 1940-02-29
+summary: The participant is not in data/polities, and the dataset is not a bibliographic source.
+polities: [beta, no-existe]
+sources:
+  - source: ds-uno
+    locator: not bibliography
+  - source: doc-dos
+    locator: p. 12

@@ -1,0 +1,109 @@
+name: datamaps-ingest
+
+# La BD vive en el stack de la web (repo jjenci/histopos); este compose se
+# conecta a su red. Requiere que ese stack esté levantado (red `datamaps_net`).
+networks:
+  datamaps_net:
+    external: true
+    name: datamaps_net
+
+volumes:
+  ingest_cache:
+
+# Rotación de logs: sin esto `json-file` crece sin límite (el worker escribe una
+# línea por job y el ingest puede soltar miles). 3 ficheros de 10 MB por servicio.
+x-logging: &logs
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+
+  # ── Migraciones (golang-migrate, on-demand) ─────────────────────────────────
+  # Este repo es el DUEÑO del esquema de la BD: las migraciones se aplican
+  # desde aquí. Uso: docker compose run --rm migrate up | version | down 1
+  migrate:
+    image: migrate/migrate:v4.17.1
+    container_name: datamaps-migrate
+    volumes:
+      - ./db/migrations:/migrations:ro
+    entrypoint:
+      - migrate
+      - -path=/migrations
+      - -database=${DATABASE_URL}
+    command: ["up"]
+    networks: [datamaps_net]
+    logging: *logs
+
+  # ── Ingest (Python ETL, on-demand) ──────────────────────────────────────────
+  # Uso: docker compose run --rm ingest python -m datamaps_ingest.cli <cmd>
+  ingest:
+    build:
+      context: ./ingest
+      dockerfile: Dockerfile
+    image: datamaps-ingest:latest
+    container_name: datamaps-ingest
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      TZ: ${TZ:-Europe/Madrid}
+    volumes:
+      - ./ingest:/app
+      - ingest_cache:/app/_cache
+      # Solo lectura: permite que los tests comprueben que la semilla de
+      # ops.comando y la lista blanca de worker.py no se separen.
+      - ./db:/db:ro
+    working_dir: /app
+    networks: [datamaps_net]
+    logging: *logs
+
+  # ── Worker de la cola (larga duración) ──────────────────────────────────────
+  # Consume ops.job y lanza los subcomandos del CLI como procesos hijo DENTRO de
+  # este contenedor. Es lo que permite que la app web opere la ingesta sin tener
+  # el socket de Docker ni las credenciales de las fuentes: la web solo encola.
+  #
+  # Comparte imagen y volúmenes con `ingest`, así que los blobs del raw lake
+  # caen en el mismo sitio los lance quien los lance.
+  worker:
+    build:
+      context: ./ingest
+      dockerfile: Dockerfile
+    image: datamaps-ingest:latest
+    container_name: datamaps-worker
+    command: ["python", "-m", "datamaps_ingest.cli", "ops-worker"]
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      TZ: ${TZ:-Europe/Madrid}
+      DATAMAPS_WORKER_ID: ${DATAMAPS_WORKER_ID:-worker-1}
+      # Watcher S1: cada cuántos minutos el worker encola un `watch` (comprueba qué
+      # fuentes han publicado algo nuevo y encola su ingesta). Sin definir, apagado.
+      # DATAMAPS_WATCH_EVERY_MIN: ${DATAMAPS_WATCH_EVERY_MIN:-360}
+    volumes:
+      - ./ingest:/app
+      - ingest_cache:/app/_cache
+      # Solo lectura: permite que los tests comprueben que la semilla de
+      # ops.comando y la lista blanca de worker.py no se separen.
+      - ./db:/db:ro
+    working_dir: /app
+    restart: unless-stopped
+    # Margen para que el SIGTERM llegue al hijo y el worker cierre el job antes
+    # de que Docker lo mate: sin esto, un `compose down` deja jobs zombis que el
+    # reaper tarda 2 min en limpiar.
+    stop_grace_period: 90s
+    networks: [datamaps_net]
+    logging: *logs
+    # Sano = latido de menos de 180 s. El worker reescribe el fichero tras cada
+    # reclamo (cada 2 s con la cola vacía) y tras cada heartbeat de un job en
+    # marcha; si la BD se cuelga o el bucle se atasca, envejece. Se comprueba con
+    # el python de la imagen (no hay que instalar nada). La ruta se cambia con
+    # DATAMAPS_WORKER_LATIDO (el worker y el healthcheck leen la misma variable).
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import os, sys, time; r = os.environ.get('DATAMAPS_WORKER_LATIDO') or '/tmp/worker-latido'; sys.exit(0 if os.path.exists(r) and time.time() - os.path.getmtime(r) < 180 else 1)"
+      interval: 60s
+      timeout: 10s
+      start_period: 60s
+      retries: 3

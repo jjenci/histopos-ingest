@@ -1,0 +1,8 @@
+# Sintético.
+- area: { south: 10, west: 73, north: 55, east: 150 }
+  from: "1900"
+  until: "1951"
+  reviewed: 2026-09-28
+  map: openhistoricalmap
+  notes: >-
+    Un ámbito de juguete.

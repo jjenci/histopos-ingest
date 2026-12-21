@@ -1,0 +1,12 @@
+# Catalogo de lindes editoriales (154): correcciones propias de fronteras historicas que conviven
+# con las de OpenHistoricalMap. OHM es la fuente; esto es la excepcion documentada, y ninguna fila
+# entra sin nota, fuente, licencia y confianza. Lo carga `datamaps-ingest hist-lindes-load` y el
+# procedimiento esta en docs/ingesta-ohm.md («Corregir una frontera»).
+# polity_ref: wikidata:<QID>, ohm_relation:<id> o alias:<clave de hist_alias_principal.csv>.
+# Fechas: YYYY-MM-DD con año astronomico (como OHM); end_latest es EXCLUSIVO, como en la BD.
+# geojson: fichero en catalogs/hist_lindes/ (CC0 si sale de OHM). sustituye: ids de relacion de OHM
+# separados por espacios. metodo: cosido | copia_ohm | dibujo | union | recorte.
+# ohm_estado: pendiente | enviado (con ohm_changeset) | en_ohm (el sync ya la trae: la linde se
+# retira y el registro queda) | no_contribuible (con ohm_motivo: fuente no CC0/PD) | retirada.
+clave,polity_ref,start_earliest,start_latest,end_earliest,end_latest,precision,geojson,metodo,fuente,licencia_fuente,confianza,sustituye,ohm_estado,ohm_changeset,ohm_relacion,ohm_fecha,ohm_motivo,nota
+chile_1898_puna,wikidata:Q298,1898-11-02,1898-11-02,1899-03-24,1899-03-24,day,chile_1898_puna.geojson,cosido,"OpenHistoricalMap r2936894 (Chile 1898-11-02/1899-03-24, instantanea del 2026-10-11) mas la way 205070193 que le falta, la misma que usa r2936893 (Argentina, mismas fechas)",CC0-1.0,probable,2936894,pendiente,,,,,"Chile entre la presentacion de las trazas definitivas de la Puna de Atacama (1898-11-02) y el Laudo de Buchanan (1899-03-24). hist-ohm-sync rechaza r2936894 porque su contorno no cierra en la Puna: entre (-68.3471918 -26.814429) y (-68.2989706 -26.8737666) quedan 0,076 grados (unos 8 km). A la relacion le falta la way 205070193, que va justo de un punto al otro y que si lleva la Argentina de esas fechas (r2936893). Cosida con tolerancia 0,08 (un solo puente) la geometria es IDENTICA a la de r2936894 con esa way añadida: es la linde que OHM tendra cuando se arregle. Sin ella Chile no se pinta esos cuatro meses y medio (hueco de cronologia entre r2943070 y r2860799)."

@@ -1,0 +1,10 @@
+id: doc-dos
+kind: document
+title: "Report: of the Commission"
+authors:
+  - An Imaginary Commission
+publisher: A League
+year: 1932-10-01
+url: https://example.org/doc-dos
+notes: >-
+  Sin campo license, como el informe Lytton.

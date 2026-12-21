@@ -1,0 +1,120 @@
+{
+ "territoryKey": "LOCAL-010000",
+ "territoryName": "Aveiro",
+ "currentResults": {
+  "availableMandates": 0,
+  "blankVotes": 7031,
+  "nullVotes": 4577,
+  "numberVoters": 423771,
+  "percentageVoters": 66.0,
+  "totalMandates": 16,
+  "resultsParty": [
+   {
+    "acronym": "PPD/PSD.CDS-PP.PPM",
+    "votes": 148861,
+    "mandates": 7,
+    "percentage": 35.13,
+    "validVotesPercentage": 36.12
+   },
+   {
+    "acronym": "PS",
+    "votes": 117348,
+    "mandates": 5,
+    "percentage": 27.69,
+    "validVotesPercentage": 28.47
+   },
+   {
+    "acronym": "CH",
+    "votes": 73110,
+    "mandates": 3,
+    "percentage": 17.25,
+    "validVotesPercentage": 17.74
+   },
+   {
+    "acronym": "IL",
+    "votes": 21671,
+    "mandates": 1,
+    "percentage": 5.11,
+    "validVotesPercentage": 5.26
+   },
+   {
+    "acronym": "B.E.",
+    "votes": 17358,
+    "mandates": 0,
+    "percentage": 4.1,
+    "validVotesPercentage": 4.21
+   },
+   {
+    "acronym": "L",
+    "votes": 9510,
+    "mandates": 0,
+    "percentage": 2.24,
+    "validVotesPercentage": 2.31
+   },
+   {
+    "acronym": "PAN",
+    "votes": 7300,
+    "mandates": 0,
+    "percentage": 1.72,
+    "validVotesPercentage": 1.77
+   },
+   {
+    "acronym": "PCP-PEV",
+    "votes": 5850,
+    "mandates": 0,
+    "percentage": 1.38,
+    "validVotesPercentage": 1.42
+   },
+   {
+    "acronym": "ADN",
+    "votes": 5753,
+    "mandates": 0,
+    "percentage": 1.36,
+    "validVotesPercentage": 1.4
+   },
+   {
+    "acronym": "R.I.R.",
+    "votes": 1933,
+    "mandates": 0,
+    "percentage": 0.46,
+    "validVotesPercentage": 0.47
+   },
+   {
+    "acronym": "PCTP/MRPP",
+    "votes": 1215,
+    "mandates": 0,
+    "percentage": 0.29,
+    "validVotesPercentage": 0.29
+   },
+   {
+    "acronym": "ND",
+    "votes": 1076,
+    "mandates": 0,
+    "percentage": 0.25,
+    "validVotesPercentage": 0.26
+   },
+   {
+    "acronym": "VP",
+    "votes": 610,
+    "mandates": 0,
+    "percentage": 0.14,
+    "validVotesPercentage": 0.15
+   },
+   {
+    "acronym": "E",
+    "votes": 362,
+    "mandates": 0,
+    "percentage": 0.09,
+    "validVotesPercentage": 0.09
+   },
+   {
+    "acronym": "MPT.A",
+    "votes": 206,
+    "mandates": 0,
+    "percentage": 0.05,
+    "validVotesPercentage": 0.05
+   }
+  ]
+ },
+ "previousResults": null
+}

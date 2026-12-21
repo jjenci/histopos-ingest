@@ -1,0 +1,134 @@
+{
+ "territoryKey": "FOREIGN-800000",
+ "territoryName": "Europa",
+ "currentResults": {
+  "availableMandates": 0,
+  "blankVotes": 1379,
+  "nullVotes": 90319,
+  "numberVoters": 234654,
+  "percentageVoters": 25.03,
+  "totalMandates": 2,
+  "resultsParty": [
+   {
+    "acronym": "CH",
+    "votes": 42972,
+    "mandates": 1,
+    "percentage": 18.31,
+    "validVotesPercentage": 30.06
+   },
+   {
+    "acronym": "PS",
+    "votes": 38061,
+    "mandates": 1,
+    "percentage": 16.22,
+    "validVotesPercentage": 26.62
+   },
+   {
+    "acronym": "PPD/PSD.CDS-PP.PPM",
+    "votes": 33350,
+    "mandates": 0,
+    "percentage": 14.21,
+    "validVotesPercentage": 23.33
+   },
+   {
+    "acronym": "B.E.",
+    "votes": 6438,
+    "mandates": 0,
+    "percentage": 2.74,
+    "validVotesPercentage": 4.5
+   },
+   {
+    "acronym": "IL",
+    "votes": 5719,
+    "mandates": 0,
+    "percentage": 2.44,
+    "validVotesPercentage": 4.0
+   },
+   {
+    "acronym": "PAN",
+    "votes": 5174,
+    "mandates": 0,
+    "percentage": 2.2,
+    "validVotesPercentage": 3.62
+   },
+   {
+    "acronym": "L",
+    "votes": 4091,
+    "mandates": 0,
+    "percentage": 1.74,
+    "validVotesPercentage": 2.86
+   },
+   {
+    "acronym": "PCP-PEV",
+    "votes": 2363,
+    "mandates": 0,
+    "percentage": 1.01,
+    "validVotesPercentage": 1.65
+   },
+   {
+    "acronym": "ADN",
+    "votes": 953,
+    "mandates": 0,
+    "percentage": 0.41,
+    "validVotesPercentage": 0.67
+   },
+   {
+    "acronym": "PCTP/MRPP",
+    "votes": 748,
+    "mandates": 0,
+    "percentage": 0.32,
+    "validVotesPercentage": 0.52
+   },
+   {
+    "acronym": "VP",
+    "votes": 761,
+    "mandates": 0,
+    "percentage": 0.32,
+    "validVotesPercentage": 0.53
+   },
+   {
+    "acronym": "JPP",
+    "votes": 560,
+    "mandates": 0,
+    "percentage": 0.24,
+    "validVotesPercentage": 0.39
+   },
+   {
+    "acronym": "NC",
+    "votes": 509,
+    "mandates": 0,
+    "percentage": 0.22,
+    "validVotesPercentage": 0.36
+   },
+   {
+    "acronym": "ND",
+    "votes": 502,
+    "mandates": 0,
+    "percentage": 0.21,
+    "validVotesPercentage": 0.35
+   },
+   {
+    "acronym": "R.I.R.",
+    "votes": 453,
+    "mandates": 0,
+    "percentage": 0.19,
+    "validVotesPercentage": 0.32
+   },
+   {
+    "acronym": "E",
+    "votes": 182,
+    "mandates": 0,
+    "percentage": 0.08,
+    "validVotesPercentage": 0.13
+   },
+   {
+    "acronym": "MPT.A",
+    "votes": 120,
+    "mandates": 0,
+    "percentage": 0.05,
+    "validVotesPercentage": 0.08
+   }
+  ]
+ },
+ "previousResults": null
+}

@@ -1,0 +1,20 @@
+id: alfa-tratado-1931
+wikidata: Q900900101
+title: Alfa–Beta Protocol
+date: 1931-09-18
+summary: >-
+  Alfa and Beta signed a protocol, according to
+  the fictional consul.
+
+  A second paragraph.
+polities: [alfa, beta]
+effects: [ohm-r900001]
+importance: 5
+sources:
+  - source: libro-uno
+    locator: document 1, p. 1
+    note: >-
+      The consul's report.
+  - source: doc-dos
+    locator: pp. 70–71
+    note: The commission's view.

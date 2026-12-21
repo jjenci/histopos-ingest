@@ -1,0 +1,1566 @@
+﻿(c) Die Bundeswahlleiterin, Wiesbaden 2024;;;;;;;;;;;;;;;;
+Datenlizenz Deutschland – Namensnennung – Version 2.0 (https://www.govdata.de/dl-de/by-2-0);;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;
+Ergebnisse nach Wahlkreisen;;;;;;;;;;;;;;;;
+Status:;Endgültig;;;;;;;;;;;;;;;
+Stand:;23.02.2024;13:52;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;
+Format: CSV. Trennzeichen: Semikolon. Zeichensatz: UTF-8 mit BOM;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;
+Wahlart;Wahltag;Gebietsart;Gebietsnummer;Gebietsname;UegGebietsart;UegGebietsnummer;Gruppenart;Gruppenname;Gruppenreihenfolge;Stimme;Anzahl;Prozent;VorpAnzahl;VorpProzent;DiffProzent;DiffProzentPkt;Bemerkung
+BT;26.09.2021;Bund;99;Bundesgebiet;;;System-Gruppe;Wahlberechtigte;-4;;61172771;;61688485;;-0,835997;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;System-Gruppe;Wählende;-3;;46707343;76,353159;46976341;76,150907;-0,572624;0,202252;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;System-Gruppe;Ungültige;-2;1;488483;1,045838;586726;1,248982;-16,744272;-0,203144;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;System-Gruppe;Ungültige;-2;2;408956;0,875571;460849;0,981024;-11,260304;-0,105453;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;System-Gruppe;Gültige;-1;1;46218860;98,954162;46389615;98,751018;-0,368089;0,203144;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;System-Gruppe;Gültige;-1;2;46298387;99,124429;46515492;99,018976;-0,466737;0,105453;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;CDU;1;1;10445920;22,60099;14030751;30,245457;-25,549816;-7,644467;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;CDU;1;2;8774920;18,952971;12447656;26,760237;-29,505443;-7,807266;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;SPD;2;1;12184096;26,361741;11429231;24,637478;6,604688;1,724263;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;SPD;2;2;11901558;25,706204;9539381;20,507965;24,762372;5,198239;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;AfD;3;1;4699926;10,168849;5317499;11,462693;-11,613975;-1,293844;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;AfD;3;2;4809233;10,387474;5878115;12,636897;-18,184095;-2,249423;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;FDP;4;1;4019565;8,696807;3249238;7,004236;23,707928;1,692571;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;FDP;4;2;5291013;11,428072;4999449;10,747922;5,831923;0,68015;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;DIE LINKE;5;1;2286070;4,946184;3966637;8,5507;-42,367552;-3,604516;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;DIE LINKE;5;2;2255864;4,872446;4297270;9,238363;-47,504718;-4,365917;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;GRÜNE;6;1;6435380;13,92371;3717922;8,014557;73,090775;5,909153;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;GRÜNE;6;2;6814408;14,718457;4158400;8,939817;63,870912;5,778639;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;CSU;7;1;2788048;6,032273;3255487;7,017706;-14,358497;-0,985433;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;CSU;7;2;2402827;5,189872;2869688;6,169317;-16,268702;-0,979445;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;FREIE WÄHLER;8;1;1332710;2,883477;589056;1,269801;126,245043;1,613675;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;FREIE WÄHLER;8;2;1125667;2,431331;463292;0,995995;142,971387;1,435336;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Die PARTEI;9;1;540170;1,168722;245659;0,529556;119,886102;0,639166;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Die PARTEI;9;2;460431;0,994486;454349;0,976769;1,338619;0,017717;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Tierschutzpartei;10;1;160865;0,348051;22917;0,049401;601,946154;0,298649;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Tierschutzpartei;10;2;673669;1,455059;374179;0,804418;80,039233;0,650641;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;HEIMAT (2021: NPD);11;1;1090;0,002358;45169;0,097369;-97,586841;-0,09501;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;HEIMAT (2021: NPD);11;2;64360;0,139011;176020;0,378412;-63,435973;-0,2394;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;PIRATEN;12;1;60548;0,131003;93196;0,200898;-35,031546;-0,069896;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;PIRATEN;12;2;169587;0,366291;173476;0,372942;-2,241809;-0,006651;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;ÖDP;13;1;152542;0,330043;166228;0,35833;-8,23327;-0,028287;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;ÖDP;13;2;112129;0,242188;144809;0,311313;-22,567658;-0,069126;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;V-Partei³;14;1;10644;0,02303;1201;0,002589;786,261449;0,020441;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;V-Partei³;14;2;31763;0,068605;64073;0,137746;-50,426857;-0,069141;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;DiB;15;1;2609;0,005645;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;DiB;15;2;7184;0,015517;60914;0,130954;-88,206324;-0,115437;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;BP;16;1;36748;0,079509;62622;0,134991;-41,317748;-0,055483;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;BP;16;2;32790;0,070823;58037;0,124769;-43,501559;-0,053946;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Tierschutzallianz;17;1;7371;0,015948;6114;0,01318;20,559372;0,002768;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Tierschutzallianz;17;2;13672;0,02953;32221;0,069269;-57,568046;-0,039739;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;MLPD;18;1;22535;0,048757;35760;0,077086;-36,982662;-0,028329;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;MLPD;18;2;17820;0,038489;29785;0,064032;-40,171227;-0,025543;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);19;1;2171;0,004697;1537;0,003313;41,249187;0,001384;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);19;2;48496;0,104747;23404;0,050314;107,212442;0,054432;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;MENSCHLICHE WELT;20;1;652;0,001411;2205;0,004753;-70,430839;-0,003343;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;MENSCHLICHE WELT;20;2;3786;0,008177;11661;0,025069;-67,532802;-0,016892;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;DKP;21;1;5446;0,011783;7517;0,016204;-27,550885;-0,004421;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;DKP;21;2;14957;0,032306;11558;0,024848;29,408202;0,007458;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Die Grauen;22;1;1962;0,004245;4300;0,009269;-54,372093;-0,005024;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Die Grauen;22;2;17304;0,037375;10009;0,021518;72,884404;0,015857;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;BüSo;23;1;811;0,001755;15960;0,034404;-94,918546;-0,03265;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;BüSo;23;2;665;0,001436;6693;0,014389;-90,064246;-0,012952;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Die Humanisten;24;1;12672;0,027417;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Die Humanisten;24;2;47524;0,102647;5991;0,01288;693,256551;0,089768;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Gartenpartei;25;1;2095;0,004533;2570;0,00554;-18,48249;-0,001007;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Gartenpartei;25;2;7611;0,016439;5617;0,012076;35,499377;0,004363;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;du.;26;1;1890;0,004089;772;0,001664;144,818653;0,002425;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;du.;26;2;17738;0,038312;3032;0,006518;485,026385;0,031794;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;SGP;27;1;;;903;0,001947;;-0,001947;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;SGP;27;2;1399;0,003022;1291;0,002775;8,365608;0,000246;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;dieBasis;28;1;732620;1,58511;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;dieBasis;28;2;630153;1,361069;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Bündnis C;29;1;6222;0,013462;1717;0,003701;262,376238;0,009761;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Bündnis C;29;2;39868;0,086111;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;BÜRGERBEWEGUNG;30;1;1556;0,003367;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;BÜRGERBEWEGUNG;30;2;7491;0,01618;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;III. Weg;31;1;515;0,001114;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;III. Weg;31;2;7832;0,016916;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;BÜNDNIS21;32;1;372;0,000805;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;BÜNDNIS21;32;2;3488;0,007534;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;LIEBE;33;1;873;0,001889;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;LIEBE;33;2;12967;0,028007;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Wir Bürger (2021: LKR);34;1;11005;0,023811;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Wir Bürger (2021: LKR);34;2;11328;0,024467;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;PdF;35;1;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;PdF;35;2;3228;0,006972;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;LfK;36;1;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;LfK;36;2;9189;0,019847;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;SSW;37;1;35027;0,075785;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;SSW;37;2;55578;0,120043;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Team Todenhöfer;38;1;5422;0,011731;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Team Todenhöfer;38;2;211854;0,457584;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;UNABHÄNGIGE;39;1;13421;0,029038;2458;0,005299;446,013019;0,023739;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;UNABHÄNGIGE;39;2;22736;0,049108;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Volt;40;1;77594;0,167884;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Volt;40;2;164300;0,354872;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Volksabstimmung;41;1;1086;0,00235;6316;0,013615;-82,805573;-0,011265;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Volksabstimmung;41;2;;;9631;0,020705;;-0,020705;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;B*;42;1;192;0,000415;672;0,001449;-71,428571;-0,001033;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;B*;42;2;;;911;0,001958;;-0,001958;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;sonstige;43;1;251;0,000543;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;sonstige;43;2;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;FAMILIE;44;1;1817;0,003931;506;0,001091;259,090909;0,002841;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;FAMILIE;44;2;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Graue Panther;45;1;961;0,002079;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;Graue Panther;45;2;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;KlimalisteBW;46;1;3967;0,008583;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;KlimalisteBW;46;2;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;THP;47;1;549;0,001188;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Partei;THP;47;2;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;48;1;110874;0,239889;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;System-Gruppe;Übrige;1000;1;;;107495;0,231722;;-0,231722;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Bund;99;Bundesgebiet;;;System-Gruppe;Übrige;1000;2;;;204580;0,43981;;-0,43981;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;System-Gruppe;Wahlberechtigte;-4;;2272717;;2266012;;0,295894;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;System-Gruppe;Wählende;-3;;1776145;78,150733;1729194;76,310011;2,715196;1,840723;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;System-Gruppe;Ungültige;-2;1;16132;0,908259;16172;0,935233;-0,247341;-0,026974;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;System-Gruppe;Ungültige;-2;2;13391;0,753936;13553;0,783776;-1,195307;-0,029839;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;System-Gruppe;Gültige;-1;1;1760013;99,091741;1713022;99,064767;2,743164;0,026974;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;System-Gruppe;Gültige;-1;2;1762754;99,246064;1715641;99,216224;2,746087;0,029839;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;CDU;1;1;465975;26,475657;682287;39,829436;-31,70396;-13,353779;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;CDU;1;2;388399;22,033647;583135;33,989337;-33,394668;-11,95569;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;SPD;2;1;530301;30,130516;493279;28,795836;7,505286;1,33468;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;SPD;2;2;494055;28,02745;399505;23,286049;23,666788;4,741401;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;FDP;3;1;167191;9,499418;131703;7,688343;26,945476;1,811076;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;FDP;3;2;220039;12,482683;216844;12,639241;1,473409;-0,156558;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;GRÜNE;4;1;315633;17,933561;163580;9,549206;92,953295;8,384355;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;GRÜNE;4;2;322763;18,310156;205471;11,97634;57,084455;6,333816;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;AfD;5;1;113641;6,456827;128641;7,509594;-11,660357;-1,052767;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;AfD;5;2;119566;6,782909;140362;8,181315;-14,815976;-1,398406;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;DIE LINKE;6;1;55523;3,154693;90574;5,287381;-38,698744;-2,132688;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;DIE LINKE;6;2;64238;3,644184;124678;7,267138;-48,476876;-3,622954;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Die PARTEI;7;1;18090;1,027833;4017;0,234498;350,336072;0,793335;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Die PARTEI;7;2;17870;1,013755;20732;1,208411;-13,804746;-0,194657;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;FREIE WÄHLER;8;1;26518;1,506693;15957;0,931512;66,18412;0,575182;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;FREIE WÄHLER;8;2;17043;0,966839;11095;0,646697;53,609734;0,320142;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;HEIMAT (2021: NPD);9;2;2034;0,115388;4210;0,245389;-51,686461;-0,130002;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;ÖDP;10;2;1539;0,087307;3116;0,181623;-50,609756;-0,094317;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;MLPD;11;1;265;0,015057;1381;0,080618;-80,811007;-0,065561;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;MLPD;11;2;322;0,018267;823;0,04797;-60,874848;-0,029704;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;dieBasis;12;1;27124;1,541125;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;dieBasis;12;2;23407;1,327865;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;DKP;13;1;326;0,018523;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;DKP;13;2;516;0,029272;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;du.;14;1;727;0,041307;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;du.;14;2;1029;0,058375;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Wir Bürger (2021: LKR);15;1;1051;0,059715;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Wir Bürger (2021: LKR);15;2;715;0,040562;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Die Humanisten;16;2;1763;0,100014;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Tierschutzpartei;17;2;20653;1,171633;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;SSW;18;1;35027;1,990156;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;SSW;18;2;55578;3,152907;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Team Todenhöfer;19;2;5305;0,30095;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Volt;20;1;1431;0,081306;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;Volt;20;2;4157;0,235824;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;V-Partei³;21;1;581;0,033011;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;V-Partei³;21;2;1763;0,100014;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;22;1;609;0,034602;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;FAMILIE;23;1;;;506;0,029538;;-0,029538;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;Partei;FAMILIE;23;2;;;;;;;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;System-Gruppe;Übrige;1000;1;;;1097;0,064039;;-0,064039;
+BT;26.09.2021;Land;01;Schleswig-Holstein;BUND;99;System-Gruppe;Übrige;1000;2;;;5670;0,330489;;-0,330489;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;System-Gruppe;Wahlberechtigte;-4;;1314435;;1324614;;-0,76845;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;System-Gruppe;Wählende;-3;;935040;71,136268;938587;70,857397;-0,377908;0,278871;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;System-Gruppe;Ungültige;-2;1;16954;1,813184;11742;1,251029;44,387668;0,562155;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;System-Gruppe;Ungültige;-2;2;16181;1,730514;11077;1,180178;46,077458;0,550336;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;System-Gruppe;Gültige;-1;1;918086;98,186816;926845;98,748971;-0,945034;-0,562155;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;System-Gruppe;Gültige;-1;2;918859;98,269486;927510;98,819822;-0,932712;-0,550336;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;CDU;1;1;180669;19,678875;316662;34,165583;-42,945791;-14,486708;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;CDU;1;2;160103;17,42411;307263;33,127729;-47,893824;-15,703619;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;AfD;2;1;169977;18,514279;168456;18,175207;0,902906;0,339071;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;AfD;2;2;165342;17,994273;172409;18,588371;-4,098974;-0,594098;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;DIE LINKE;3;1;116033;12,638576;171130;18,463713;-32,195991;-5,825137;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;DIE LINKE;3;2;101735;11,071884;165368;17,829242;-38,479633;-6,757358;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;SPD;4;1;261408;28,47315;161437;17,417907;61,925705;11,055243;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;SPD;4;2;267368;29,097827;139689;15,060646;91,402329;14,037181;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;FDP;5;1;66328;7,224596;43899;4,736391;51,09228;2,488205;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;FDP;5;2;75555;8,222698;57895;6,241981;30,503498;1,980717;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;GRÜNE;6;1;62664;6,825504;33746;3,640954;85,693119;3,18455;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;GRÜNE;6;2;71956;7,831017;39514;4,260224;82,102546;3,570793;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Tierschutzpartei;7;1;14324;1,560202;2161;0,233157;562,841277;1,327046;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Tierschutzpartei;7;2;20582;2,239952;12507;1,348449;64,563844;0,891503;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;HEIMAT (2021: NPD);8;1;;;7977;0,860662;;-0,860662;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;HEIMAT (2021: NPD);8;2;6400;0,696516;10408;1,122144;-38,508839;-0,425628;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Die PARTEI;9;1;3692;0,402141;4631;0,499652;-20,276398;-0,097511;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Die PARTEI;9;2;7900;0,859762;9309;1,003655;-15,13589;-0,143893;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;FREIE WÄHLER;10;1;17781;1,936747;13794;1,488275;28,903871;0,448472;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;FREIE WÄHLER;10;2;13344;1,452236;7543;0,813253;76,90574;0,638983;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;MLPD;11;1;1270;0,138331;1666;0,17975;-23,769508;-0,041418;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;MLPD;11;2;709;0,077161;1366;0,147276;-48,096633;-0,070115;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;ÖDP;12;1;;;591;0,063765;;-0,063765;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;ÖDP;12;2;1189;0,1294;1205;0,129918;-1,327801;-0,000518;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;dieBasis;13;1;16019;1,744826;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;dieBasis;13;2;16336;1,777857;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;DKP;14;1;;;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;DKP;14;2;754;0,082058;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Die Humanisten;15;1;;;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Die Humanisten;15;2;1277;0,138977;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;PIRATEN;16;1;3812;0,415212;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;PIRATEN;16;2;4259;0,46351;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Team Todenhöfer;17;1;;;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Team Todenhöfer;17;2;2146;0,233551;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Volt;18;1;;;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;Volt;18;2;1904;0,207214;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;UNABHÄNGIGE;19;1;1019;0,110992;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Partei;UNABHÄNGIGE;19;2;;;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;20;1;3090;0,33657;;;;;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;System-Gruppe;Übrige;1000;1;;;695;0,074986;;-0,074986;
+BT;26.09.2021;Land;13;Mecklenburg-Vorpommern;BUND;99;System-Gruppe;Übrige;1000;2;;;3034;0,327112;;-0,327112;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;System-Gruppe;Wahlberechtigte;-4;;1298792;;1296656;;0,164731;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;System-Gruppe;Wählende;-3;;1011044;77,844951;984926;75,958928;2,651773;1,886023;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;System-Gruppe;Ungültige;-2;1;7720;0,763567;9254;0,939563;-16,576616;-0,175996;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;System-Gruppe;Ungültige;-2;2;5500;0,543992;6808;0,691219;-19,212691;-0,147227;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;System-Gruppe;Gültige;-1;1;1003324;99,236433;975672;99,060437;2,834149;0,175996;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;System-Gruppe;Gültige;-1;2;1005544;99,456008;978118;99,308781;2,803956;0,147227;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;CDU;1;1;179572;17,897708;277677;28,460077;-35,330618;-10,562369;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;CDU;1;2;155220;15,43642;266312;27,226981;-41,714981;-11,79056;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;SPD;2;1;334831;33,372171;311889;31,966583;7,355822;1,405588;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;SPD;2;2;298342;29,669711;229862;23,500437;29,791788;6,169275;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;GRÜNE;3;1;237328;23,654174;114485;11,733964;107,30052;11,92021;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;GRÜNE;3;2;250532;24,915071;136371;13,942183;83,713546;10,972888;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;DIE LINKE;4;1;72507;7,226679;105242;10,786617;-31,104502;-3,559938;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;DIE LINKE;4;2;67578;6,720541;119076;12,173991;-43,24801;-5,45345;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;FDP;5;1;84603;8,432271;69178;7,090293;22,297551;1,341978;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;FDP;5;2;114602;11,397015;105610;10,797266;8,514345;0,599749;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;AfD;6;1;49828;4,966292;71527;7,33105;-30,336796;-2,364758;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;AfD;6;2;50537;5,025837;76511;7,822267;-33,94806;-2,79643;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Die PARTEI;7;1;6585;0,656318;11426;1,17109;-42,368283;-0,514772;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Die PARTEI;7;2;10147;1,009106;15388;1,573225;-34,059007;-0,56412;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Tierschutzpartei;8;1;;;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Tierschutzpartei;8;2;12325;1,225705;8813;0,901016;39,850221;0,324689;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;FREIE WÄHLER;9;1;6743;0,672066;5426;0,55613;24,272024;0,115937;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;FREIE WÄHLER;9;2;5601;0,557012;3458;0,353536;61,972238;0,203476;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;ÖDP;10;1;3666;0,365385;3369;0,3453;8,815672;0,020085;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;ÖDP;10;2;2016;0,200488;2778;0,284015;-27,429806;-0,083526;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;V-Partei³;11;1;;;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;V-Partei³;11;2;1219;0,121228;2169;0,221752;-43,798986;-0,100524;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;HEIMAT (2021: NPD);12;1;643;0,064087;1245;0,127604;-48,353414;-0,063517;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;HEIMAT (2021: NPD);12;2;648;0,064443;1799;0,183925;-63,979989;-0,119482;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;MLPD;13;1;962;0,095881;1123;0,1151;-14,336598;-0,019219;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;MLPD;13;2;348;0,034608;688;0,070339;-49,418605;-0,035731;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;DKP;14;1;;;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;DKP;14;2;532;0,052907;511;0,052243;4,109589;0,000663;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;dieBasis;15;1;17259;1,720182;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;dieBasis;15;2;13961;1,388403;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;BÜNDNIS21;16;1;;;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;BÜNDNIS21;16;2;386;0,038387;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;du.;17;1;;;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;du.;17;2;1341;0,133361;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Wir Bürger (2021: LKR);18;1;179;0,017841;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Wir Bürger (2021: LKR);18;2;248;0,024663;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Die Humanisten;19;1;;;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Die Humanisten;19;2;1203;0,119637;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;PIRATEN;20;1;3419;0,340767;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;PIRATEN;20;2;4377;0,435287;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Team Todenhöfer;21;1;;;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Team Todenhöfer;21;2;8952;0,890264;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Volt;22;1;4476;0,446117;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;Volt;22;2;5429;0,539907;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;23;1;723;0,07206;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;DiB;24;1;;;;;;;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;Partei;DiB;24;2;;;4199;0,429294;;-0,429294;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;System-Gruppe;Übrige;1000;1;;;3085;0,316192;;-0,316192;
+BT;26.09.2021;Land;02;Hamburg;BUND;99;System-Gruppe;Übrige;1000;2;;;4573;0,467531;;-0,467531;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;System-Gruppe;Wahlberechtigte;-4;;6105381;;6124582;;-0,313507;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;System-Gruppe;Wählende;-3;;4563142;74,739676;4681871;76,443927;-2,535931;-1,704251;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;System-Gruppe;Ungültige;-2;1;44570;0,976739;46554;0,994346;-4,261718;-0,017607;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;System-Gruppe;Ungültige;-2;2;39921;0,874858;34895;0,745322;14,40321;0,129536;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;System-Gruppe;Gültige;-1;1;4518572;99,023261;4635317;99,005654;-2,518598;0,017607;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;System-Gruppe;Gültige;-1;2;4523221;99,125142;4646976;99,254678;-2,66313;-0,129536;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;CDU;1;1;1323070;29,280711;1777588;38,34879;-25,569367;-9,06808;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;CDU;1;2;1093579;24,176997;1623481;34,93629;-32,639865;-10,759293;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;SPD;2;1;1603785;35,493182;1557197;33,594186;2,991786;1,898997;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;SPD;2;2;1498500;33,129047;1275172;27,440899;17,513559;5,688148;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;FDP;3;1;347802;7,697166;264801;5,712684;31,34467;1,984483;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;FDP;3;2;474638;10,493363;431405;9,283564;10,021442;1,209799;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;AfD;4;1;292032;6,462927;369663;7,974924;-21,000479;-1,511997;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;AfD;4;2;336434;7,43793;422362;9,088965;-20,344633;-1,651035;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;GRÜNE;5;1;646848;14,315319;334541;7,217219;93,353879;7,0981;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;GRÜNE;5;2;726613;16,064061;404825;8,711579;79,488174;7,352482;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;DIE LINKE;6;1;142785;3,159959;273064;5,890946;-47,710061;-2,730987;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;DIE LINKE;6;2;148657;3,28653;322979;6,950305;-53,973169;-3,663775;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Die PARTEI;7;1;16581;0,366952;12726;0,274544;30,292315;0,092408;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Die PARTEI;7;2;40158;0,887819;41228;0,887201;-2,595324;0,000618;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Tierschutzpartei;8;1;25460;0,563452;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Tierschutzpartei;8;2;57931;1,280747;40487;0,871255;43,085435;0,409492;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;FREIE WÄHLER;9;1;47466;1,050465;23538;0,507797;101,656895;0,542668;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;FREIE WÄHLER;9;2;37214;0,822732;19178;0,412698;94,04526;0,410034;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;PIRATEN;10;1;9837;0,217702;13214;0,285072;-25,556228;-0,067371;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;PIRATEN;10;2;16955;0,374844;17683;0,380527;-4,116948;-0,005684;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;HEIMAT (2021: NPD);11;1;;;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;HEIMAT (2021: NPD);11;2;4379;0,096812;12034;0,258964;-63,611434;-0,162153;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;V-Partei³;12;1;630;0,013942;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;V-Partei³;12;2;3283;0,072581;6076;0,130752;-45,967742;-0,058171;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;ÖDP;13;1;1711;0,037866;809;0,017453;111,495674;0,020413;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;ÖDP;13;2;3484;0,077025;4771;0,102669;-26,975477;-0,025644;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;MLPD;14;1;750;0,016598;1522;0,032835;-50,722733;-0,016237;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;MLPD;14;2;808;0,017863;1616;0,034775;-50;-0,016912;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;DKP;15;1;523;0,011574;1331;0,028714;-60,706236;-0,01714;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;DKP;15;2;1020;0,02255;1100;0,023671;-7,272727;-0,001121;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;dieBasis;16;1;52585;1,163753;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;dieBasis;16;2;46369;1,025132;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;du.;17;1;;;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;du.;17;2;2625;0,058034;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Wir Bürger (2021: LKR);18;1;1807;0,039991;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Wir Bürger (2021: LKR);18;2;1306;0,028873;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Die Humanisten;19;1;287;0,006352;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Die Humanisten;19;2;3806;0,084144;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Team Todenhöfer;20;1;;;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Team Todenhöfer;20;2;13565;0,299897;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Volt;21;1;;;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Volt;21;2;11897;0,263021;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;22;1;4613;0,10209;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Bündnis C;23;1;;;953;0,02056;;-0,02056;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;Bündnis C;23;2;;;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;DiB;24;1;;;;;;;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;Partei;DiB;24;2;;;6349;0,136626;;-0,136626;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;System-Gruppe;Übrige;1000;1;;;4370;0,094276;;-0,094276;
+BT;26.09.2021;Land;03;Niedersachsen;BUND;99;System-Gruppe;Übrige;1000;2;;;16230;0,349259;;-0,349259;
+BT;26.09.2021;Land;04;Bremen;BUND;99;System-Gruppe;Wahlberechtigte;-4;;459749;;474151;;-3,037429;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;System-Gruppe;Wählende;-3;;330431;71,872043;335919;70,846418;-1,633727;1,025625;
+BT;26.09.2021;Land;04;Bremen;BUND;99;System-Gruppe;Ungültige;-2;1;3374;1,021091;4876;1,45154;-30,803938;-0,43045;
+BT;26.09.2021;Land;04;Bremen;BUND;99;System-Gruppe;Ungültige;-2;2;2391;0,7236;3596;1,070496;-33,509455;-0,346896;
+BT;26.09.2021;Land;04;Bremen;BUND;99;System-Gruppe;Gültige;-1;1;327057;98,978909;331043;98,54846;-1,204073;0,43045;
+BT;26.09.2021;Land;04;Bremen;BUND;99;System-Gruppe;Gültige;-1;2;328040;99,2764;332323;98,929504;-1,288806;0,346896;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;SPD;1;1;108432;33,153854;105119;31,753881;3,151666;1,399973;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;SPD;1;2;103224;31,466894;88944;26,764323;16,055046;4,702572;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;CDU;2;1;67992;20,789037;81275;24,551191;-16,343279;-3,762154;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;CDU;2;2;56499;17,223204;83409;25,098774;-32,262705;-7,87557;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;DIE LINKE;3;1;25923;7,926141;39405;11,903287;-34,213932;-3,977146;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;DIE LINKE;3;2;25352;7,728326;44629;13,429405;-43,193887;-5,701079;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;GRÜNE;4;1;60490;18,495247;33386;10,085095;81,18373;8,410152;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;GRÜNE;4;2;68427;20,859346;36733;11,053403;86,28209;9,805944;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;AfD;5;1;21565;6,593652;30935;9,344707;-30,289316;-2,751056;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;AfD;5;2;22575;6,881783;33244;10,003521;-32,093009;-3,121738;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;FDP;6;1;22398;6,848348;30457;9,200315;-26,460255;-2,351968;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;FDP;6;2;30481;9,291855;31056;9,345125;-1,851494;-0,05327;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Die PARTEI;7;1;5464;1,670657;7753;2,341992;-29,524055;-0,671335;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Die PARTEI;7;2;3909;1,191623;5511;1,658326;-29,069134;-0,466703;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;FREIE WÄHLER;8;1;3652;1,116625;939;0,283649;288,924388;0,832976;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;FREIE WÄHLER;8;2;2911;0,887392;1194;0,359289;143,802345;0,528103;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;V-Partei³;9;1;609;0,186206;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;V-Partei³;9;2;515;0,156993;1019;0,306629;-49,460255;-0,149636;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;MENSCHLICHE WELT;10;1;;;787;0,237733;;-0,237733;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;MENSCHLICHE WELT;10;2;386;0,117669;905;0,272325;-57,348066;-0,154657;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;HEIMAT (2021: NPD);11;1;;;487;0,147111;;-0,147111;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;HEIMAT (2021: NPD);11;2;291;0,088709;863;0,259687;-66,280417;-0,170978;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;MLPD;12;1;266;0,081331;500;0,151038;-46,8;-0,069706;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;MLPD;12;2;160;0,048775;273;0,082149;-41,391941;-0,033374;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;dieBasis;13;1;4007;1,225169;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;dieBasis;13;2;3461;1,055054;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;ÖDP;14;1;713;0,218005;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;ÖDP;14;2;407;0,12407;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Die Humanisten;15;1;1016;0,310649;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Die Humanisten;15;2;589;0,179551;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Tierschutzpartei;16;1;2440;0,746047;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Tierschutzpartei;16;2;4517;1,376966;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Team Todenhöfer;17;1;;;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Team Todenhöfer;17;2;3014;0,91879;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Volt;18;1;1182;0,361405;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;Volt;18;2;1322;0,403;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;PIRATEN;19;1;908;0,277627;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;PIRATEN;19;2;;;1958;0,589186;;-0,589186;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;DKP;20;1;;;;;;;
+BT;26.09.2021;Land;04;Bremen;BUND;99;Partei;DKP;20;2;;;174;0,052359;;-0,052359;
+BT;26.09.2021;Land;04;Bremen;BUND;99;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Land;04;Bremen;BUND;99;System-Gruppe;Übrige;1000;2;;;2411;0,725499;;-0,725499;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;System-Gruppe;Wahlberechtigte;-4;;2048844;;2051559;;-0,132338;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;System-Gruppe;Wählende;-3;;1549464;75,626256;1512145;73,707117;2,467951;1,919138;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;System-Gruppe;Ungültige;-2;1;21706;1,400872;23743;1,570154;-8,579371;-0,169282;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;System-Gruppe;Ungültige;-2;2;19821;1,279217;21314;1,409521;-7,004786;-0,130304;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;System-Gruppe;Gültige;-1;1;1527758;98,599128;1488402;98,429846;2,644178;0,169282;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;System-Gruppe;Gültige;-1;2;1529643;98,720783;1490831;98,590479;2,60338;0,130304;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;CDU;1;1;283668;18,5676;432157;29,034965;-34,359966;-10,467365;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;CDU;1;2;233891;15,290561;397839;26,685721;-41,209635;-11,39516;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;AfD;2;1;279978;18,32607;289204;19,430503;-3,190136;-1,104433;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;AfD;2;2;277412;18,135735;301103;20,196991;-7,868072;-2,061256;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;SPD;3;1;437753;28,653295;304896;20,484788;43,57453;8,168506;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;SPD;3;2;450573;29,456089;261822;17,562152;72,091345;11,893937;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;DIE LINKE;4;1;142628;9,335772;256497;17,233046;-44,393892;-7,897274;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;DIE LINKE;4;2;129762;8,483156;255721;17,152917;-49,256416;-8,669761;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;FDP;5;1;121094;7,926255;75734;5,088276;59,893839;2,837979;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;FDP;5;2;142426;9,311061;105485;7,075584;35,020145;2,235477;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;GRÜNE;6;1;120005;7,854974;67253;4,51847;78,438137;3,336504;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;GRÜNE;6;2;137472;8,987195;74971;5,028806;83,366902;3,958389;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Tierschutzpartei;7;1;6735;0,440842;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Tierschutzpartei;7;2;39823;2,603418;26243;1,760293;51,747133;0,843125;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Die PARTEI;8;1;27429;1,795376;17385;1,168031;57,773943;0,627345;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Die PARTEI;8;2;19199;1,255129;19471;1,30605;-1,396949;-0,050921;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;FREIE WÄHLER;9;1;47029;3,078302;28547;1,917963;64,742355;1,160339;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;FREIE WÄHLER;9;2;40509;2,648265;17762;1,191416;128,065533;1,456849;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;HEIMAT (2021: NPD);10;1;;;1369;0,091978;;-0,091978;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;HEIMAT (2021: NPD);10;2;4868;0,318244;12993;0,871527;-62,533672;-0,553283;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;DKP;11;1;1785;0,116838;4668;0,313625;-61,760925;-0,196787;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;DKP;11;2;1978;0,129311;2514;0,168631;-21,320605;-0,03932;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;ÖDP;12;1;4499;0,294484;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;ÖDP;12;2;2835;0,185337;2496;0,167423;13,581731;0,017914;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;MLPD;13;1;304;0,019898;772;0,051868;-60,621762;-0,031969;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;MLPD;13;2;842;0,055046;1277;0,085657;-34,064213;-0,030611;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;dieBasis;14;1;26766;1,751979;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;dieBasis;14;2;23062;1,507672;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Die Humanisten;15;1;458;0,029979;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Die Humanisten;15;2;1892;0,123689;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;PIRATEN;16;1;5848;0,382783;4925;0,330892;18,741117;0,051891;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;PIRATEN;16;2;6340;0,414476;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Team Todenhöfer;17;1;;;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Team Todenhöfer;17;2;3353;0,219201;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;UNABHÄNGIGE;18;1;7339;0,480377;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;UNABHÄNGIGE;18;2;9113;0,59576;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Volt;19;1;1004;0,065717;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;Volt;19;2;4293;0,280654;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;FAMILIE;20;1;1817;0,118932;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Partei;FAMILIE;20;2;;;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;21;1;11619;0,760526;;;;;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;System-Gruppe;Übrige;1000;1;;;4995;0,335595;;-0,335595;
+BT;26.09.2021;Land;12;Brandenburg;BUND;99;System-Gruppe;Übrige;1000;2;;;11134;0,746832;;-0,746832;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;System-Gruppe;Wahlberechtigte;-4;;1789775;;1854891;;-3,510503;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;System-Gruppe;Wählende;-3;;1214761;67,872274;1263474;68,115808;-3,855481;-0,243534;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;System-Gruppe;Ungültige;-2;1;14583;1,200483;22949;1,816341;-36,454747;-0,615858;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;System-Gruppe;Ungültige;-2;2;12821;1,055434;18494;1,463742;-30,674813;-0,408308;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;System-Gruppe;Gültige;-1;1;1200178;98,799517;1240525;98,183659;-3,252413;0,615858;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;System-Gruppe;Gültige;-1;2;1201940;98,944566;1244980;98,536258;-3,457084;0,408308;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;CDU;1;1;299363;24,943217;401454;32,361621;-25,430311;-7,418404;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;CDU;1;2;252286;20,9899;377411;30,314624;-33,153512;-9,324724;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;AfD;2;1;242065;20,169092;210127;16,938554;15,199379;3,230537;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;AfD;2;2;235492;19,592659;244401;19,630918;-3,645239;-0,038259;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;DIE LINKE;3;1;127576;10,629757;238047;19,189214;-46,407222;-8,559458;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;DIE LINKE;3;2;115330;9,595321;220858;17,739883;-47,780927;-8,144562;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;SPD;4;1;293197;24,42946;213058;17,174825;37,613701;7,254634;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;SPD;4;2;305085;25,382715;188980;15,17936;61,437718;10,203354;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;FDP;5;1;96084;8,005812;81211;6,546502;18,314021;1,45931;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;FDP;5;2;114024;9,486663;96555;7,755546;18,092279;1,731117;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;GRÜNE;6;1;64326;5,359705;38938;3,138832;65,201089;2,220873;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;GRÜNE;6;2;78701;6,547831;46243;3,714357;70,190083;2,833474;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Tierschutzallianz;7;1;7371;0,614159;4102;0,330666;79,692833;0,283492;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Tierschutzallianz;7;2;13672;1,137494;18715;1,503237;-26,9463;-0,365743;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;FREIE WÄHLER;8;1;32152;2,678936;28163;2,270248;14,163974;0,408687;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;FREIE WÄHLER;8;2;22509;1,872722;14392;1,156003;56,399389;0,71672;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Die PARTEI;9;1;4416;0,367945;2186;0,176216;102,012809;0,19173;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Die PARTEI;9;2;9763;0,81227;13554;1,088692;-27,969603;-0,276422;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;HEIMAT (2021: NPD);10;1;;;15364;1,238508;;-1,238508;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;HEIMAT (2021: NPD);10;2;3002;0,249763;9737;0,782101;-69,169149;-0,532338;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Gartenpartei;11;1;2095;0,174557;2570;0,20717;-18,48249;-0,032613;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Gartenpartei;11;2;7611;0,633226;5617;0,451172;35,499377;0,182054;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;MLPD;12;1;620;0,051659;2039;0,164366;-69,592938;-0,112707;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;MLPD;12;2;1042;0,086693;1847;0,148356;-43,584191;-0,061663;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;dieBasis;13;1;22554;1,879221;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;dieBasis;13;2;19213;1,598499;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;du.;14;2;1302;0,108325;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;ÖDP;15;1;302;0,025163;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;ÖDP;15;2;846;0,070386;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Die Humanisten;16;2;1415;0,117726;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Tierschutzpartei;17;1;1969;0,164059;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Tierschutzpartei;17;2;14483;1,204969;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;PIRATEN;18;1;;;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;PIRATEN;18;2;4067;0,33837;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Volt;19;1;;;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;Volt;19;2;2097;0,174468;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;20;1;6088;0,507258;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;DiB;21;1;;;;;;;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;Partei;DiB;21;2;;;2908;0,233578;;-0,233578;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;System-Gruppe;Übrige;1000;1;;;3266;0,263276;;-0,263276;
+BT;26.09.2021;Land;15;Sachsen-Anhalt;BUND;99;System-Gruppe;Übrige;1000;2;;;3762;0,302174;;-0,302174;
+BT;26.09.2021;Land;11;Berlin;BUND;99;System-Gruppe;Wahlberechtigte;-4;;2460618;;2503070;;-1,695997;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;System-Gruppe;Wählende;-3;;1709738;69,484089;1892134;75,592532;-9,639698;-6,108443;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;System-Gruppe;Ungültige;-2;1;27619;1,615394;26660;1,408991;3,597149;0,206403;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;System-Gruppe;Ungültige;-2;2;26793;1,567082;23092;1,220421;16,027196;0,346661;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;System-Gruppe;Gültige;-1;1;1682119;98,384606;1865474;98,591009;-9,828869;-0,206403;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;System-Gruppe;Gültige;-1;2;1682945;98,432918;1869042;98,779579;-9,956812;-0,346661;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;CDU;1;1;339234;20,167063;460296;24,67448;-26,300902;-4,507416;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;CDU;1;2;289140;17,180597;424321;22,702593;-31,858192;-5,521996;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;DIE LINKE;2;1;238776;14,194953;377564;20,239574;-36,758801;-6,044622;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;DIE LINKE;2;2;194010;11,528006;351170;18,78877;-44,753253;-7,260764;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;SPD;3;1;366569;21,792097;391772;21,001204;-6,433078;0,790893;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;SPD;3;2;374413;22,247489;334253;17,883654;12,014851;4,363835;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;GRÜNE;4;1;346880;20,621609;230935;12,379427;50,206768;8,242181;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;GRÜNE;4;2;370735;22,028943;234947;12,570451;57,795162;9,458493;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;AfD;5;1;151449;9,003465;212211;11,375715;-28,632823;-2,372249;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;AfD;5;2;159025;9,44921;225170;12,047348;-29,375583;-2,598139;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;FDP;6;1;106292;6,318935;105053;5,631437;1,179405;0,687497;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;FDP;6;2;136998;8,140373;167046;8,93752;-17,98786;-0,797147;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Die PARTEI;7;1;35579;2,11513;53335;2,859059;-33,29146;-0,743929;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Die PARTEI;7;2;27199;1,616155;39027;2,088075;-30,307223;-0,47192;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Tierschutzpartei;8;1;47131;2,801883;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Tierschutzpartei;8;2;43598;2,590578;25415;1,359788;71,544364;1,23079;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;PIRATEN;9;1;4531;0,269363;3005;0,161085;50,78203;0,108278;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;PIRATEN;9;2;6580;0,390981;10894;0,582865;-39,59978;-0,191884;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Die Grauen;10;1;1962;0,116639;4300;0,230504;-54,372093;-0,113866;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Die Grauen;10;2;17304;1,028198;10009;0,535515;72,884404;0,492683;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;FREIE WÄHLER;11;1;12134;0,721352;5720;0,306624;112,132867;0,414728;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;FREIE WÄHLER;11;2;14953;0,888502;5354;0,286457;179,286515;0,602045;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);12;1;805;0,047856;1537;0,082392;-47,625244;-0,034536;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);12;2;4297;0,255326;4832;0,258528;-11,07202;-0,003202;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;ÖDP;13;1;2965;0,176266;2663;0,142752;11,340593;0,033514;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;ÖDP;13;2;2613;0,155264;3206;0,171532;-18,496569;-0,016268;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;du.;14;1;370;0,021996;772;0,041384;-52,072539;-0,019388;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;du.;14;2;2512;0,149262;3032;0,162222;-17,150396;-0,01296;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;V-Partei³;15;1;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;V-Partei³;15;2;1178;0,069996;2733;0,146225;-56,897183;-0,076228;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;DKP;16;1;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;DKP;16;2;2187;0,129951;1685;0,090153;29,792285;0,039798;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;MLPD;17;1;1122;0,066702;1843;0,098795;-39,120998;-0,032094;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;MLPD;17;2;750;0,044565;1617;0,086515;-53,617811;-0,04195;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;BüSo;18;1;;;3033;0,162586;;-0,162586;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;BüSo;18;2;665;0,039514;1198;0,064097;-44,490818;-0,024583;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;SGP;19;1;;;472;0,025302;;-0,025302;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;SGP;19;2;428;0,025432;473;0,025307;-9,513742;0,000125;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Wir Bürger (2021: LKR);20;1;1726;0,102609;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Wir Bürger (2021: LKR);20;2;1401;0,083247;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;HEIMAT (2021: NPD);21;1;;;1951;0,104585;;-0,104585;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;HEIMAT (2021: NPD);21;2;1766;0,104935;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Die Humanisten;22;1;1097;0,065215;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Die Humanisten;22;2;3235;0,192223;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Team Todenhöfer;23;1;2326;0,138278;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Team Todenhöfer;23;2;17487;1,039071;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Volt;24;1;2044;0,121513;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;Volt;24;2;10471;0,622183;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;dieBasis;25;1;16770;0,996957;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;dieBasis;25;2;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;B*;26;1;192;0,011414;672;0,036023;-71,428571;-0,024609;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;B*;26;2;;;911;0,048742;;-0,048742;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;BÜNDNIS21;27;1;200;0,01189;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;BÜNDNIS21;27;2;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;sonstige;28;1;251;0,014922;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;sonstige;28;2;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;MENSCHLICHE WELT;29;1;301;0,017894;766;0,041062;-60,704961;-0,023168;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;MENSCHLICHE WELT;29;2;;;3144;0,168215;;-0,168215;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;30;1;1413;0,084001;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;DiB;31;1;;;;;;;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;Partei;DiB;31;2;;;7467;0,399509;;-0,399509;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;System-Gruppe;Übrige;1000;1;;;7574;0,406009;;-0,406009;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;11;Berlin;BUND;99;System-Gruppe;Übrige;1000;2;;;11138;0,59592;;-0,59592;Ergebnis der Wiederholungswahl in Teilen Berlins am 11.02.2024.
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;System-Gruppe;Wahlberechtigte;-4;;13040267;;13174577;;-1,019463;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;System-Gruppe;Wählende;-3;;9960984;76,38635;9938461;75,436661;0,226625;0,949689;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;System-Gruppe;Ungültige;-2;1;92465;0,928272;124291;1,250606;-25,606037;-0,322334;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;System-Gruppe;Ungültige;-2;2;72954;0,732398;85084;0,856108;-14,256499;-0,123711;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;System-Gruppe;Gültige;-1;1;9868519;99,071728;9814170;98,749394;0,553781;0,322334;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;System-Gruppe;Gültige;-1;2;9888030;99,267602;9853377;99,143892;0,351687;0,123711;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;CDU;1;1;2973458;30,130742;3756952;38,280894;-20,854512;-8,150152;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;CDU;1;2;2566719;25,95784;3214013;32,618391;-20,139744;-6,660551;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;SPD;2;1;3068628;31,095122;3073698;31,318981;-0,164948;-0,223859;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;SPD;2;2;2880226;29,128411;2557876;25,959384;12,602253;3,169027;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;FDP;3;1;851337;8,626796;787235;8,021412;8,142677;0,605384;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;FDP;3;2;1130154;11,429516;1293052;13,122932;-12,597947;-1,693416;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;AfD;4;1;705020;7,144132;799777;8,149207;-11,847928;-1,005075;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;AfD;4;2;717510;7,256349;928425;9,422404;-22,717505;-2,166055;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;GRÜNE;5;1;1500696;15,206902;641360;6,535041;133,986529;8,671861;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;GRÜNE;5;2;1587067;16,050386;744970;7,560555;113,037706;8,489831;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;DIE LINKE;6;1;317869;3,221041;626631;6,384962;-49,273336;-3,163921;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;DIE LINKE;6;2;366947;3,711022;736904;7,478695;-50,204233;-3,767673;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Die PARTEI;7;1;170191;1,724585;38617;0,393482;340,715229;1,331103;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Die PARTEI;7;2;108504;1,097327;81576;0,827899;33,009709;0,269428;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Tierschutzpartei;8;1;11068;0,112155;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Tierschutzpartei;8;2;136195;1,377372;73941;0,750413;84,194155;0,62696;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;PIRATEN;9;1;6629;0,067173;28162;0,286952;-76,461189;-0,219779;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;PIRATEN;9;2;36789;0,372056;43580;0,442285;-15,582836;-0,070229;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;FREIE WÄHLER;10;1;97782;0,990848;26201;0,266971;273,199496;0,723877;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;FREIE WÄHLER;10;2;64990;0,657259;27788;0,282015;133,877933;0,375244;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;HEIMAT (2021: NPD);11;1;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;HEIMAT (2021: NPD);11;2;8956;0,090574;21287;0,216038;-57,927374;-0,125463;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;ÖDP;12;1;1394;0,014126;5331;0,054319;-73,85106;-0,040194;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;ÖDP;12;2;8052;0,081432;12044;0,122232;-33,145135;-0,0408;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;V-Partei³;13;1;454;0,0046;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;V-Partei³;13;2;6628;0,067031;10513;0,106694;-36,954247;-0,039664;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);14;1;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);14;2;11673;0,118052;9043;0,091776;29,083269;0,026276;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;MLPD;15;1;5894;0,059725;10466;0,106642;-43,684311;-0,046916;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;MLPD;15;2;3476;0,035154;6425;0,065206;-45,898833;-0,030052;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Die Humanisten;16;1;488;0,004945;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Die Humanisten;16;2;7685;0,07772;5991;0,060801;28,275747;0,016919;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;DKP;17;1;2285;0,023154;1284;0,013083;77,959502;0,010071;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;DKP;17;2;2556;0,025849;2217;0,0225;15,290934;0,00335;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;SGP;18;1;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;SGP;18;2;971;0,00982;818;0,008302;18,704156;0,001518;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;dieBasis;19;1;111606;1,13093;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;dieBasis;19;2;99217;1,003405;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Bündnis C;20;1;1405;0,014237;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Bündnis C;20;2;10128;0,102427;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;du.;21;1;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;du.;21;2;4729;0,047826;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;LIEBE;22;1;873;0,008846;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;LIEBE;22;2;12967;0,131138;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Wir Bürger (2021: LKR);23;1;1064;0,010782;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Wir Bürger (2021: LKR);23;2;2298;0,02324;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;PdF;24;1;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;PdF;24;2;3228;0,032646;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;LfK;25;1;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;LfK;25;2;9189;0,092931;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Team Todenhöfer;26;1;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Team Todenhöfer;26;2;65137;0,658746;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Volt;27;1;24138;0,244596;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Volt;27;2;36039;0,364471;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Volksabstimmung;28;1;1086;0,011005;6316;0,064356;-82,805573;-0,053351;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;Volksabstimmung;28;2;;;9631;0,097743;;-0,097743;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;UNABHÄNGIGE;29;1;1020;0,010336;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;UNABHÄNGIGE;29;2;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;30;1;14134;0,143223;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;DiB;31;1;;;;;;;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;Partei;DiB;31;2;;;12202;0,123836;;-0,123836;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;System-Gruppe;Übrige;1000;1;;;12140;0,123699;;-0,123699;
+BT;26.09.2021;Land;05;Nordrhein-Westfalen;BUND;99;System-Gruppe;Übrige;1000;2;;;61081;0,619899;;-0,619899;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;System-Gruppe;Wahlberechtigte;-4;;3253667;;3329550;;-2,279077;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;System-Gruppe;Wählende;-3;;2488954;76,496888;2509684;75,376072;-0,826;1,120816;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;System-Gruppe;Ungültige;-2;1;29375;1,180215;39951;1,591874;-26,472429;-0,411659;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;System-Gruppe;Ungültige;-2;2;26057;1,046906;30280;1,206526;-13,946499;-0,159621;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;System-Gruppe;Gültige;-1;1;2459579;98,819785;2469733;98,408126;-0,411138;0,411659;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;System-Gruppe;Gültige;-1;2;2462897;98,953094;2479404;98,793474;-0,665765;0,159621;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;AfD;1;1;632881;25,731274;628048;25,429793;0,769527;0,30148;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;AfD;1;2;607044;24,647559;669940;27,020203;-9,388303;-2,372644;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;CDU;2;1;546282;22,210386;756206;30,618937;-27,760161;-8,408551;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;CDU;2;2;422879;17,169983;665751;26,851251;-36,480907;-9,681268;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;DIE LINKE;3;1;282800;11,497903;432722;17,521003;-34,646262;-6,023101;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;DIE LINKE;3;2;230012;9,339083;398627;16,077533;-42,298941;-6,73845;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;SPD;4;1;410769;16,700785;289109;11,706083;42,081014;4,994702;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;SPD;4;2;474804;19,278273;261105;10,530958;81,844086;8,747314;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;FDP;5;1;220062;8,947141;165449;6,699064;33,008963;2,248077;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;FDP;5;2;271166;11,010042;203662;8,214151;33,145113;2,795891;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;GRÜNE;6;1;171384;6,968022;112300;4,54705;52,612645;2,420972;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;GRÜNE;6;2;212320;8,620742;113608;4,582069;86,888247;4,038673;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Tierschutzpartei;7;1;;;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Tierschutzpartei;7;2;47939;1,946448;35121;1,41651;36,496683;0,529938;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Die PARTEI;8;1;37538;1,526196;21473;0,869446;74,814884;0,65675;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Die PARTEI;8;2;31905;1,295426;31999;1,290592;-0,293759;0,004833;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;HEIMAT (2021: NPD);9;1;;;4079;0,16516;;-0,16516;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;HEIMAT (2021: NPD);9;2;7469;0,303261;28215;1,137975;-73,528265;-0,834714;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;FREIE WÄHLER;10;1;66591;2,707415;13761;0,557186;383,911053;2,150229;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;FREIE WÄHLER;10;2;56654;2,300299;27471;1,107968;106,232027;1,192331;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;PIRATEN;11;1;5628;0,22882;7286;0,295012;-22,75597;-0,066192;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;PIRATEN;11;2;10433;0,423607;11056;0,445914;-5,634949;-0,022307;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;ÖDP;12;1;10224;0,415681;3622;0,146656;182,274986;0,269025;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;ÖDP;12;2;6056;0,245889;6809;0,274622;-11,058893;-0,028733;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;V-Partei³;13;1;1142;0,046431;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;V-Partei³;13;2;2464;0,100045;4058;0,163668;-39,280434;-0,063624;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;MLPD;14;1;1081;0,043951;779;0,031542;38,767651;0,012409;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;MLPD;14;2;1562;0,063421;2566;0,103493;-39,127046;-0,040071;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;dieBasis;15;1;45593;1,853691;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;dieBasis;15;2;38090;1,546553;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Bündnis C;16;1;2546;0,103514;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Bündnis C;16;2;7129;0,289456;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;III. Weg;17;1;515;0,020939;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;III. Weg;17;2;4288;0,174104;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;DKP;18;1;;;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;DKP;18;2;1725;0,070039;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Die Humanisten;19;1;2232;0,090747;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Die Humanisten;19;2;4003;0,162532;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);20;1;1366;0,055538;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);20;2;12052;0,489342;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Team Todenhöfer;21;1;;;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Team Todenhöfer;21;2;6229;0,252914;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Volt;22;1;;;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Volt;22;2;6674;0,270982;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;BüSo;23;1;210;0,008538;10598;0,429115;-98,018494;-0,420577;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;BüSo;23;2;;;3490;0,14076;;-0,14076;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Wir Bürger (2021: LKR);24;1;1795;0,07298;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;Wir Bürger (2021: LKR);24;2;;;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;25;1;18940;0,77005;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;DiB;26;1;;;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;DiB;26;2;;;6475;0,261151;;-0,261151;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;SGP;27;1;;;334;0,013524;;-0,013524;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;Partei;SGP;27;2;;;;;;;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;System-Gruppe;Übrige;1000;1;;;23967;0,970429;;-0,970429;
+BT;26.09.2021;Land;14;Sachsen;BUND;99;System-Gruppe;Übrige;1000;2;;;9451;0,38118;;-0,38118;
+BT;26.09.2021;Land;06;Hessen;BUND;99;System-Gruppe;Wahlberechtigte;-4;;4383047;;4408986;;-0,588321;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;System-Gruppe;Wählende;-3;;3340639;76,217275;3395441;77,011834;-1,613988;-0,794559;
+BT;26.09.2021;Land;06;Hessen;BUND;99;System-Gruppe;Ungültige;-2;1;44706;1,338247;50889;1,498745;-12,149973;-0,160498;
+BT;26.09.2021;Land;06;Hessen;BUND;99;System-Gruppe;Ungültige;-2;2;39829;1,192257;46541;1,370691;-14,421693;-0,178434;
+BT;26.09.2021;Land;06;Hessen;BUND;99;System-Gruppe;Gültige;-1;1;3295933;98,661753;3344552;98,501255;-1,453678;0,160498;
+BT;26.09.2021;Land;06;Hessen;BUND;99;System-Gruppe;Gültige;-1;2;3300810;98,807743;3348900;98,629309;-1,435994;0,178434;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;CDU;1;1;909147;27,583904;1185393;35,442505;-23,30417;-7,858601;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;CDU;1;2;753512;22,828094;1033200;30,851922;-27,070074;-8,023828;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;SPD;2;1;1000129;30,344336;974954;29,150511;2,582173;1,193825;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;SPD;2;2;910035;27,570051;788427;23,542865;15,424129;4,027186;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;AfD;3;1;285337;8,657245;375528;11,228051;-24,017117;-2,570806;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;AfD;3;2;290978;8,815351;398712;11,90576;-27,020506;-3,090409;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;FDP;4;1;315712;9,578835;238437;7,129116;32,40898;2,449719;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;FDP;4;2;421621;12,773259;386742;11,548329;9,018674;1,224929;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;GRÜNE;5;1;480535;14,579635;270221;8,079438;77,830368;6,500197;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;GRÜNE;5;2;521411;15,796456;323736;9,666935;61,060556;6,129521;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;DIE LINKE;6;1;130457;3,958121;220145;6,582197;-40,740421;-2,624076;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;DIE LINKE;6;2;142585;4,319697;271158;8,096927;-47,416267;-3,77723;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Tierschutzpartei;7;1;;;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Tierschutzpartei;7;2;49047;1,485908;34079;1,017618;43,921477;0,46829;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Die PARTEI;8;1;22769;0,690821;13786;0,412193;65,160308;0,278628;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Die PARTEI;8;2;29569;0,89581;30500;0,910747;-3,052459;-0,014936;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;FREIE WÄHLER;9;1;81432;2,470681;48199;1,44112;68,949563;1,029562;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;FREIE WÄHLER;9;2;56155;1,701249;28507;0,851235;96,986705;0,850014;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;PIRATEN;10;1;4917;0,149184;5844;0,174732;-15,862423;-0,025548;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;PIRATEN;10;2;13152;0,398448;14448;0,431425;-8,9701;-0,032978;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;HEIMAT (2021: NPD);11;1;;;4423;0,132245;;-0,132245;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;HEIMAT (2021: NPD);11;2;4511;0,136663;11904;0,35546;-62,105175;-0,218797;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;ÖDP;12;1;;;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;ÖDP;12;2;3683;0,111579;6042;0,180417;-39,043363;-0,068839;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;V-Partei³;13;1;;;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;V-Partei³;13;2;3128;0,094765;5246;0,156648;-40,373618;-0,061884;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;MLPD;14;1;969;0,0294;1869;0,055882;-48,154093;-0,026482;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;MLPD;14;2;906;0,027448;1627;0,048583;-44,31469;-0,021135;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;DKP;15;1;233;0,007069;234;0,006996;-0,42735;0,000073;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;DKP;15;2;1294;0,039202;1138;0,033981;13,70826;0,005221;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;dieBasis;16;1;47736;1,44833;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;dieBasis;16;2;43106;1,305922;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Bündnis C;17;1;1353;0,041051;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Bündnis C;17;2;4412;0,133664;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;BÜNDNIS21;18;1;172;0,005219;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;BÜNDNIS21;18;2;1166;0,035325;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Wir Bürger (2021: LKR);19;1;103;0,003125;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Wir Bürger (2021: LKR);19;2;932;0,028235;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Die Humanisten;20;1;472;0,014321;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Die Humanisten;20;2;3551;0,10758;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);21;1;;;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);21;2;4891;0,148176;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Team Todenhöfer;22;1;;;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Team Todenhöfer;22;2;21897;0,663383;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Volt;23;1;7725;0,23438;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;Volt;23;2;19268;0,583736;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;BüSo;24;1;123;0,003732;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;BüSo;24;2;;;721;0,021529;;-0,021529;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;UNABHÄNGIGE;25;1;951;0,028854;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;UNABHÄNGIGE;25;2;;;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;26;1;5661;0,171757;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;SGP;27;1;;;97;0,0029;;-0,0029;
+BT;26.09.2021;Land;06;Hessen;BUND;99;Partei;SGP;27;2;;;;;;;
+BT;26.09.2021;Land;06;Hessen;BUND;99;System-Gruppe;Übrige;1000;1;;;5422;0,162114;;-0,162114;
+BT;26.09.2021;Land;06;Hessen;BUND;99;System-Gruppe;Übrige;1000;2;;;12713;0,379617;;-0,379617;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;System-Gruppe;Wahlberechtigte;-4;;1707726;;1767014;;-3,355265;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;System-Gruppe;Wählende;-3;;1279720;74,93708;1312052;74,252496;-2,464232;0,684584;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;System-Gruppe;Ungültige;-2;1;16639;1,300206;19385;1,477457;-14,165592;-0,17725;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;System-Gruppe;Ungültige;-2;2;14809;1,157206;17604;1,341715;-15,877073;-0,184509;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;System-Gruppe;Gültige;-1;1;1263081;98,699794;1292667;98,522543;-2,288757;0,17725;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;System-Gruppe;Gültige;-1;2;1264911;98,842794;1294448;98,658285;-2,281822;0,184509;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;CDU;1;1;264026;20,903331;408513;31,602338;-35,369009;-10,699008;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;CDU;1;2;213414;16,871859;372258;28,75805;-42,670406;-11,886191;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;AfD;2;1;298971;23,669978;291466;22,547648;2,574914;1,122331;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;AfD;2;2;303233;23,972675;294069;22,717714;3,116275;1,25496;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;DIE LINKE;3;1;155618;12,320508;227194;17,575601;-31,504353;-5,255093;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;DIE LINKE;3;2;144693;11,438987;218212;16,857533;-33,691548;-5,418546;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;SPD;4;1;299024;23,674174;188802;14,605618;58,379678;9,068557;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;SPD;4;2;296446;23,436115;171032;13,212736;73,327798;10,223379;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;FDP;5;1;89008;7,046896;71579;5,537312;24,34932;1,509584;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;FDP;5;2;114283;9,034865;101129;7,812519;13,007149;1,222346;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;GRÜNE;6;1;68185;5,398308;46919;3,629628;45,324922;1,76868;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;GRÜNE;6;2;83220;6,579119;53340;4,120675;56,017998;2,458444;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;FREIE WÄHLER;7;1;31190;2,469359;33707;2,607555;-7,467292;-0,138196;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;FREIE WÄHLER;7;2;27151;2,146475;21131;1,632433;28,48895;0,514042;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Die PARTEI;8;1;22882;1,811602;3691;0,285534;519,940396;1,526068;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Die PARTEI;8;2;16013;1,265939;19132;1,478005;-16,30253;-0,212066;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;HEIMAT (2021: NPD);9;1;;;3193;0,247009;;-0,247009;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;HEIMAT (2021: NPD);9;2;4103;0,324371;16083;1,24246;-74,48859;-0,918089;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;ÖDP;10;1;2715;0,214951;5292;0,409386;-48,696145;-0,194436;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;ÖDP;10;2;2456;0,194164;6398;0,494265;-61,613004;-0,300101;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;PIRATEN;11;1;1313;0,103952;2844;0,22001;-53,83263;-0,116058;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;PIRATEN;11;2;6291;0,497347;6057;0,467921;3,863299;0,029426;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;V-Partei³;12;1;;;1201;0,092909;;-0,092909;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;V-Partei³;12;2;1052;0,083168;3450;0,266523;-69,507246;-0,183355;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;MLPD;13;1;3875;0,30679;1293;0,100026;199,690642;0,206764;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;MLPD;13;2;2570;0,203176;1902;0,146935;35,120925;0,056241;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;dieBasis;14;1;19932;1,578046;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;dieBasis;14;2;20189;1,596081;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;MENSCHLICHE WELT;15;1;;;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;MENSCHLICHE WELT;15;2;3400;0,268794;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Die Humanisten;16;2;1357;0,10728;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Tierschutzpartei;17;2;18973;1,499947;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Team Todenhöfer;18;1;;;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Team Todenhöfer;18;2;2501;0,197721;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Volt;19;1;;;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Volt;19;2;3566;0,281917;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Graue Panther;20;1;961;0,076084;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Graue Panther;20;2;;;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Wir Bürger (2021: LKR);21;1;338;0,02676;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;Wir Bürger (2021: LKR);21;2;;;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;THP;22;1;549;0,043465;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Partei;THP;22;2;;;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;23;1;4494;0,355797;;;;;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;System-Gruppe;Übrige;1000;1;;;6973;0,539427;;-0,539427;
+BT;26.09.2021;Land;16;Thüringen;BUND;99;System-Gruppe;Übrige;1000;2;;;10255;0,79223;;-0,79223;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;System-Gruppe;Wahlberechtigte;-4;;3053335;;3080591;;-0,884765;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;System-Gruppe;Wählende;-3;;2357021;77,194969;2392093;77,650457;-1,466164;-0,455489;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;System-Gruppe;Ungültige;-2;1;31352;1,330154;40223;1,681498;-22,054546;-0,351345;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;System-Gruppe;Ungültige;-2;2;22869;0,97025;29587;1,236867;-22,705918;-0,266616;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;System-Gruppe;Gültige;-1;1;2325669;98,669846;2351870;98,318502;-1,11405;0,351345;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;System-Gruppe;Gültige;-1;2;2334152;99,02975;2362506;98,763133;-1,200166;0,266616;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;CDU;1;1;686825;29,532363;932382;39,644283;-26,336523;-10,111921;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;CDU;1;2;576533;24,699891;848003;35,894216;-32,012858;-11,194325;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;SPD;2;1;697183;29,97774;676438;28,761709;3,0668;1,216031;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;SPD;2;2;685534;29,369724;570518;24,148849;20,159925;5,220875;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;AfD;3;1;205790;8,848637;223659;9,509837;-7,989395;-0,6612;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;AfD;3;2;215205;9,219837;265688;11,246024;-19,000858;-2,026188;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;FDP;4;1;193360;8,314167;161479;6,865983;19,743124;1,448184;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;FDP;4;2;272451;11,672376;245235;10,380291;11,097926;1,292085;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;GRÜNE;5;1;247246;10,631178;140906;5,991233;75,468752;4,639945;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;GRÜNE;5;2;293135;12,558522;179233;7,586563;63,549681;4,97196;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;DIE LINKE;6;1;84143;3,618013;133323;5,668808;-36,887859;-2,050796;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;DIE LINKE;6;2;76123;3,26127;160912;6,811073;-52,692776;-3,549803;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;FREIE WÄHLER;7;1;116525;5,010386;54294;2,308546;114,618558;2,70184;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;FREIE WÄHLER;7;2;84396;3,615703;32263;1,365626;161,587577;2,250077;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Die PARTEI;8;1;21564;0,927217;10970;0,466437;96,57247;0,46078;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Die PARTEI;8;2;20844;0,893001;23957;1,01405;-12,994114;-0,121049;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;PIRATEN;9;1;1118;0,048072;3830;0,162849;-70,809399;-0,114777;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;PIRATEN;9;2;9530;0,408285;10792;0,456803;-11,693847;-0,048518;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;ÖDP;10;1;8062;0,346653;7107;0,302185;13,437456;0,044468;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;ÖDP;10;2;5661;0,242529;7330;0,310264;-22,769441;-0,067735;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;HEIMAT (2021: NPD);11;1;;;1495;0,063566;;-0,063566;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;HEIMAT (2021: NPD);11;2;2779;0,119058;7025;0,297354;-60,441281;-0,178296;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;V-Partei³;12;1;;;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;V-Partei³;12;2;2202;0,094338;6203;0,26256;-64,501048;-0,168222;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;MLPD;13;1;157;0,006751;581;0,024704;-72,977625;-0,017953;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;MLPD;13;2;469;0,020093;842;0,03564;-44,299287;-0,015547;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;dieBasis;14;1;31791;1,366962;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;dieBasis;14;2;28719;1,230383;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;DiB;15;1;;;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;DiB;15;2;1796;0,076944;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Wir Bürger (2021: LKR);16;1;573;0,024638;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Wir Bürger (2021: LKR);16;2;1044;0,044727;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Die Humanisten;17;1;486;0,020897;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Die Humanisten;17;2;2284;0,097851;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Tierschutzpartei;18;1;9487;0,407926;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Tierschutzpartei;18;2;35759;1,531991;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Team Todenhöfer;19;2;8578;0,3675;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Volt;20;1;10420;0,448043;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;Volt;20;2;11110;0,475976;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;DKP;21;1;294;0,012642;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;DKP;21;2;;;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;UNABHÄNGIGE;22;1;1140;0,049018;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Partei;UNABHÄNGIGE;22;2;;;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;23;1;9505;0,4087;;;;;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;System-Gruppe;Übrige;1000;1;;;5406;0,22986;;-0,22986;
+BT;26.09.2021;Land;07;Rheinland-Pfalz;BUND;99;System-Gruppe;Übrige;1000;2;;;4505;0,190687;;-0,190687;
+BT;26.09.2021;Land;09;Bayern;BUND;99;System-Gruppe;Wahlberechtigte;-4;;9517664;;9522371;;-0,049431;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;System-Gruppe;Wählende;-3;;7608980;79,945877;7441006;78,142366;2,25741;1,803511;
+BT;26.09.2021;Land;09;Bayern;BUND;99;System-Gruppe;Ungültige;-2;1;55864;0,734185;69317;0,931554;-19,407937;-0,197369;
+BT;26.09.2021;Land;09;Bayern;BUND;99;System-Gruppe;Ungültige;-2;2;37667;0,495033;47796;0,642333;-21,19215;-0,147299;
+BT;26.09.2021;Land;09;Bayern;BUND;99;System-Gruppe;Gültige;-1;1;7553116;99,265815;7371689;99,068446;2,461132;0,197369;
+BT;26.09.2021;Land;09;Bayern;BUND;99;System-Gruppe;Gültige;-1;2;7571313;99,504967;7393210;99,357667;2,409008;0,147299;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;CSU;1;1;2788048;36,912554;3255487;44,162023;-14,358497;-7,249469;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;CSU;1;2;2402827;31,735935;2869688;38,815183;-16,268702;-7,079248;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;SPD;2;1;1316303;17,427284;1336404;18,128871;-1,504111;-0,701587;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;SPD;2;2;1361242;17,978942;1130931;15,296887;20,364726;2,682055;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;AfD;3;1;634098;8,395184;773542;10,493416;-18,026688;-2,098232;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;AfD;3;2;679915;8,980147;916300;12,393805;-25,797774;-3,413658;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;FDP;4;1;579804;7,676355;477884;6,482693;21,327351;1,193662;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;FDP;4;2;798591;10,547589;751248;10,161324;6,301914;0,386266;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;GRÜNE;5;1;1023735;13,55381;661356;8,971567;54,793334;4,582243;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;GRÜNE;5;2;1067830;14,10363;722116;9,767286;47,875134;4,336344;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;DIE LINKE;6;1;187530;2,482816;384368;5,21411;-51,210819;-2,731294;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;DIE LINKE;6;2;210838;2,784695;450803;6,097527;-53,230569;-3,312832;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;FREIE WÄHLER;7;1;587357;7,776353;250119;3,392967;134,83102;4,383386;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;FREIE WÄHLER;7;2;566880;7,487209;199198;2,694337;184,58117;4,792872;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;ÖDP;8;1;96378;1,276003;119103;1,615681;-19,080124;-0,339678;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;ÖDP;8;2;51124;0,675233;66801;0,903545;-23,468212;-0,228312;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Tierschutzpartei;9;1;20429;0,270471;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Tierschutzpartei;9;2;80911;1,068652;66218;0,89566;22,188831;0,172992;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;BP;10;1;36748;0,486528;62622;0,849493;-41,317748;-0,362966;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;BP;10;2;32790;0,433082;58037;0,785004;-43,501559;-0,351922;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Die PARTEI;11;1;60435;0,800133;13205;0,179131;357,66755;0,621002;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Die PARTEI;11;2;53876;0,711581;51607;0,698032;4,39669;0,013548;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;PIRATEN;12;1;9150;0,121142;10421;0,141365;-12,196526;-0,020223;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;PIRATEN;12;2;25865;0,341618;26866;0,363387;-3,725899;-0,021769;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;HEIMAT (2021: NPD);13;1;447;0,005918;583;0,007909;-23,327616;-0,001991;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;HEIMAT (2021: NPD);13;2;5743;0,075852;20611;0,278783;-72,136238;-0,202931;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;V-Partei³;14;1;6678;0,088414;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;V-Partei³;14;2;8331;0,110034;13391;0,181126;-37,786573;-0,071092;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);15;1;;;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);15;2;8524;0,112583;9529;0,128889;-10,546752;-0,016306;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;MLPD;16;1;1258;0,016655;2309;0,031323;-45,51754;-0,014667;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;MLPD;16;2;1251;0,016523;2213;0,029933;-43,470402;-0,01341;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;DKP;17;1;;;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;DKP;17;2;1288;0,017012;1213;0,016407;6,183017;0,000605;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;dieBasis;18;1;156556;2,072734;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;dieBasis;18;2;131988;1,743264;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Bündnis C;19;1;466;0,00617;358;0,004856;30,167598;0,001313;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Bündnis C;19;2;5574;0,07362;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;III. Weg;20;1;;;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;III. Weg;20;2;3544;0,046808;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;du.;21;1;793;0,010499;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;du.;21;2;4200;0,055473;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Wir Bürger (2021: LKR);22;1;1861;0,024639;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Wir Bürger (2021: LKR);22;2;1806;0,023853;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Die Humanisten;23;1;1434;0,018986;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Die Humanisten;23;2;6689;0,088347;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Team Todenhöfer;24;1;3096;0,04099;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Team Todenhöfer;24;2;24629;0,325294;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;UNABHÄNGIGE;25;1;1952;0,025844;2458;0,033344;-20,585842;-0,0075;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;UNABHÄNGIGE;25;2;13623;0,179929;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Volt;26;1;14028;0,185725;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;Volt;26;2;21434;0,283095;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;BüSo;27;1;416;0,005508;2130;0,028894;-80,469484;-0,023387;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;BüSo;27;2;;;1284;0,017367;;-0,017367;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;28;1;24116;0,319285;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;DiB;29;1;;;;;;;
+BT;26.09.2021;Land;09;Bayern;BUND;99;Partei;DiB;29;2;;;12073;0,163298;;-0,163298;
+BT;26.09.2021;Land;09;Bayern;BUND;99;System-Gruppe;Übrige;1000;1;;;19340;0,262355;;-0,262355;
+BT;26.09.2021;Land;09;Bayern;BUND;99;System-Gruppe;Übrige;1000;2;;;23083;0,312219;;-0,312219;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;System-Gruppe;Wahlberechtigte;-4;;7711531;;7732597;;-0,272431;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;System-Gruppe;Wählende;-3;;5997317;77,77077;6053943;78,2912;-0,935357;-0,520431;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;System-Gruppe;Ungültige;-2;1;54574;0,909974;70712;1,168032;-22,822152;-0,258059;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;System-Gruppe;Ungültige;-2;2;47657;0,794639;60975;1,007195;-21,841738;-0,212556;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;System-Gruppe;Gültige;-1;1;5942743;99,090026;5983231;98,831968;-0,676691;0,258059;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;System-Gruppe;Gültige;-1;2;5949660;99,205361;5992968;98,992805;-0,722647;0,212556;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;CDU;1;1;1767316;29,739062;2350054;39,27734;-24,796792;-9,538279;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;CDU;1;2;1477612;24,835234;2061687;34,401769;-28,329955;-9,566535;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;SPD;2;1;1247455;20,991232;1166668;19,498963;6,924592;1,492269;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;SPD;2;2;1287934;21,647187;982370;16,392045;31,104777;5,255142;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;GRÜNE;3;1;1058334;17,808847;801880;13,402123;31,981593;4,406723;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;GRÜNE;3;2;1022226;17,181251;807205;13,469203;26,637719;3,712048;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;FDP;4;1;711697;11,975901;517512;8,649374;37,522801;3,326527;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;FDP;4;2;908039;15,262032;762008;12,715035;19,163972;2,546996;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;AfD;5;1;561058;9,441061;690128;11,53437;-18,702328;-2,093309;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;AfD;5;2;571336;9,602834;730499;12,189269;-21,788257;-2,586435;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;DIE LINKE;6;1;175691;2,956396;325019;5,432165;-45,944391;-2,47577;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;DIE LINKE;6;2;196874;3,308996;380727;6,352896;-48,289982;-3,0439;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Tierschutzpartei;7;1;21822;0,367204;20756;0,346903;5,135864;0,020301;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Tierschutzpartei;7;2;74702;1,255568;51355;0,856921;45,46198;0,398647;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Die PARTEI;8;1;73115;1,230324;26508;0,443038;175,822393;0,787286;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Die PARTEI;8;2;53597;0,900841;43883;0,732242;22,136135;0,1686;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;FREIE WÄHLER;9;1;143422;2,413397;33732;0,563776;325,180837;1,849622;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;FREIE WÄHLER;9;2;103611;1,741461;42133;0,703041;145,914129;1,03842;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;PIRATEN;10;1;3438;0,057852;11340;0,18953;-69,68254;-0,131678;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;PIRATEN;10;2;21530;0,361869;27205;0,453949;-20,860136;-0,092079;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;ÖDP;11;1;17041;0,286753;18341;0,30654;-7,087945;-0,019787;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;ÖDP;11;2;17637;0,296437;21813;0,363977;-19,144547;-0,067539;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;HEIMAT (2021: NPD);12;1;;;2056;0,034363;;-0,034363;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;HEIMAT (2021: NPD);12;2;6036;0,101451;15745;0,262725;-61,66402;-0,161273;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;DiB;13;1;2609;0,043902;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;DiB;13;2;5388;0,09056;9241;0,154197;-41,694622;-0,063638;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;MLPD;14;1;3541;0,059585;7045;0,117746;-49,737402;-0,05816;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;MLPD;14;2;2248;0,037784;4276;0,07135;-47,427502;-0,033567;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;DKP;15;1;;;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;DKP;15;2;1107;0,018606;1006;0,016786;10,039761;0,00182;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;dieBasis;16;1;127340;2,142782;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;dieBasis;16;2;114919;1,931522;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Bündnis C;17;1;452;0,007606;406;0,006786;11,330049;0,00082;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Bündnis C;17;2;12625;0,212197;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;BÜRGERBEWEGUNG;18;1;1556;0,026183;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;BÜRGERBEWEGUNG;18;2;7491;0,125906;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;BÜNDNIS21;19;1;;;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;BÜNDNIS21;19;2;1936;0,03254;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Wir Bürger (2021: LKR);20;1;508;0,008548;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Wir Bürger (2021: LKR);20;2;1578;0,026523;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Die Humanisten;21;1;4702;0,079122;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Die Humanisten;21;2;6775;0,113872;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);22;1;;;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Verjüngungsforschung (2021: Gesundheitsforschung);22;2;7059;0,118645;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Team Todenhöfer;23;1;;;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Team Todenhöfer;23;2;26780;0,45011;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Volt;24;1;11146;0,187556;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Volt;24;2;20620;0,346574;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;BüSo;25;1;62;0,001043;199;0,003326;-68,844221;-0,002283;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;BüSo;25;2;;;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;KlimalisteBW;26;1;3967;0,066754;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;KlimalisteBW;26;2;;;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;MENSCHLICHE WELT;27;1;351;0,005906;652;0,010897;-46,165644;-0,004991;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;MENSCHLICHE WELT;27;2;;;7612;0,127016;;-0,127016;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;V-Partei³;28;1;550;0,009255;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;V-Partei³;28;2;;;7601;0,126832;;-0,126832;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;29;1;5570;0,093728;;;;;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Tierschutzallianz;30;1;;;2012;0,033627;;-0,033627;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;Partei;Tierschutzallianz;30;2;;;13506;0,225364;;-0,225364;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;System-Gruppe;Übrige;1000;1;;;8923;0,149133;;-0,149133;
+BT;26.09.2021;Land;08;Baden-Württemberg;BUND;99;System-Gruppe;Übrige;1000;2;;;23096;0,385385;;-0,385385;
+BT;26.09.2021;Land;10;Saarland;BUND;99;System-Gruppe;Wahlberechtigte;-4;;755223;;777264;;-2,835716;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;System-Gruppe;Wählende;-3;;583963;77,323254;595411;76,603445;-1,922705;0,719809;
+BT;26.09.2021;Land;10;Saarland;BUND;99;System-Gruppe;Ungültige;-2;1;10850;1,857994;10008;1,680856;8,413269;0,177139;
+BT;26.09.2021;Land;10;Saarland;BUND;99;System-Gruppe;Ungültige;-2;2;10295;1,762954;10153;1,705209;1,398601;0,057745;
+BT;26.09.2021;Land;10;Saarland;BUND;99;System-Gruppe;Gültige;-1;1;573113;98,142006;585403;98,319144;-2,099408;-0,177139;
+BT;26.09.2021;Land;10;Saarland;BUND;99;System-Gruppe;Gültige;-1;2;573668;98,237046;585258;98,294791;-1,980323;-0,057745;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;CDU;1;1;159323;27,799579;211855;36,189599;-24,796205;-8,390021;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;CDU;1;2;135134;23,556134;189573;32,391356;-28,716642;-8,835222;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;SPD;2;1;208329;36,350423;184511;31,518629;12,908715;4,831794;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;SPD;2;2;213777;37,264934;158895;27,149565;34,53979;10,115369;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;DIE LINKE;3;1;30211;5,271386;65712;11,225088;-54,02514;-5,953701;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;DIE LINKE;3;2;41130;7,169652;75448;12,891409;-45,485632;-5,721756;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;AfD;4;1;56236;9,812376;54587;9,324687;3,020866;0,487688;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;AfD;4;2;57629;10,045706;58920;10,067355;-2,191107;-0,021649;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;FDP;5;1;46793;8,164707;27627;4,719313;69,374163;3,445394;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;FDP;5;2;65945;11,495325;44477;7,599554;48,267644;3,89577;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;Die PARTEI;6;1;13840;2,414882;3950;0,674749;250,379747;1,740133;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;Die PARTEI;6;2;9978;1,739334;7475;1,277214;33,48495;0,462119;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;FREIE WÄHLER;7;1;14936;2,606118;6959;1,188754;114,628539;1,417364;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;FREIE WÄHLER;7;2;11746;2,047526;4825;0,824423;143,440415;1,223103;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;HEIMAT (2021: NPD);8;1;;;947;0,161769;;-0,161769;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;HEIMAT (2021: NPD);8;2;1375;0,239686;3106;0,530706;-55,730844;-0,29102;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;PIRATEN;9;1;;;2325;0,397162;;-0,397162;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;PIRATEN;9;2;3419;0,595989;2937;0,50183;16,411304;0,094159;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;MLPD;10;1;201;0,035072;572;0,09771;-64,86014;-0,062639;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;MLPD;10;2;357;0,062231;427;0,072959;-16,393443;-0,010728;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;dieBasis;11;1;8982;1,56723;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;dieBasis;11;2;8116;1,414756;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;ÖDP;12;1;2872;0,501123;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;ÖDP;12;2;2531;0,441196;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;Tierschutzpartei;13;1;;;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;Tierschutzpartei;13;2;16231;2,829337;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;Team Todenhöfer;14;1;;;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;Team Todenhöfer;14;2;2281;0,397617;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;Volt;15;1;;;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;Volt;15;2;4019;0,700579;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;GRÜNE;16;1;31091;5,424934;26116;4,4612;19,049625;0,963733;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;GRÜNE;16;2;;;35117;6,00026;;-6,00026;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Einzelbewerber/Wählergruppe;Einzelbewerber/Wählergruppe;17;1;299;0,052171;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;V-Partei³;18;1;;;;;;;
+BT;26.09.2021;Land;10;Saarland;BUND;99;Partei;V-Partei³;18;2;;;1614;0,275776;;-0,275776;
+BT;26.09.2021;Land;10;Saarland;BUND;99;System-Gruppe;Übrige;1000;1;;;242;0,041339;;-0,041339;
+BT;26.09.2021;Land;10;Saarland;BUND;99;System-Gruppe;Übrige;1000;2;;;2444;0,417594;;-0,417594;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;System-Gruppe;Wahlberechtigte;-4;;231536;;228471;;1,341527;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;System-Gruppe;Wählende;-3;;180112;77,790063;171914;75,245436;4,768663;2,544627;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;System-Gruppe;Ungültige;-2;1;1537;0,853358;1596;0,928371;-3,696742;-0,075013;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;System-Gruppe;Ungültige;-2;2;1487;0,825597;1449;0,842863;2,622498;-0,017266;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;System-Gruppe;Gültige;-1;1;178575;99,146642;170318;99,071629;4,84799;0,075013;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;System-Gruppe;Gültige;-1;2;178625;99,174403;170465;99,157137;4,786906;0,017266;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;CDU;1;1;41721;23,363293;68120;39,995773;-38,75367;-16,63248;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;CDU;1;2;36421;20,389643;58320;34,212302;-37,549726;-13,822659;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;SPD;2;1;38927;21,798684;47711;28,012894;-18,410849;-6,21421;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;SPD;2;2;45508;25,476837;40388;23,69284;12,677033;1,783997;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;FDP;3;1;12299;6,887302;11147;6,544816;10,334619;0,342486;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;FDP;3;2;19189;10,742617;18955;11,119585;1,234503;-0,376967;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;GRÜNE;4;1;50231;28,128797;17911;10,516211;180,44777;17,612587;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;GRÜNE;4;2;33300;18,642407;22304;13,084211;49,300574;5,558196;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;AfD;5;1;9768;5,469971;10583;6,213671;-7,70103;-0,7437;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;AfD;5;2;10317;5,775787;11653;6,836007;-11,464859;-1,06022;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;DIE LINKE;6;1;6544;3,664567;12144;7,130192;-46,113307;-3,465625;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;DIE LINKE;6;2;7475;4,184745;14002;8,214003;-46,614769;-4,029258;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Die PARTEI;7;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Die PARTEI;7;2;1844;1,03233;2100;1,231924;-12,190476;-0,199594;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;FREIE WÄHLER;8;1;2324;1,301414;1947;1,143156;19,363123;0,158258;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;FREIE WÄHLER;8;2;1715;0,960112;1195;0,701024;43,514644;0,259088;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;HEIMAT (2021: NPD);9;2;138;0,077257;349;0,204734;-60,458453;-0,127477;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;ÖDP;10;2;132;0,073898;297;0,174229;-55,555556;-0,100331;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;MLPD;11;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;MLPD;11;2;12;0,006718;59;0,034611;-79,661017;-0,027893;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;dieBasis;12;1;3357;1,879882;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;dieBasis;12;2;2866;1,604479;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;DKP;13;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;DKP;13;2;40;0,022393;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;du.;14;1;227;0,127117;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;du.;14;2;118;0,06606;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;157;0,087918;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;73;0,040868;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Die Humanisten;16;2;157;0,087894;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Tierschutzpartei;17;2;1990;1,114066;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;SSW;18;1;13020;7,291054;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;SSW;18;2;16415;9,189643;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Team Todenhöfer;19;2;318;0,178027;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;Volt;20;2;403;0,225612;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;Partei;V-Partei³;21;2;194;0,108607;;;;;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;System-Gruppe;Übrige;1000;1;;;755;0,443288;;-0,443288;
+BT;26.09.2021;Wahlkreis;001;Flensburg – Schleswig;LAND;01;System-Gruppe;Übrige;1000;2;;;843;0,49453;;-0,49453;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;System-Gruppe;Wahlberechtigte;-4;;188267;;186568;;0,91066;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;System-Gruppe;Wählende;-3;;145387;77,223836;139194;74,60765;4,449186;2,616187;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;System-Gruppe;Ungültige;-2;1;1337;0,919615;1297;0,931793;3,08404;-0,012178;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;System-Gruppe;Ungültige;-2;2;1242;0,854272;1123;0,806788;10,596616;0,047484;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;System-Gruppe;Gültige;-1;1;144050;99,080385;137897;99,068207;4,462026;0,012178;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;System-Gruppe;Gültige;-1;2;144145;99,145728;138071;99,193212;4,399186;-0,047484;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;CDU;1;1;43745;30,367928;62256;45,14674;-29,73368;-14,778812;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;CDU;1;2;35511;24,63561;52928;38,333901;-32,906968;-13,698291;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;SPD;2;1;40026;27,786185;34685;25,152831;15,398587;2,633354;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;SPD;2;2;37926;26,311006;31120;22,539128;21,87018;3,771878;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;FDP;3;1;13958;9,689691;11105;8,053112;25,69113;1,636579;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;FDP;3;2;18350;12,730237;18050;13,072984;1,66205;-0,342747;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;GRÜNE;4;1;20611;14,308226;13026;9,446181;58,229694;4,862045;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;GRÜNE;4;2;22588;15,670332;15144;10,96827;49,154781;4,702062;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;AfD;5;1;8274;5,743839;8117;5,886277;1,934212;-0,142438;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;AfD;5;2;8798;6,103576;9030;6,540113;-2,569214;-0,436537;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;DIE LINKE;6;1;4060;2,818466;7102;5,150221;-42,833005;-2,331755;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;DIE LINKE;6;2;4437;3,07815;8589;6,220713;-48,340901;-3,142562;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Die PARTEI;7;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Die PARTEI;7;2;1322;0,917132;1376;0,996589;-3,924419;-0,079457;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;FREIE WÄHLER;8;1;1510;1,048247;1606;1,164637;-5,977584;-0,11639;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;FREIE WÄHLER;8;2;1081;0,749939;867;0,627938;24,682814;0,122001;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;HEIMAT (2021: NPD);9;2;146;0,101287;301;0,218004;-51,495017;-0,116717;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;ÖDP;10;2;121;0,083943;173;0,125298;-30,057803;-0,041355;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;MLPD;11;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;MLPD;11;2;26;0,018037;63;0,045629;-58,730159;-0,027591;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;dieBasis;12;1;2254;1,564734;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;dieBasis;12;2;1836;1,273717;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;DKP;13;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;DKP;13;2;33;0,022894;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;du.;14;2;59;0,040931;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;202;0,140229;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;60;0,041625;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Die Humanisten;16;2;130;0,090187;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Tierschutzpartei;17;2;1604;1,112768;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;SSW;18;1;9410;6,532454;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;SSW;18;2;9516;6,601686;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Team Todenhöfer;19;2;239;0,165805;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;Volt;20;2;237;0,164418;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;Partei;V-Partei³;21;2;125;0,086718;;;;;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;002;Nordfriesland – Dithmarschen Nord;LAND;01;System-Gruppe;Übrige;1000;2;;;430;0,311434;;-0,311434;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;System-Gruppe;Wahlberechtigte;-4;;176899;;176636;;0,148894;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;System-Gruppe;Wählende;-3;;136299;77,049051;132017;74,739577;3,243522;2,309473;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;System-Gruppe;Ungültige;-2;1;1319;0,967725;1134;0,85898;16,313933;0,108745;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;System-Gruppe;Ungültige;-2;2;1190;0,873081;1139;0,862768;4,477612;0,010313;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;System-Gruppe;Gültige;-1;1;134980;99,032275;130883;99,14102;3,130277;-0,108745;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;System-Gruppe;Gültige;-1;2;135109;99,126919;130878;99,137232;3,232782;-0,010313;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;CDU;1;1;39431;29,212476;54812;41,878624;-28,061373;-12,666148;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;CDU;1;2;32842;24,307781;47366;36,190956;-30,663345;-11,883175;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;SPD;2;1;39379;29,173952;34219;26,144725;15,079342;3,029227;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;SPD;2;2;37468;27,731683;29756;22,735678;25,917462;4,996006;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;FDP;3;1;19315;14,309527;14440;11,032754;33,760388;3,276773;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;FDP;3;2;18492;13,686727;17298;13,216889;6,902532;0,469838;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;GRÜNE;4;1;16686;12,361831;8791;6,716686;89,807758;5,645145;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;GRÜNE;4;2;19237;14,238134;12960;9,902352;48,433642;4,335782;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;AfD;5;1;10429;7,72633;10006;7,644996;4,227464;0,081334;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;AfD;5;2;11303;8,365838;11180;8,542307;1,100179;-0,176469;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;DIE LINKE;6;1;4339;3,21455;7176;5,482759;-39,53456;-2,268209;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;DIE LINKE;6;2;4524;3,348408;8732;6,671862;-48,190563;-3,323455;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Die PARTEI;7;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Die PARTEI;7;2;1346;0,996233;1445;1,104082;-6,851211;-0,107849;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;FREIE WÄHLER;8;1;2566;1,901022;1278;0,976445;100,782473;0,924578;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;FREIE WÄHLER;8;2;1713;1,267865;1002;0,765598;70,958084;0,502267;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;HEIMAT (2021: NPD);9;2;190;0,140627;471;0,359877;-59,660297;-0,21925;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;ÖDP;10;2;105;0,077715;191;0,145937;-45,026178;-0,068222;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;MLPD;11;1;;;161;0,123011;;-0,123011;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;MLPD;11;2;25;0,018504;62;0,047372;-59,677419;-0,028869;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;dieBasis;12;1;2040;1,511335;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;dieBasis;12;2;1712;1,267125;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;DKP;13;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;DKP;13;2;29;0,021464;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;du.;14;2;77;0,056991;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;214;0,158542;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;84;0,062172;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Die Humanisten;16;2;118;0,087337;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Tierschutzpartei;17;2;1719;1,272306;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;SSW;18;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;SSW;18;2;3366;2,491322;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Team Todenhöfer;19;2;283;0,209461;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;Volt;20;2;226;0,167272;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;V-Partei³;21;1;581;0,430434;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;Partei;V-Partei³;21;2;250;0,185036;;;;;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;003;Steinburg – Dithmarschen Süd;LAND;01;System-Gruppe;Übrige;1000;2;;;415;0,317089;;-0,317089;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;System-Gruppe;Wahlberechtigte;-4;;202226;;200831;;0,694614;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;System-Gruppe;Wählende;-3;;162060;80,138063;157354;78,35145;2,990709;1,786614;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;System-Gruppe;Ungültige;-2;1;1410;0,870048;1252;0,795658;12,619808;0,07439;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;System-Gruppe;Ungültige;-2;2;1105;0,681846;1087;0,690799;1,655934;-0,008953;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;System-Gruppe;Gültige;-1;1;160650;99,129952;156102;99,204342;2,91348;-0,07439;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;System-Gruppe;Gültige;-1;2;160955;99,318154;156267;99,309201;2,999994;0,008953;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;CDU;1;1;47688;29,684407;66625;42,680427;-28,423265;-12,99602;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;CDU;1;2;38517;23,930291;56585;36,21046;-31,930724;-12,280169;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;SPD;2;1;49474;30,796141;45070;28,872148;9,771467;1,923993;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;SPD;2;2;43148;26,807493;35766;22,88775;20,639714;3,919743;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;FDP;3;1;12903;8,031746;10077;6,455395;28,044061;1,576351;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;FDP;3;2;19322;12,004598;19071;12,204112;1,316134;-0,199515;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;GRÜNE;4;1;23832;14,834734;13978;8,954402;70,496494;5,880332;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;GRÜNE;4;2;28828;17,910596;19337;12,374334;49,082071;5,536262;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;AfD;5;1;10200;6,349206;10656;6,826306;-4,279279;-0,4771;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;AfD;5;2;10564;6,563325;11578;7,409114;-8,757989;-0,845789;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;DIE LINKE;6;1;4416;2,748833;8074;5,172259;-45,30592;-2,423426;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;DIE LINKE;6;2;5163;3,207729;9962;6,374986;-48,173058;-3,167258;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Die PARTEI;7;1;2150;1,338313;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Die PARTEI;7;2;1618;1,00525;1754;1,122438;-7,753706;-0,117188;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;FREIE WÄHLER;8;1;1651;1,0277;1622;1,039064;1,787916;-0,011364;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;FREIE WÄHLER;8;2;1174;0,729396;1031;0,659768;13,870029;0,069628;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;HEIMAT (2021: NPD);9;2;158;0,098164;307;0,196459;-48,534202;-0,098295;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;ÖDP;10;2;122;0,075798;237;0,151663;-48,523207;-0,075866;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;MLPD;11;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;MLPD;11;2;33;0,020503;55;0,035196;-40;-0,014694;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;dieBasis;12;1;2502;1,557423;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;dieBasis;12;2;2375;1,475568;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;DKP;13;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;DKP;13;2;23;0,01429;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;du.;14;2;69;0,042869;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;49;0,030443;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Die Humanisten;16;2;136;0,084496;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Tierschutzpartei;17;2;1728;1,073592;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;SSW;18;1;5834;3,631497;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;SSW;18;2;7304;4,537914;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Team Todenhöfer;19;2;244;0,151595;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;Volt;20;2;253;0,157187;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;Partei;V-Partei³;21;2;127;0,078904;;;;;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;004;Rendsburg-Eckernförde;LAND;01;System-Gruppe;Übrige;1000;2;;;584;0,373719;;-0,373719;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;System-Gruppe;Wahlberechtigte;-4;;202482;;204650;;-1,05937;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;System-Gruppe;Wählende;-3;;155986;77,036971;153273;74,895187;1,770044;2,141784;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;System-Gruppe;Ungültige;-2;1;1170;0,750067;1594;1,039974;-26,599749;-0,289907;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;System-Gruppe;Ungültige;-2;2;918;0,588514;1204;0,785526;-23,754153;-0,197012;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;System-Gruppe;Gültige;-1;1;154816;99,249933;151679;98,960026;2,068183;0,289907;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;System-Gruppe;Gültige;-1;2;155068;99,411486;152069;99,214474;1,972131;0,197012;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;CDU;1;1;28416;18,354692;46560;30,696405;-38,969072;-12,341713;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;CDU;1;2;23920;15,425491;40736;26,78784;-41,28044;-11,362349;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;SPD;2;1;45709;29,524726;46991;30,980558;-2,728182;-1,455831;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;SPD;2;2;40338;26,013104;36208;23,810244;11,406319;2,20286;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;FDP;3;1;11445;7,392647;11363;7,491479;0,72164;-0,098832;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;FDP;3;2;16110;10,388991;17804;11,707843;-9,514716;-1,318853;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;GRÜNE;4;1;43532;28,118541;21743;14,334878;100,211562;13,783662;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;GRÜNE;4;2;44089;28,432043;26143;17,191538;68,645527;11,240505;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;AfD;5;1;7147;4,616448;9283;6,120162;-23,009803;-1,503714;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;AfD;5;2;7654;4,935899;10504;6,907391;-27,132521;-1,971492;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;DIE LINKE;6;1;7275;4,699127;11114;7,327316;-34,542019;-2,62819;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;DIE LINKE;6;2;9430;6,081203;15546;10,222991;-39,34131;-4,141788;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Die PARTEI;7;1;2944;1,901612;4017;2,648356;-26,711476;-0,746744;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Die PARTEI;7;2;2185;1,409059;3214;2,113514;-32,016179;-0,704455;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;FREIE WÄHLER;8;1;1144;0,738942;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;FREIE WÄHLER;8;2;954;0,615214;540;0,355102;76,666667;0,260112;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;HEIMAT (2021: NPD);9;2;122;0,078675;250;0,164399;-51,2;-0,085724;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;ÖDP;10;2;116;0,074806;345;0,226871;-66,376812;-0,152065;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;MLPD;11;1;76;0,049091;266;0,17537;-71,428571;-0,12628;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;MLPD;11;2;39;0,02515;147;0,096667;-73,469388;-0,071516;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;dieBasis;12;1;2009;1,297669;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;dieBasis;12;2;1924;1,240746;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;DKP;13;1;110;0,071052;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;DKP;13;2;88;0,056749;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;du.;14;1;202;0,130477;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;du.;14;2;114;0,073516;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;;;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;50;0,032244;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Die Humanisten;16;2;299;0,192819;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Tierschutzpartei;17;2;1676;1,080816;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;SSW;18;1;4141;2,674788;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;SSW;18;2;4486;2,892924;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Team Todenhöfer;19;2;747;0,481724;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Volt;20;1;666;0,430188;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;Volt;20;2;556;0,358552;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;Partei;V-Partei³;21;2;171;0,110274;;;;;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;System-Gruppe;Übrige;1000;1;;;342;0,225476;;-0,225476;
+BT;26.09.2021;Wahlkreis;005;Kiel;LAND;01;System-Gruppe;Übrige;1000;2;;;632;0,415601;;-0,415601;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;System-Gruppe;Wahlberechtigte;-4;;174908;;174937;;-0,016577;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;System-Gruppe;Wählende;-3;;133721;76,452192;131713;75,291676;1,524527;1,160516;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;System-Gruppe;Ungültige;-2;1;1759;1,315425;1224;0,929293;43,70915;0,386132;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;System-Gruppe;Ungültige;-2;2;1194;0,892904;1199;0,910313;-0,417014;-0,017409;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;System-Gruppe;Gültige;-1;1;131962;98,684575;130489;99,070707;1,128831;-0,386132;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;System-Gruppe;Gültige;-1;2;132527;99,107096;130514;99,089687;1,542363;0,017409;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;CDU;1;1;36870;27,939861;53109;40,699982;-30,576738;-12,760121;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;CDU;1;2;30290;22,85572;43778;33,542762;-30,809996;-10,687042;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;SPD;2;1;41497;31,446174;37728;28,912782;9,989928;2,533392;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;SPD;2;2;38670;29,17896;31013;23,762202;24,689646;5,416758;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;FDP;3;1;12420;9,4118;9379;7,187579;32,423499;2,224221;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;FDP;3;2;15901;11,99831;16481;12,627764;-3,519204;-0,629454;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;GRÜNE;4;1;20740;15,716646;11736;8,993862;76,7212;6,722784;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;GRÜNE;4;2;23051;17,393437;16350;12,527392;40,984709;4,866045;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;AfD;5;1;9404;7,126294;10223;7,834377;-8,011347;-0,708083;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;AfD;5;2;9741;7,3502;11161;8,551573;-12,722874;-1,201373;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;DIE LINKE;6;1;3718;2,817478;7009;5,371334;-46,953916;-2,553856;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;DIE LINKE;6;2;4232;3,193312;8503;6,51501;-50,229331;-3,321698;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Die PARTEI;7;1;2196;1,664115;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Die PARTEI;7;2;1300;0,980932;1342;1,028242;-3,129657;-0,04731;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;FREIE WÄHLER;8;1;2386;1,808096;1305;1,000084;82,835249;0,808012;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;FREIE WÄHLER;8;2;1275;0,962068;749;0,573885;70,226969;0,388183;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;HEIMAT (2021: NPD);9;2;242;0,182604;479;0,36701;-49,478079;-0,184406;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;ÖDP;10;2;94;0,070929;186;0,142513;-49,462366;-0,071585;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;MLPD;11;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;MLPD;11;2;23;0,017355;61;0,046738;-62,295082;-0,029383;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;dieBasis;12;1;2508;1,900547;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;dieBasis;12;2;2007;1,514408;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;DKP;13;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;DKP;13;2;34;0,025655;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;du.;14;2;70;0,052819;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;223;0,168988;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;94;0,070929;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Die Humanisten;16;2;111;0,083757;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Tierschutzpartei;17;2;1446;1,091098;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;SSW;18;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;SSW;18;2;3203;2,416866;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Team Todenhöfer;19;2;415;0,313144;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;Volt;20;2;230;0,17355;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;Partei;V-Partei³;21;2;98;0,073947;;;;;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;006;Plön – Neumünster;LAND;01;System-Gruppe;Übrige;1000;2;;;411;0,314909;;-0,314909;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;System-Gruppe;Wahlberechtigte;-4;;238388;;238533;;-0,060788;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;System-Gruppe;Wählende;-3;;191512;80,336259;187715;78,69561;2,022747;1,640648;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;System-Gruppe;Ungültige;-2;1;1443;0,753478;1620;0,86301;-10,925926;-0,109533;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;System-Gruppe;Ungültige;-2;2;1242;0,648523;1343;0,715446;-7,520477;-0,066923;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;System-Gruppe;Gültige;-1;1;190069;99,246522;186095;99,13699;2,135468;0,109533;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;System-Gruppe;Gültige;-1;2;190270;99,351477;186372;99,284554;2,091516;0,066923;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;CDU;1;1;49710;26,15366;73816;39,665762;-32,656877;-13,512102;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;CDU;1;2;42057;22,103852;63863;34,266413;-34,144967;-12,162561;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;SPD;2;1;59298;31,198144;56460;30,339343;5,026567;0,858801;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;SPD;2;2;55693;29,27051;42729;22,926727;30,34005;6,343783;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;FDP;3;1;20737;10,910248;14441;7,760015;43,598089;3,150233;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;FDP;3;2;25663;13,487675;24735;13,271843;3,751769;0,215832;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;GRÜNE;4;1;32109;16,893339;15379;8,264059;108,784706;8,62928;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;GRÜNE;4;2;34291;18,022284;21336;11,448072;60,718973;6,574213;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;AfD;5;1;12141;6,38768;14729;7,914775;-17,570779;-1,527094;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;AfD;5;2;13080;6,874442;15977;8,57264;-18,132315;-1,698198;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;DIE LINKE;6;1;5659;2,97734;11270;6,056047;-49,787045;-3,078707;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;DIE LINKE;6;2;6363;3,344195;13111;7,034855;-51,468233;-3,69066;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Die PARTEI;7;1;2352;1,237445;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Die PARTEI;7;2;1805;0,948652;2200;1,180435;-17,954545;-0,231783;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;FREIE WÄHLER;8;1;2380;1,252177;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;FREIE WÄHLER;8;2;1731;0,90976;954;0,511879;81,446541;0,39788;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;HEIMAT (2021: NPD);9;2;188;0,098807;446;0,239306;-57,847534;-0,140499;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;ÖDP;10;2;202;0,106165;428;0,229648;-52,803738;-0,123483;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;MLPD;11;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;MLPD;11;2;21;0,011037;52;0,027901;-59,615385;-0,016864;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;dieBasis;12;1;2895;1,523131;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;dieBasis;12;2;2389;1,255584;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;DKP;13;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;DKP;13;2;59;0,031009;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;du.;14;2;127;0,066747;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;166;0,087337;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;108;0,056761;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Die Humanisten;16;2;182;0,095654;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Tierschutzpartei;17;2;2320;1,21932;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;SSW;18;1;2622;1,379499;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;SSW;18;2;2527;1,328113;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Team Todenhöfer;19;2;799;0,41993;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;Volt;20;2;457;0,240185;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;Partei;V-Partei³;21;2;208;0,109318;;;;;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;007;Pinneberg;LAND;01;System-Gruppe;Übrige;1000;2;;;541;0,29028;;-0,29028;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;System-Gruppe;Wahlberechtigte;-4;;249202;;247296;;0,770736;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;System-Gruppe;Wählende;-3;;199618;80,102888;193280;78,15735;3,27918;1,945539;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;System-Gruppe;Ungültige;-2;1;1700;0,851627;1508;0,780215;12,732095;0,071411;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;System-Gruppe;Ungültige;-2;2;1353;0,677795;1335;0,690708;1,348315;-0,012913;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;System-Gruppe;Gültige;-1;1;197918;99,148373;191772;99,219785;3,204847;-0,071411;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;System-Gruppe;Gültige;-1;2;198265;99,322205;191945;99,309292;3,29261;0,012913;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;CDU;1;1;55265;27,92318;78824;41,102976;-29,888105;-13,179796;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;CDU;1;2;44285;22,336267;66367;34,57605;-33,27256;-12,239783;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;SPD;2;1;63369;32,017805;52434;27,341843;20,854789;4,675962;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;SPD;2;2;56658;28,576905;43027;22,416317;31,680108;6,160587;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;FDP;3;1;20575;10,395719;15617;8,143525;31,747455;2,252195;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;FDP;3;2;27675;13,958591;26043;13,567949;6,266559;0,390642;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;GRÜNE;4;1;27109;13,697087;16004;8,345327;69,388903;5,35176;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;GRÜNE;4;2;33361;16,82647;21010;10,945844;58,786292;5,880626;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;AfD;5;1;14040;7,093847;15682;8,177419;-10,470603;-1,083572;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;AfD;5;2;14527;7,327062;17166;8,943187;-15,373413;-1,616125;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;DIE LINKE;6;1;6202;3,133621;10838;5,651503;-42,77542;-2,517882;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;DIE LINKE;6;2;6468;3,2623;13237;6,896246;-51,136965;-3,633946;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Die PARTEI;7;1;3299;1,666852;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Die PARTEI;7;2;2226;1,12274;2136;1,112819;4,213483;0,009921;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;FREIE WÄHLER;8;1;4670;2,359563;2373;1,237407;96,797303;1,122156;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;FREIE WÄHLER;8;2;2297;1,15855;1532;0,798145;49,934726;0,360405;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;HEIMAT (2021: NPD);9;2;225;0,113484;463;0,241215;-51,403888;-0,12773;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;ÖDP;10;2;194;0,097849;392;0,204225;-50,510204;-0,106376;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;MLPD;11;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;MLPD;11;2;30;0,015131;69;0,035948;-56,521739;-0,020817;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;dieBasis;12;1;3389;1,712325;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;dieBasis;12;2;2839;1,431922;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;DKP;13;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;DKP;13;2;54;0,027236;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;du.;14;2;119;0,060021;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;53;0,026732;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Die Humanisten;16;2;186;0,093814;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Tierschutzpartei;17;2;2663;1,343152;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;SSW;18;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;SSW;18;2;3108;1,567599;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Team Todenhöfer;19;2;586;0,295564;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;Volt;20;2;509;0,256727;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;Partei;V-Partei³;21;2;202;0,101884;;;;;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;008;Segeberg – Stormarn-Mitte;LAND;01;System-Gruppe;Übrige;1000;2;;;503;0,262054;;-0,262054;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;System-Gruppe;Wahlberechtigte;-4;;183138;;181522;;0,89025;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;System-Gruppe;Wählende;-3;;143092;78,133429;138439;76,265687;3,361047;1,867743;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;System-Gruppe;Ungültige;-2;1;1301;0,909205;1150;0,830691;13,130435;0,078514;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;System-Gruppe;Ungültige;-2;2;1126;0,786906;1144;0,826357;-1,573427;-0,03945;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;System-Gruppe;Gültige;-1;1;141791;99,090795;137289;99,169309;3,279214;-0,078514;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;System-Gruppe;Gültige;-1;2;141966;99,213094;137295;99,173643;3,402163;0,03945;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;CDU;1;1;42991;30,319978;56996;41,515344;-24,5719;-11,195366;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;CDU;1;2;35564;25,051069;48898;35,615281;-27,269009;-10,564212;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;SPD;2;1;47714;33,650937;42232;30,761387;12,980678;2,88955;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;SPD;2;2;42520;29,950833;33764;24,592301;25,932946;5,358532;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;FDP;3;1;13289;9,372245;10047;7,318139;32,268339;2,054106;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;FDP;3;2;17986;12,669231;18147;13,217524;-0,887199;-0,548294;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;GRÜNE;4;1;19025;13,417636;9539;6,948117;99,444386;6,469519;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;GRÜNE;4;2;22314;15,717848;13493;9,827743;65,374639;5,890105;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;AfD;5;1;9647;6,803676;10790;7,859333;-10,593142;-1,055657;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;AfD;5;2;10073;7,095361;11782;8,581522;-14,505177;-1,486161;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;DIE LINKE;6;1;4122;2,907096;6062;4,415503;-32,002639;-1,508407;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;DIE LINKE;6;2;4036;2,842934;8303;6,047562;-51,391063;-3,204628;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Die PARTEI;7;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Die PARTEI;7;2;1104;0,777651;1205;0,877672;-8,381743;-0,100021;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;FREIE WÄHLER;8;1;2582;1,82099;1117;0,813612;131,154879;1,007378;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;FREIE WÄHLER;8;2;1603;1,129144;870;0,633672;84,252874;0,495472;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;HEIMAT (2021: NPD);9;2;198;0,13947;301;0,219236;-34,219269;-0,079766;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;ÖDP;10;2;102;0,071848;179;0,130376;-43,01676;-0,058528;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;MLPD;11;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;MLPD;11;2;13;0,009157;42;0,030591;-69,047619;-0,021434;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;dieBasis;12;1;2032;1,433095;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;dieBasis;12;2;1691;1,19113;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;DKP;13;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;DKP;13;2;28;0,019723;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;du.;14;2;65;0,045786;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;29;0,020427;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Die Humanisten;16;2;88;0,061987;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Tierschutzpartei;17;2;1729;1,217897;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;SSW;18;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;SSW;18;2;2241;1,578547;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Team Todenhöfer;19;2;182;0,1282;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;Volt;20;2;289;0,20357;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;V-Partei³;21;2;111;0,078188;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Einzelbewerber/Wählergruppe;EB: Schlüter;22;1;389;0,274347;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Einzelbewerber/Wählergruppe;EB: Schlüter;22;2;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;FAMILIE;23;1;;;506;0,368566;;-0,368566;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;Partei;FAMILIE;23;2;;;;;;;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;009;Ostholstein – Stormarn-Nord;LAND;01;System-Gruppe;Übrige;1000;2;;;311;0,22652;;-0,22652;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;System-Gruppe;Wahlberechtigte;-4;;246277;;244930;;0,549953;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;System-Gruppe;Wählende;-3;;196903;79,951843;193334;78,934389;1,846028;1,017453;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;System-Gruppe;Ungültige;-2;1;1576;0,800394;1569;0,811549;0,446144;-0,011155;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;System-Gruppe;Ungültige;-2;2;1316;0,668349;1363;0,704998;-3,448276;-0,036648;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;System-Gruppe;Gültige;-1;1;195327;99,199606;191765;99,188451;1,857482;0,011155;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;System-Gruppe;Gültige;-1;2;195587;99,331651;191971;99,295002;1,883618;0,036648;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;CDU;1;1;51872;26,556492;75737;39,494694;-31,510358;-12,938202;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;CDU;1;2;45364;23,193771;66031;34,396341;-31,298935;-11,202571;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;SPD;2;1;60593;31,021313;52171;27,205694;16,143068;3,815619;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;SPD;2;2;56422;28,847521;42815;22,302848;31,780918;6,544673;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;FDP;3;1;20550;10,520819;15775;8,226214;30,269414;2,294605;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;FDP;3;2;27725;14,175277;26163;13,628621;5,970263;0,546657;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;GRÜNE;4;1;33949;17,380598;18688;9,745261;81,662029;7,635337;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;GRÜNE;4;2;32475;16,603864;20826;10,848514;55,934889;5,755351;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;AfD;5;1;14053;7,194602;17435;9,091857;-19,397763;-1,897255;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;AfD;5;2;14682;7,506634;18792;9,788979;-21,871009;-2,282345;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;DIE LINKE;6;1;5168;2,64582;9785;5,1026;-47,184466;-2,45678;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;DIE LINKE;6;2;6325;3,233855;12480;6,500982;-49,31891;-3,267127;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Die PARTEI;7;1;2956;1,51336;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Die PARTEI;7;2;1791;0,915705;2110;1,099124;-15,118483;-0,183419;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;FREIE WÄHLER;8;1;3517;1,80057;2174;1,133679;61,775529;0,666891;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;FREIE WÄHLER;8;2;2204;1,126864;1264;0,658433;74,367089;0,468431;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;HEIMAT (2021: NPD);9;2;261;0,133444;492;0,256289;-46,95122;-0,122844;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;ÖDP;10;2;217;0,110948;422;0,219825;-48,578199;-0,108877;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;MLPD;11;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;MLPD;11;2;29;0,014827;51;0,026567;-43,137255;-0,011739;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;dieBasis;12;1;2544;1,302431;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;dieBasis;12;2;2237;1,143737;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;DKP;13;1;125;0,063995;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;DKP;13;2;82;0,041925;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;du.;14;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;du.;14;2;105;0,053685;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;48;0,024542;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Die Humanisten;16;2;160;0,081805;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Tierschutzpartei;17;2;2283;1,167255;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;SSW;18;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;SSW;18;2;1746;0,892697;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Team Todenhöfer;19;2;829;0,423852;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Volt;20;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;Volt;20;2;447;0,228543;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;Partei;V-Partei³;21;2;155;0,079249;;;;;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;010;Herzogtum Lauenburg – Stormarn-Süd;LAND;01;System-Gruppe;Übrige;1000;2;;;525;0,273479;;-0,273479;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;System-Gruppe;Wahlberechtigte;-4;;179394;;181638;;-1,235424;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;System-Gruppe;Wählende;-3;;131455;73,277256;130961;72,100001;0,377212;1,177255;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;System-Gruppe;Ungültige;-2;1;1580;1,201932;2228;1,70127;-29,084381;-0,499338;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;System-Gruppe;Ungültige;-2;2;1218;0,926553;1167;0,891105;4,37018;0,035448;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;System-Gruppe;Gültige;-1;1;129875;98,798068;128733;98,29873;0,887107;0,499338;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;System-Gruppe;Gültige;-1;2;130237;99,073447;129794;99,108895;0,34131;-0,035448;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;CDU;1;1;28266;21,764004;45432;35,29165;-37,783941;-13,527646;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;CDU;1;2;23628;18,14231;38263;29,479791;-38,248438;-11,337481;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;SPD;2;1;44315;34,12127;43578;33,85146;1,69122;0,26981;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;SPD;2;2;39704;30,48596;32919;25,362497;20,611197;5,123463;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;FDP;3;1;9700;7,46872;8312;6,456775;16,698749;1,011945;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;FDP;3;2;13626;10,462465;14097;10,861057;-3,341136;-0,398592;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;GRÜNE;4;1;27809;21,412127;16785;13,038615;65,677688;8,373512;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;GRÜNE;4;2;29229;22,442931;16568;12,764843;76,418397;9,678088;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;AfD;5;1;8538;6,574013;11137;8,651239;-23,336626;-2,077226;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;AfD;5;2;8827;6,777644;11539;8,890241;-23,502903;-2,112598;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;DIE LINKE;6;1;4020;3,095284;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;DIE LINKE;6;2;5785;4,441902;12213;9,409526;-52,632441;-4,967624;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Die PARTEI;7;1;2193;1,688547;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Die PARTEI;7;2;1329;1,020447;1850;1,425336;-28,162162;-0,404888;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;FREIE WÄHLER;8;1;1788;1,376708;2535;1,969192;-29,467456;-0,592484;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;FREIE WÄHLER;8;2;1296;0,995109;1091;0,840563;18,790101;0,154546;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;HEIMAT (2021: NPD);9;1;;;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;HEIMAT (2021: NPD);9;2;166;0,12746;351;0,270429;-52,706553;-0,142969;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;ÖDP;10;1;;;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;ÖDP;10;2;134;0,102889;266;0,20494;-49,62406;-0,102051;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;MLPD;11;1;189;0,145525;954;0,741069;-80,188679;-0,595544;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;MLPD;11;2;71;0,054516;162;0,124813;-56,17284;-0,070297;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;dieBasis;12;1;1594;1,227334;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;dieBasis;12;2;1531;1,175549;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;DKP;13;1;91;0,070067;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;DKP;13;2;46;0,03532;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;du.;14;1;298;0,229451;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;du.;14;2;106;0,08139;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Wir Bürger (2021: LKR);15;1;89;0,068527;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Wir Bürger (2021: LKR);15;2;67;0,051445;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Die Humanisten;16;1;;;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Die Humanisten;16;2;196;0,150495;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Tierschutzpartei;17;1;;;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Tierschutzpartei;17;2;1495;1,147907;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;SSW;18;1;;;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;SSW;18;2;1666;1,279206;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Team Todenhöfer;19;1;;;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Team Todenhöfer;19;2;663;0,509072;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Volt;20;1;765;0,589028;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;Volt;20;2;550;0,422307;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;V-Partei³;21;1;;;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Partei;V-Partei³;21;2;122;0,093675;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Einzelbewerber/Wählergruppe;EB: Kerkhoff;22;1;220;0,169394;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;Einzelbewerber/Wählergruppe;EB: Kerkhoff;22;2;;;;;;;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;System-Gruppe;Übrige;1000;1;;;0;0;;0;
+BT;26.09.2021;Wahlkreis;011;Lübeck;LAND;01;System-Gruppe;Übrige;1000;2;;;475;0,365965;;-0,365965;

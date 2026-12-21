@@ -1,0 +1,906 @@
+{
+ "_doc": "Casos dorados del reparto por proxy (149): entradas y salidas de hist_reparto.pesos_proxy y elige_periodo. La MISMA copia vive en datamaps-ingest (ingest/tests/fixtures/) y en la app (web/lib/__tests__/fixtures/), que porta el algoritmo a lib/core/repartoProxy.ts; las dos suites la recorren. Si cambia el algoritmo, se regenera y se copia a las dos.",
+ "pesos_proxy": [
+  {
+   "caso": "castilla_aragon_navarra_1500_proxy_5_4_1",
+   "nota": "Por area 0,70/0,25/0,05; con un proxy 5/4/1 el bloque entero (S=1) se reparte 0,5/0,4/0,1.",
+   "pesos_area": [
+    [
+     1,
+     10,
+     0.7
+    ],
+    [
+     1,
+     11,
+     0.25
+    ],
+    [
+     1,
+     12,
+     0.05
+    ]
+   ],
+   "masas": [
+    [
+     1,
+     10,
+     5.0
+    ],
+    [
+     1,
+     11,
+     4.0
+    ],
+    [
+     1,
+     12,
+     1.0
+    ]
+   ],
+   "anio_proxy": 2014,
+   "esperado": {
+    "filas": [
+     [
+      1,
+      10,
+      0.5,
+      {
+       "bloque": 1.0,
+       "masa": 5.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.7,
+       "anio_proxy": 2014
+      }
+     ],
+     [
+      1,
+      11,
+      0.4,
+      {
+       "bloque": 1.0,
+       "masa": 4.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.25,
+       "anio_proxy": 2014
+      }
+     ],
+     [
+      1,
+      12,
+      0.1,
+      {
+       "bloque": 1.0,
+       "masa": 1.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.05,
+       "anio_proxy": 2014
+      }
+     ]
+    ],
+    "origenes_con_proxy": 1,
+    "origenes_sin_bloque": 0,
+    "negativos": [],
+    "corregidos": []
+   }
+  },
+  {
+   "caso": "portugal_sin_proxy_suma_0_98",
+   "nota": "ESP reparte 0,98 de su area: Castilla/Aragon/Navarra con proxy (S_P=0,90) y Portugal (0,08) sin masa: conserva su peso de area y no sale.",
+   "pesos_area": [
+    [
+     1,
+     10,
+     0.6
+    ],
+    [
+     1,
+     11,
+     0.25
+    ],
+    [
+     1,
+     12,
+     0.05
+    ],
+    [
+     1,
+     13,
+     0.08
+    ]
+   ],
+   "masas": [
+    [
+     1,
+     10,
+     5.0
+    ],
+    [
+     1,
+     11,
+     4.0
+    ],
+    [
+     1,
+     12,
+     1.0
+    ]
+   ],
+   "anio_proxy": 2014,
+   "esperado": {
+    "filas": [
+     [
+      1,
+      10,
+      0.45,
+      {
+       "bloque": 0.918367,
+       "masa": 5.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.6,
+       "anio_proxy": 2014
+      }
+     ],
+     [
+      1,
+      11,
+      0.36,
+      {
+       "bloque": 0.918367,
+       "masa": 4.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.25,
+       "anio_proxy": 2014
+      }
+     ],
+     [
+      1,
+      12,
+      0.09,
+      {
+       "bloque": 0.918367,
+       "masa": 1.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.05,
+       "anio_proxy": 2014
+      }
+     ]
+    ],
+    "origenes_con_proxy": 1,
+    "origenes_sin_bloque": 0,
+    "negativos": [],
+    "corregidos": []
+   }
+  },
+  {
+   "caso": "un_solo_destino_con_masa",
+   "nota": "|P| = 1: el resultado seria el de area; no se escribe nada.",
+   "pesos_area": [
+    [
+     1,
+     10,
+     0.6
+    ],
+    [
+     1,
+     11,
+     0.4
+    ]
+   ],
+   "masas": [
+    [
+     1,
+     10,
+     3.0
+    ]
+   ],
+   "anio_proxy": null,
+   "esperado": {
+    "filas": [],
+    "origenes_con_proxy": 0,
+    "origenes_sin_bloque": 1,
+    "negativos": [],
+    "corregidos": []
+   }
+  },
+  {
+   "caso": "un_destino_con_masa_cero",
+   "nota": "Masa 0 conocida: entra en el bloque con peso 0.",
+   "pesos_area": [
+    [
+     1,
+     10,
+     0.5
+    ],
+    [
+     1,
+     11,
+     0.3
+    ],
+    [
+     1,
+     12,
+     0.2
+    ]
+   ],
+   "masas": [
+    [
+     1,
+     10,
+     2.0
+    ],
+    [
+     1,
+     11,
+     0.0
+    ],
+    [
+     1,
+     12,
+     2.0
+    ]
+   ],
+   "anio_proxy": null,
+   "esperado": {
+    "filas": [
+     [
+      1,
+      10,
+      0.5,
+      {
+       "bloque": 1.0,
+       "masa": 2.0,
+       "masa_bloque": 4.0,
+       "peso_area": 0.5,
+       "anio_proxy": null
+      }
+     ],
+     [
+      1,
+      11,
+      0.0,
+      {
+       "bloque": 1.0,
+       "masa": 0.0,
+       "masa_bloque": 4.0,
+       "peso_area": 0.3,
+       "anio_proxy": null
+      }
+     ],
+     [
+      1,
+      12,
+      0.5,
+      {
+       "bloque": 1.0,
+       "masa": 2.0,
+       "masa_bloque": 4.0,
+       "peso_area": 0.2,
+       "anio_proxy": null
+      }
+     ]
+    ],
+    "origenes_con_proxy": 1,
+    "origenes_sin_bloque": 0,
+    "negativos": [],
+    "corregidos": []
+   }
+  },
+  {
+   "caso": "masa_total_cero",
+   "nota": "Σ masa = 0: sin bloque.",
+   "pesos_area": [
+    [
+     1,
+     10,
+     0.5
+    ],
+    [
+     1,
+     11,
+     0.5
+    ]
+   ],
+   "masas": [
+    [
+     1,
+     10,
+     0.0
+    ],
+    [
+     1,
+     11,
+     0.0
+    ]
+   ],
+   "anio_proxy": null,
+   "esperado": {
+    "filas": [],
+    "origenes_con_proxy": 0,
+    "origenes_sin_bloque": 1,
+    "negativos": [],
+    "corregidos": []
+   }
+  },
+  {
+   "caso": "masa_negativa",
+   "nota": "Un proxy negativo invalida el origen entero (se queda por area); el otro origen sigue.",
+   "pesos_area": [
+    [
+     2,
+     20,
+     0.5
+    ],
+    [
+     2,
+     21,
+     0.5
+    ],
+    [
+     1,
+     10,
+     0.5
+    ],
+    [
+     1,
+     11,
+     0.5
+    ]
+   ],
+   "masas": [
+    [
+     2,
+     20,
+     -1.0
+    ],
+    [
+     2,
+     21,
+     3.0
+    ],
+    [
+     1,
+     10,
+     1.0
+    ],
+    [
+     1,
+     11,
+     3.0
+    ]
+   ],
+   "anio_proxy": null,
+   "esperado": {
+    "filas": [
+     [
+      1,
+      10,
+      0.25,
+      {
+       "bloque": 1.0,
+       "masa": 1.0,
+       "masa_bloque": 4.0,
+       "peso_area": 0.5,
+       "anio_proxy": null
+      }
+     ],
+     [
+      1,
+      11,
+      0.75,
+      {
+       "bloque": 1.0,
+       "masa": 3.0,
+       "masa_bloque": 4.0,
+       "peso_area": 0.5,
+       "anio_proxy": null
+      }
+     ]
+    ],
+    "origenes_con_proxy": 1,
+    "origenes_sin_bloque": 0,
+    "negativos": [
+     2
+    ],
+    "corregidos": []
+   }
+  },
+  {
+   "caso": "suma_mayor_que_uno_se_trunca",
+   "nota": "Σ peso_area = 1,0002 > 1 + 1e-4: se trunca (no se redondea) para no pasar de 1.",
+   "pesos_area": [
+    [
+     1,
+     10,
+     0.5
+    ],
+    [
+     1,
+     11,
+     0.5002
+    ]
+   ],
+   "masas": [
+    [
+     1,
+     10,
+     1.0
+    ],
+    [
+     1,
+     11,
+     2.0
+    ]
+   ],
+   "anio_proxy": null,
+   "esperado": {
+    "filas": [
+     [
+      1,
+      10,
+      0.3334,
+      {
+       "bloque": 1.0,
+       "masa": 1.0,
+       "masa_bloque": 3.0,
+       "peso_area": 0.5,
+       "anio_proxy": null
+      }
+     ],
+     [
+      1,
+      11,
+      0.6668,
+      {
+       "bloque": 1.0,
+       "masa": 2.0,
+       "masa_bloque": 3.0,
+       "peso_area": 0.5002,
+       "anio_proxy": null
+      }
+     ]
+    ],
+    "origenes_con_proxy": 1,
+    "origenes_sin_bloque": 0,
+    "negativos": [],
+    "corregidos": [
+     [
+      1,
+      1.0002
+     ]
+    ]
+   }
+  },
+  {
+   "caso": "truncado_con_suma_compensada",
+   "nota": "Pesos cuya Σ difiere entre la suma ingenua y la compensada de Python 3.12 (Neumaier): la Σ de corregidos sale de la compensada.",
+   "pesos_area": [
+    [
+     1,
+     10,
+     0.2729
+    ],
+    [
+     1,
+     11,
+     0.2523
+    ],
+    [
+     1,
+     12,
+     0.3432
+    ],
+    [
+     1,
+     13,
+     0.4049
+    ]
+   ],
+   "masas": [
+    [
+     1,
+     10,
+     1.0
+    ],
+    [
+     1,
+     11,
+     2.0
+    ],
+    [
+     1,
+     12,
+     3.0
+    ],
+    [
+     1,
+     13,
+     4.0
+    ]
+   ],
+   "anio_proxy": null,
+   "esperado": {
+    "filas": [
+     [
+      1,
+      10,
+      0.12733,
+      {
+       "bloque": 1.0,
+       "masa": 1.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.2729,
+       "anio_proxy": null
+      }
+     ],
+     [
+      1,
+      11,
+      0.25466,
+      {
+       "bloque": 1.0,
+       "masa": 2.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.2523,
+       "anio_proxy": null
+      }
+     ],
+     [
+      1,
+      12,
+      0.381989,
+      {
+       "bloque": 1.0,
+       "masa": 3.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.3432,
+       "anio_proxy": null
+      }
+     ],
+     [
+      1,
+      13,
+      0.50932,
+      {
+       "bloque": 1.0,
+       "masa": 4.0,
+       "masa_bloque": 10.0,
+       "peso_area": 0.4049,
+       "anio_proxy": null
+      }
+     ]
+    ],
+    "origenes_con_proxy": 1,
+    "origenes_sin_bloque": 0,
+    "negativos": [],
+    "corregidos": [
+     [
+      1,
+      1.2732999999999999
+     ]
+    ]
+   }
+  },
+  {
+   "caso": "empate_de_redondeo_al_par",
+   "nota": "1/128 = 0,0078125 exacto: round de Python da 0,007812 (al par); toFixed de JS daria 0,007813. 127/128 = 0,9921875 → 0,992188.",
+   "pesos_area": [
+    [
+     1,
+     10,
+     0.5
+    ],
+    [
+     1,
+     11,
+     0.5
+    ]
+   ],
+   "masas": [
+    [
+     1,
+     10,
+     1.0
+    ],
+    [
+     1,
+     11,
+     127.0
+    ]
+   ],
+   "anio_proxy": null,
+   "esperado": {
+    "filas": [
+     [
+      1,
+      10,
+      0.007812,
+      {
+       "bloque": 1.0,
+       "masa": 1.0,
+       "masa_bloque": 128.0,
+       "peso_area": 0.5,
+       "anio_proxy": null
+      }
+     ],
+     [
+      1,
+      11,
+      0.992188,
+      {
+       "bloque": 1.0,
+       "masa": 127.0,
+       "masa_bloque": 128.0,
+       "peso_area": 0.5,
+       "anio_proxy": null
+      }
+     ]
+    ],
+    "origenes_con_proxy": 1,
+    "origenes_sin_bloque": 0,
+    "negativos": [],
+    "corregidos": []
+   }
+  },
+  {
+   "caso": "varios_origenes_en_orden",
+   "nota": "Los origenes salen ordenados; masas y pesos sin redondear limpio (suma compensada de Python 3.12).",
+   "pesos_area": [
+    [
+     7,
+     70,
+     0.1
+    ],
+    [
+     7,
+     71,
+     0.2
+    ],
+    [
+     7,
+     72,
+     0.3
+    ],
+    [
+     3,
+     30,
+     0.333333
+    ],
+    [
+     3,
+     31,
+     0.333333
+    ],
+    [
+     3,
+     32,
+     0.333334
+    ]
+   ],
+   "masas": [
+    [
+     7,
+     70,
+     0.1
+    ],
+    [
+     7,
+     71,
+     0.2
+    ],
+    [
+     7,
+     72,
+     0.3
+    ],
+    [
+     3,
+     30,
+     1234.5678
+    ],
+    [
+     3,
+     31,
+     0.0001
+    ],
+    [
+     3,
+     32,
+     98765.4321
+    ]
+   ],
+   "anio_proxy": 2020,
+   "esperado": {
+    "filas": [
+     [
+      3,
+      30,
+      0.012346,
+      {
+       "bloque": 1.0,
+       "masa": 1234.568,
+       "masa_bloque": 100000.0,
+       "peso_area": 0.333333,
+       "anio_proxy": 2020
+      }
+     ],
+     [
+      3,
+      31,
+      0.0,
+      {
+       "bloque": 1.0,
+       "masa": 0.0,
+       "masa_bloque": 100000.0,
+       "peso_area": 0.333333,
+       "anio_proxy": 2020
+      }
+     ],
+     [
+      3,
+      32,
+      0.987654,
+      {
+       "bloque": 1.0,
+       "masa": 98765.432,
+       "masa_bloque": 100000.0,
+       "peso_area": 0.333334,
+       "anio_proxy": 2020
+      }
+     ],
+     [
+      7,
+      70,
+      0.1,
+      {
+       "bloque": 1.0,
+       "masa": 0.1,
+       "masa_bloque": 0.6,
+       "peso_area": 0.1,
+       "anio_proxy": 2020
+      }
+     ],
+     [
+      7,
+      71,
+      0.2,
+      {
+       "bloque": 1.0,
+       "masa": 0.2,
+       "masa_bloque": 0.6,
+       "peso_area": 0.2,
+       "anio_proxy": 2020
+      }
+     ],
+     [
+      7,
+      72,
+      0.3,
+      {
+       "bloque": 1.0,
+       "masa": 0.3,
+       "masa_bloque": 0.6,
+       "peso_area": 0.3,
+       "anio_proxy": 2020
+      }
+     ]
+    ],
+    "origenes_con_proxy": 2,
+    "origenes_sin_bloque": 0,
+    "negativos": [],
+    "corregidos": []
+   }
+  }
+ ],
+ "elige_periodo": [
+  {
+   "regla": [
+    "cercano",
+    3
+   ],
+   "anios": [
+    2014,
+    2016,
+    2020
+   ],
+   "anio": 2015,
+   "esperado": 2014,
+   "nota": "Empate 2014/2016: el ANTERIOR"
+  },
+  {
+   "regla": [
+    "cercano",
+    3
+   ],
+   "anios": [
+    2014,
+    2016,
+    2020
+   ],
+   "anio": 2018,
+   "esperado": 2016,
+   "nota": "Empate 2016/2020: el ANTERIOR"
+  },
+  {
+   "regla": [
+    "cercano",
+    3
+   ],
+   "anios": [
+    2014,
+    2016,
+    2020
+   ],
+   "anio": 2020,
+   "esperado": 2020,
+   "nota": "El mismo año"
+  },
+  {
+   "regla": [
+    "cercano",
+    3
+   ],
+   "anios": [
+    2014,
+    2016,
+    2020
+   ],
+   "anio": 2024,
+   "esperado": null,
+   "nota": "A 4 años: ninguno"
+  },
+  {
+   "regla": [
+    "cercano",
+    3
+   ],
+   "anios": [
+    2014,
+    2016,
+    2020
+   ],
+   "anio": 2010,
+   "esperado": null,
+   "nota": "A 4 años: ninguno"
+  },
+  {
+   "regla": [
+    "cercano",
+    0
+   ],
+   "anios": [
+    2014,
+    2016
+   ],
+   "anio": 2015,
+   "esperado": null,
+   "nota": "cercano:0 = solo el mismo"
+  },
+  {
+   "regla": [
+    "fijo",
+    2014
+   ],
+   "anios": [
+    2014,
+    2016
+   ],
+   "anio": 1500,
+   "esperado": 2014,
+   "nota": "fijo con dato"
+  },
+  {
+   "regla": [
+    "fijo",
+    2013
+   ],
+   "anios": [
+    2014,
+    2016
+   ],
+   "anio": 2013,
+   "esperado": null,
+   "nota": "fijo sin dato"
+  }
+ ]
+}

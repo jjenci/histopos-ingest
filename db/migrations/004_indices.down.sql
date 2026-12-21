@@ -1,0 +1,11 @@
+DROP INDEX IF EXISTS geo.ix_ca_geom;
+DROP INDEX IF EXISTS geo.ix_provincia_geom;
+DROP INDEX IF EXISTS geo.ix_municipio_geom;
+DROP INDEX IF EXISTS geo.ix_provincia_nombre;
+DROP INDEX IF EXISTS geo.ix_municipio_nombre;
+DROP INDEX IF EXISTS geo.ix_provincia_ca;
+DROP INDEX IF EXISTS geo.ix_municipio_provincia;
+DROP INDEX IF EXISTS elections.ix_resprov_candidatura;
+DROP INDEX IF EXISTS elections.ix_resmuni_candidatura;
+DROP INDEX IF EXISTS elections.ix_resmuni_municipio;
+DROP INDEX IF EXISTS elections.ix_candidatura_partido;

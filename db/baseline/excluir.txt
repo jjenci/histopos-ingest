@@ -1,0 +1,5 @@
+# Objetos que existen en la BD de desarrollo pero que NO crea ninguna migración.
+# generar.sh los deja fuera de esquema.sql. Una línea por objeto: esquema.tabla  # motivo
+elections.eleccion_mundo   # ParlGov, «migración 073 solo en la BD dev»; el código lo trata como opcional (elecciones_load.enlazar_parlgov)
+elections.partido_mundo    # ídem
+elections.resultado_mundo  # ídem

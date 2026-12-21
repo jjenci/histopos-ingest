@@ -1,0 +1,15 @@
+# Casamiento de partidos historicos (hist.party, por QID de Wikidata) con el partido electoral que ES el mismo
+# (elections.partido por sigla + jurisdiccion; jurisdiccion vacia = la de España de siempre, NULL). De ahi salen el
+# color del sistema y el bloque de /admin (elections.espectro) en hist.gobierno_en. Uno a uno en los dos sentidos.
+# Solo casamientos comprobados: el QID con su etiqueta, sigla (P1813) y fechas de Wikidata (2026-10-25) y la fila de
+# elections.partido con la misma sigla y nombre. Lo aplican hist-gobiernos-load y load_wikidata_gobiernos.py; un
+# partido aun no cargado o una sigla que no existe en la BD se cuentan y se saltan.
+# Sin casar a proposito: UCD (Q549209), AP (Q2838243) y el PSC (Q2055003) no tienen fila en elections.partido; el
+# PDeCAT (Q25713876) solo aparece en la coalicion PDECAT-E-CIU, que no es el partido.
+qid,sigla,jurisdiccion,nota
+Q138198,PSOE,,"Partido Socialista Obrero Español (Wikidata Q138198, P1813 PSOE) = elections.partido PSOE."
+Q185088,PP,,"Partido Popular (Wikidata Q185088, fundado el 1989-01-20; P1813 PP) = elections.partido PP."
+Q1129443,CDC,,"Convergència Democràtica de Catalunya (Wikidata Q1129443, 1974-2016, P1813 CDC) = elections.partido CDC (familia CIU)."
+Q150068,ERC,,"Esquerra Republicana de Catalunya (Wikidata Q150068, P1813 ERC) = elections.partido ERC."
+Q788345,CDS,,"Centro Democrático y Social (Wikidata Q788345, 1982-2006, P1813 CDS) = elections.partido CDS."
+Q97155800,JUNTS,,"Junts per Catalunya (Wikidata Q97155800, fundado en 2020, P1813 Junts) = elections.partido JUNTS (Junts per Catalunya)."

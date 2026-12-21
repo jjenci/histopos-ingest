@@ -1,0 +1,8 @@
+id: zeta-remoto
+title: Before what a Postgres date can hold
+date: -5000-01-01
+summary: x
+polities: [gamma]
+sources:
+  - source: libro-uno
+    locator: document 6
